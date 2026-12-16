@@ -87,7 +87,7 @@ async function run() {
     const context = await esbuild.context({
         ...(!production ? { sourcemap: 'linked' } : {}),
         bundle: true,
-        entryPoints: ['src/index.tsx'],
+        entryPoints: ['src/security.tsx'],
         external: ['*.woff', '*.woff2', '*.jpg', '*.svg', '../../assets*'],
         legalComments: 'external',
         loader: {

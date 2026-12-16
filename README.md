@@ -75,8 +75,8 @@ make devel-uninstall
 │   ├── app.scss
 │   ├── app.tsx
 │   ├── index.html
-│   ├── index.tsx
 │   ├── manifest.json
+│   ├── security.tsx
 │   ├── backend/       # Firewall drivers, Fail2Ban client, journal log filters, validators
 │   └── components/    # PatternFly 6 / Cockpit React views & modals
 ├── test/              # Unit tests for parsers, validators, and command builders

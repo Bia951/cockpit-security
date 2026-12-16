@@ -185,8 +185,6 @@ export function parseIptablesRuleset(
                 variant: "warning",
                 title: _("Rules are not configured to reload automatically at boot."),
                 detail: _("Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."),
-                action: "persist",
-                actionLabel: _("Save rules"),
             });
         }
     }
