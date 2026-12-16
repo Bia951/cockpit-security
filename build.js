@@ -5,12 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 
-import esbuild from 'esbuild';
-import { sassPlugin } from 'esbuild-sass-plugin';
-
 import { cleanPlugin } from './pkg/lib/esbuild-cleanup-plugin.js';
 import { cockpitCompressPlugin } from './pkg/lib/esbuild-compress-plugin.js';
-import { cockpitPoEsbuildPlugin } from './pkg/lib/cockpit-po-plugin.js';
 import { cockpitRemoveRHIconsPlugin } from './pkg/lib/cockpit-remove-rhicons-plugin.js';
 
 const production = process.env.NODE_ENV === 'production';
@@ -73,6 +69,21 @@ function watchDirs(dirs, onChange) {
 const getTime = () => new Date().toTimeString().split(' ')[0];
 
 async function run() {
+    let esbuild;
+    let sassPlugin;
+    let cockpitPoEsbuildPlugin;
+    try {
+        esbuild = (await import('esbuild')).default;
+        sassPlugin = (await import('esbuild-sass-plugin')).sassPlugin;
+        cockpitPoEsbuildPlugin = (await import('./pkg/lib/cockpit-po-plugin.js')).cockpitPoEsbuildPlugin;
+    } catch (error) {
+        if (error?.code === 'ERR_MODULE_NOT_FOUND') {
+            console.error('Missing build dependencies. Run `npm install` before building.');
+            process.exit(1);
+        }
+        throw error;
+    }
+
     const context = await esbuild.context({
         ...(!production ? { sourcemap: 'linked' } : {}),
         bundle: true,

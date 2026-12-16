@@ -25,6 +25,7 @@ test:
 check: typecheck test build
 
 install: build-prod
+	rm -rf "$(COCKPITDIR)"
 	mkdir -p "$(COCKPITDIR)"
 	cp -R "$(DISTDIR)"/. "$(COCKPITDIR)"/
 
