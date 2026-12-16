@@ -1,23 +1,61 @@
-# cockpit-security German translations
-#, fuzzy
+# Cockpit Security German translations
 msgid ""
 msgstr ""
-"Project-Id-Version: cockpit-security 1.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-03-09 16:09+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: de\n"
+"Project-Id-Version: cockpit-security\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: src/manifest.json:0 org.cockpit_project.cockpit_security.metainfo.xml:5
-msgid "安全"
+#: src/manifest.json:0 src/index.html:0
+msgid "Security"
 msgstr "Sicherheit"
 
-#: org.cockpit_project.cockpit_security.metainfo.xml:6
-msgid "Firewall and Fail2Ban tooling for Cockpit"
-msgstr "Firewall- und Fail2Ban-Werkzeuge fuer Cockpit"
+#: src/app.tsx:0
+msgid "Firewall"
+msgstr "Firewall"
+
+#: src/app.tsx:0
+msgid "Fail2Ban"
+msgstr "Fail2Ban"
+
+#: src/app.tsx:0
+msgid "Logs"
+msgstr "Protokolle"
+
+#: src/components/superuser-alert.tsx:0
+msgid "Web console is running in limited access mode."
+msgstr "Die Webkonsole läuft im Modus mit eingeschränktem Zugriff."
+
+#: pkg/lib/superuser-dialogs.tsx:0
+msgid "Turn on administrative access"
+msgstr "Administrativen Zugriff einschalten"
+
+#: src/components/logs-panel.tsx:0
+msgid "Security logs"
+msgstr "Sicherheitsprotokolle"
+
+#: src/components/logs-panel.tsx:0
+msgid "View all logs"
+msgstr "Alle Protokolle anzeigen"
+
+#: src/components/firewall-panel.tsx:0
+msgid "Rules"
+msgstr "Regeln"
+
+#: src/backend/firewall-ufw.ts:0
+msgid "Add rule"
+msgstr "Regel hinzufügen"
+
+#: src/backend/firewall-ufw.ts:0
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/components/confirm-dialog.tsx:0
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/backend/firewall-iptables.ts:0
+msgid "Save rules"
+msgstr "Regeln speichern"

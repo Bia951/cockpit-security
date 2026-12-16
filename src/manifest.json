@@ -6,7 +6,7 @@
   },
   "menu": {
     "index": {
-      "label": "安全",
+      "label": "Security",
       "path": "index.html",
       "order": 75,
       "keywords": [
@@ -16,12 +16,17 @@
             "firewall",
             "ufw",
             "iptables",
+            "nftables",
+            "firewalld",
             "fail2ban",
+            "jail",
+            "ban",
             "安全",
             "防火墙"
           ]
         }
       ]
     }
-  }
+  },
+  "content-security-policy": "img-src 'self' data:"
 }

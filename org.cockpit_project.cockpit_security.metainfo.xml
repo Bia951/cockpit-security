@@ -3,12 +3,12 @@
   <id>org.cockpit_project.cockpit_security</id>
   <metadata_license>CC0-1.0</metadata_license>
   <name>Cockpit Security</name>
-  <summary>Firewall and Fail2Ban tooling for Cockpit</summary>
+  <summary>Firewall, Fail2Ban, and security log management for Cockpit</summary>
   <description>
     <p>
-      Cockpit Security adds a simple security-focused tool page to Cockpit.
-      It currently provides firewall operations for UFW and iptables, along
-      with common Fail2Ban inspection and control actions.
+      Cockpit Security adds a Security page to Cockpit for viewing and managing
+      host firewalls (firewalld, UFW, nftables, and iptables), Fail2Ban jails
+      and banned IP addresses, and streaming security journal logs.
     </p>
   </description>
   <extends>org.cockpit_project.cockpit</extends>

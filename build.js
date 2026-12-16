@@ -1,76 +1,149 @@
 #!/usr/bin/env node
+/* SPDX-License-Identifier: LGPL-2.1-or-later */
 
-const { access } = require("node:fs/promises");
-const { cp, mkdir, readdir, rm, watch, writeFile } = require("node:fs/promises");
-const { constants } = require("node:fs");
-const path = require("node:path");
+import fs from 'node:fs';
+import path from 'node:path';
+import process from 'node:process';
 
-const outdir = "dist";
-const patternflyPackageDir = path.join("node_modules", "@patternfly", "patternfly");
-const patternflyCss = path.join(patternflyPackageDir, "patternfly.css");
-const patternflyAssets = path.join(patternflyPackageDir, "assets");
-const watchMode = process.argv.includes("-w") || process.argv.includes("--watch");
-let rebuildTimer = null;
+import esbuild from 'esbuild';
+import { sassPlugin } from 'esbuild-sass-plugin';
 
-async function ensureDependencies() {
-    try {
-        await access(patternflyCss, constants.R_OK);
-    } catch (error) {
-        throw new Error(
-            "Missing npm dependency @patternfly/patternfly. Run `npm install` before building."
-        );
-    }
-}
+import { cleanPlugin } from './pkg/lib/esbuild-cleanup-plugin.js';
+import { cockpitCompressPlugin } from './pkg/lib/esbuild-compress-plugin.js';
+import { cockpitPoEsbuildPlugin } from './pkg/lib/cockpit-po-plugin.js';
+import { cockpitRemoveRHIconsPlugin } from './pkg/lib/cockpit-remove-rhicons-plugin.js';
 
-async function copyFiles() {
-    await rm(outdir, { recursive: true, force: true });
-    await mkdir(outdir, { recursive: true });
-    await cp("src", outdir, { recursive: true });
-    await cp(patternflyCss, path.join(outdir, "patternfly.css"));
-    await cp(patternflyAssets, path.join(outdir, "assets"), { recursive: true });
-}
+const production = process.env.NODE_ENV === 'production';
+const watchMode = process.argv.includes('-w') || process.argv.includes('--watch');
+const outdir = './dist';
+const nodePaths = ['pkg/lib'];
 
-async function build() {
-    const start = Date.now();
-    await ensureDependencies();
-    const copied = await readdir("src");
-    await copyFiles();
-    await writeFile("metafile.json", JSON.stringify({
-        copied: copied.sort(),
-        outdir,
-        timestamp: new Date().toISOString(),
-    }, null, 2));
-    console.log(`Build finished in ${Date.now() - start} ms`);
-}
+// Keep cockpit.js as a global external provided by ../base1/cockpit.js
+const cockpitJSResolvePlugin = {
+    name: 'cockpit-js-resolve',
+    setup(build) {
+        build.onResolve({ filter: /^cockpit$/ }, args => ({
+            path: args.path,
+            namespace: 'external-global',
+        }));
 
-function queueBuild() {
-    if (rebuildTimer)
-        clearTimeout(rebuildTimer);
+        build.onLoad({ filter: /.*/, namespace: 'external-global' },
+                     args => ({ contents: `module.exports = ${args.path}` }));
+    },
+};
 
-    rebuildTimer = setTimeout(async () => {
-        try {
-            await build();
-        } catch (error) {
-            console.error("Rebuild failed:", error);
+const copyStaticPlugin = {
+    name: 'copy-static-files',
+    setup(build) {
+        build.onEnd(result => {
+            if (result.errors.length > 0)
+                return;
+            fs.mkdirSync(outdir, { recursive: true });
+            fs.copyFileSync('src/index.html', path.join(outdir, 'index.html'));
+            fs.copyFileSync('src/manifest.json', path.join(outdir, 'manifest.json'));
+        });
+    },
+};
+
+function watchDirs(dirs, onChange) {
+    let timer = null;
+    const trigger = filePath => {
+        if (timer)
+            clearTimeout(timer);
+        timer = setTimeout(() => onChange(filePath), 120);
+    };
+
+    const visit = dir => {
+        if (!fs.existsSync(dir))
+            return;
+        fs.watch(dir, {}, (ev, fname) => {
+            if (ev === 'change' || ev === 'rename')
+                trigger(path.join(dir, fname || ''));
+        });
+        for (const dirent of fs.readdirSync(dir, { withFileTypes: true })) {
+            if (dirent.isDirectory())
+                visit(path.join(dir, dirent.name));
         }
-    }, 120);
+    };
+
+    for (const dir of dirs)
+        visit(dir);
 }
 
-async function main() {
-    await build();
+const getTime = () => new Date().toTimeString().split(' ')[0];
 
-    if (!watchMode)
-        return;
+async function run() {
+    const context = await esbuild.context({
+        ...(!production ? { sourcemap: 'linked' } : {}),
+        bundle: true,
+        entryPoints: ['src/index.tsx'],
+        external: ['*.woff', '*.woff2', '*.jpg', '*.svg', '../../assets*'],
+        legalComments: 'external',
+        loader: {
+            '.js': 'jsx',
+        },
+        metafile: true,
+        minify: production,
+        nodePaths,
+        outdir,
+        target: ['es2021'],
+        plugins: [
+            cleanPlugin({ outdir }),
+            cockpitJSResolvePlugin,
+            sassPlugin({
+                loadPaths: [...nodePaths, 'node_modules'],
+                filter: /\.scss/,
+                quietDeps: true,
+                silenceDeprecations: ['if-function'],
+            }),
+            cockpitRemoveRHIconsPlugin(),
+            copyStaticPlugin,
+            cockpitPoEsbuildPlugin({
+                subdirs: [''],
+                src_directory: 'src',
+            }),
+            ...(production ? [cockpitCompressPlugin()] : []),
+            {
+                name: 'notify-end',
+                setup(build) {
+                    build.onEnd(result => {
+                        if (result.errors.length === 0)
+                            console.log(`${getTime()}: Build finished`);
+                    });
+                },
+            },
+        ],
+    });
 
-    console.log("Watching for changes...");
-    process.stdin.resume();
-    const watcher = watch("src", { recursive: true });
+    try {
+        const result = await context.rebuild();
+        if (!watchMode && result.metafile) {
+            fs.writeFileSync('metafile.json', JSON.stringify(result.metafile));
+        }
+    } catch (error) {
+        if (!String(error).includes('Build failed'))
+            console.error('build.js:', error);
+        if (!watchMode) {
+            await context.dispose();
+            process.exit(1);
+        }
+    }
 
-    for await (const _event of watcher)
-        queueBuild();
+    if (watchMode) {
+        console.log('Watching src/, pkg/lib/, po/ for changes...');
+        watchDirs(['src', 'pkg/lib', 'po'], async changed => {
+            console.log('Change detected:', changed);
+            await context.cancel();
+            try {
+                await context.rebuild();
+            } catch {
+                // ignore in watch mode
+            }
+        });
+        await new Promise(() => {});
+    }
+
+    await context.dispose();
 }
 
-main().catch(error => {
-    console.error(error);
-    process.exit(1);
-});
+run();

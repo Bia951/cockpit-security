@@ -1,17 +1,33 @@
 {
   "compilerOptions": {
     "allowJs": true,
-    "checkJs": true,
+    "checkJs": false,
+    "esModuleInterop": true,
+    "jsx": "react",
     "lib": [
       "dom",
-      "es2020"
+      "es2021"
     ],
+    "module": "esnext",
     "moduleResolution": "bundler",
     "noEmit": true,
+    "noUncheckedSideEffectImports": false,
+    "paths": {
+      "*": [
+        "./pkg/lib/*"
+      ]
+    },
+    "skipLibCheck": true,
     "strict": true,
-    "target": "es2020"
+    "target": "es2021"
   },
   "include": [
-    "src/**/*"
+    "src/**/*",
+    "pkg/lib/cockpit.d.ts"
+  ],
+  "exclude": [
+    "cockpit",
+    "dist",
+    "node_modules"
   ]
 }

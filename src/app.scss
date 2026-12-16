@@ -1,0 +1,136 @@
+/* SPDX-License-Identifier: LGPL-2.1-or-later */
+
+@use "page";
+@use "ct-card";
+@use "global-variables" as *;
+@use "@patternfly/patternfly/utilities/Text/text.scss";
+@use "@patternfly/patternfly/utilities/Spacing/spacing.scss";
+
+#security-page {
+  .pf-v6-c-card {
+    @extend .ct-card;
+  }
+}
+
+// Match Cockpit Services header subnav override from patternfly-6-overrides.scss
+.security-header {
+  .pf-m-subnav {
+    --pf-v6-c-nav--m-horizontal--m-subnav--BorderRadius: var(--pf-t--global--border--radius--200);
+
+    .pf-v6-c-nav__list {
+      flex-wrap: wrap;
+    }
+  }
+
+  .pf-v6-c-button__text {
+    display: flex;
+    align-items: center;
+    gap: var(--pf-t--global--spacer--xs);
+  }
+}
+
+.security-tab-icon {
+  margin-inline-start: var(--pf-t--global--spacer--xs);
+}
+
+// Match Cockpit Overview SuperuserAlert responsive areas
+.security-limited-access-section {
+  padding-block-end: 0;
+}
+
+.ct-limited-access-alert {
+  --pf-v6-c-alert--GridTemplateAreas: "icon title action" ". description description";
+
+  @media (max-width: $pf-v6-global--breakpoint--md) {
+    --pf-v6-c-alert--GridTemplateAreas: "icon title" ". description" ". action";
+    --pf-v6-c-alert__action--MarginBlockStart: 0;
+  }
+}
+
+// Match Cockpit ServiceDetails & FirewallSwitch spacing
+.pf-v6-c-switch {
+  --pf-v6-c-switch--ColumnGap: var(--pf-t--global--spacer--md);
+}
+
+.security-status-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--pf-t--global--spacer--sm);
+}
+
+.security-status-failed {
+  color: var(--pf-t--global--text--color--status--danger--default);
+}
+
+.security-side-note {
+  color: var(--pf-t--global--text--color--subtle);
+  font-size: var(--pf-t--global--font--size--sm);
+}
+
+.security-subtle-text {
+  color: var(--pf-t--global--text--color--subtle);
+}
+
+.security-mono-cell {
+  overflow-wrap: anywhere;
+}
+
+.security-table-scroll {
+  overflow-x: auto;
+
+  .ct-table > tbody > tr > td,
+  .ct-table > tbody > tr > th {
+    vertical-align: middle;
+  }
+}
+
+.security-card-toolbar > .pf-v6-c-toolbar__content-section {
+  row-gap: var(--pf-t--global--spacer--sm);
+}
+
+.security-table-pagination {
+  padding-block: var(--pf-t--global--spacer--sm);
+  padding-inline: var(--pf-t--global--spacer--md);
+  border-block-start: var(--pf-t--global--border--width--100) solid var(--pf-t--global--border--color--default);
+}
+
+.security-banned-ips {
+  &__label {
+    font-weight: var(--pf-t--global--font--weight--body--bold);
+    margin-block-end: var(--pf-t--global--spacer--sm);
+  }
+}
+
+.security-dialog-hint {
+  color: var(--pf-t--global--text--color--subtle);
+}
+
+// Match Cockpit Firewall AddEditServicesModal service list
+.security-service-picker {
+  &__search {
+    margin-block-end: var(--pf-t--global--spacer--sm);
+  }
+
+  &__list {
+    border: var(--pf-t--global--border--width--100) solid var(--pf-t--global--border--color--default);
+    border-radius: var(--pf-t--global--border--radius--small);
+    max-block-size: 18rem;
+    overflow-y: auto;
+  }
+}
+
+// Match Cockpit install dialog package list
+.package-list-ct {
+  margin-block: var(--pf-t--global--spacer--sm);
+  margin-inline: 0;
+  padding: 0;
+
+  li {
+    display: inline-block;
+    inline-size: 18rem;
+    padding-inline: var(--pf-t--global--spacer--xs);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}

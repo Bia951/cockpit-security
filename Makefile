@@ -5,15 +5,26 @@ PREFIX ?= /usr/local
 COCKPITDIR = $(DESTDIR)$(PREFIX)/share/cockpit/$(PACKAGE)
 LOCALDIR = $(HOME)/.local/share/cockpit/$(PACKAGE)
 
-.PHONY: build install devel-install devel-uninstall clean watch
+.PHONY: build build-prod watch typecheck test check install devel-install devel-uninstall clean
 
 build:
 	node ./build.js
 
+build-prod:
+	NODE_ENV=production node ./build.js
+
 watch:
 	node ./build.js -w
 
-install: build
+typecheck:
+	npx tsc --noEmit
+
+test:
+	node --test test/*.test.mjs
+
+check: typecheck test build
+
+install: build-prod
 	mkdir -p "$(COCKPITDIR)"
 	cp -R "$(DISTDIR)"/. "$(COCKPITDIR)"/
 

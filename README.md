@@ -1,80 +1,62 @@
 # Cockpit Security
 
-Security tooling for a [Cockpit](https://cockpit-project.org/) module.
+Security tooling for a [Cockpit](https://cockpit-project.org/) module, built with the same React 18, TypeScript, PatternFly 6, and Cockpit `pkg/lib` architecture as upstream Cockpit pages.
 
-This project follows the starter-kit layout, but keeps the repository root as the project root:
+## Overview
 
-- source files live in `src/`
-- the build output goes to `dist/`
-- the installed Cockpit package is the built `dist/` directory
+Cockpit Security adds a **Security** (`安全`) menu entry in Cockpit organized into three sub-navigation views:
 
-The current UI adds a new “安全” entry in Cockpit with two areas:
+- **Firewall**
+  - Detects installed firewall backends (`firewalld`, `UFW`, `nftables`, `iptables`), picks the active host backend automatically, remembers manual selection, and lets you switch backends via a top-right `ToggleGroup`.
+  - **UFW**: enable/disable switch, reload, IPv4/IPv6 rules with comments, `allow`/`deny`/`reject`/`limit` actions, incoming/outgoing direction, and rule deletion.
+  - **firewalld**: enable/disable switch, zone switcher, runtime vs. permanent inspection, predefined service picker, port & rich rule creation, reload, and saving runtime configuration to permanent (`--runtime-to-permanent`).
+  - **iptables**: full ruleset inspection (`iptables -S`), backend implementation detection (`nf_tables` vs. `legacy`), per-chain rule insertion and verbatim deletion, persistence & boot-service checks (`netfilter-persistent` / `iptables-save`), external manager warnings (`ufw` / `firewalld`), and Docker chain read-only protection.
+  - **nftables**: full ruleset inspection (`nft -a list ruleset`), handle-based deletion, declared-table & `nftables.service` safety guards, foreign `iptables-nft`/Docker table protection, and `flush ruleset` warnings.
+  - Searchable, category-filterable, sortable `ListingTable` with PatternFly pagination and per-backend port range & IP family validation.
+- **Fail2Ban**
+  - Real-time systemd service state via Cockpit's D-Bus `service.proxy` (enable/disable switch, start/stop/restart, reload configuration, direct link to Cockpit Services).
+  - Parallel inspection of all active jails in an expandable `ListingTable`, showing failure/ban counts, monitored log paths, `bantime`/`findtime`/`maxretry`, and one-click IP unbanning, bulk unbanning, or manual IP ban/unban modals.
+- **Logs**
+  - Real-time streaming `journalctl --follow` panel styled identically to Cockpit's system logs, with source filter (`All services`, `UFW`, `iptables / nftables`, `firewalld`, `Fail2Ban`), priority filter, search filter, repeat collapsing, and click-through to `/system/logs`.
+- **Native Cockpit Integration**
+  - Automatic light/dark theme sync (`cockpit-dark-theme`) and Cockpit Red Hat typography.
+  - Limited-access banner (`SuperuserAlert`) with Cockpit's standard authentication dialog (`superuser-dialogs`); read-only commands degrade cleanly via `superuser: "try"`.
+  - Native software installation dialog via PackageKit / `dnf5daemon` (`packagemanager.ts`) when a tool is not installed.
+  - Full `gettext` / `po.<lang>.js` localization (`en`, `zh_CN`, `de`).
 
-- 防火墙
-  - UFW
-  - iptables
-- Fail2Ban
+## Building
 
-# Development dependencies
-
-On Debian/Ubuntu:
-
-    sudo apt install nodejs npm make
-
-On Fedora:
-
-    sudo dnf install nodejs npm make
-
-On openSUSE Tumbleweed and Leap:
-
-    sudo zypper in nodejs npm make
-
-# Getting and building the source
-
-These commands check out the source and build it into the `dist/` directory:
+Requires Node.js >= 18 and `make`:
 
 ```sh
-git clone https://github.com/Bia951/cockpit-security.git
-cd cockpit-security
 npm install
 make build
 ```
 
-The build chain is intentionally simple and keeps PatternFly bundled with the plugin:
+For development with watch mode:
 
-- `npm install` downloads the frontend dependency set and creates the lockfile
-- `node build.js` copies the package files from `src/` into `dist/`
-- `node build.js` also copies `@patternfly/patternfly` assets into `dist/`, so the plugin does not depend on Cockpit's shared PatternFly bundle
-- `make build` is a thin wrapper around that command
-- `make watch` watches `src/` and rebuilds on change
+```sh
+make watch
+```
 
-# Installing
+To type-check, run unit tests, and build:
 
-`make install` builds the plugin and installs it to `/usr/local/share/cockpit/security/`:
+```sh
+make check
+```
+
+## Installing
+
+For production installation into `/usr/local/share/cockpit/security/`:
 
 ```sh
 make install
 ```
 
-For development, you usually want to run the module straight out of the git tree. To do that, run:
+For local development straight out of the git tree:
 
 ```sh
 make devel-install
-```
-
-This links `dist/` into Cockpit’s local package directory. If you prefer to do it manually:
-
-```sh
-mkdir -p ~/.local/share/cockpit
-ln -s "$(pwd)/dist" ~/.local/share/cockpit/security
-```
-
-After changing the code and rebuilding, reload the Cockpit page in your browser.
-
-You can also use watch mode to rebuild automatically:
-
-```sh
-make watch
 ```
 
 To remove the local development link:
@@ -83,102 +65,23 @@ To remove the local development link:
 make devel-uninstall
 ```
 
-# Project structure
-
-The repository is organized like this:
+## Project structure
 
 ```text
 .
+├── pkg/lib/           # Vendored upstream Cockpit shared components, styles & esbuild plugins
+├── po/                # gettext translations (zh_CN.po, de.po)
 ├── src/
-│   ├── index.css
+│   ├── app.scss
+│   ├── app.tsx
 │   ├── index.html
-│   ├── index.js
-│   └── manifest.json
-├── dist/
+│   ├── index.tsx
+│   ├── manifest.json
+│   ├── backend/       # Firewall drivers, Fail2Ban client, journal log filters, validators
+│   └── components/    # PatternFly 6 / Cockpit React views & modals
+├── test/              # Unit tests for parsers, validators, and command builders
 ├── build.js
 ├── Makefile
-└── README.md
+├── package.json
+└── tsconfig.json
 ```
-
-# Current functionality
-
-- Firewall page
-  - detects the firewall managers present on the host and offers them as a
-    toggle: firewalld, UFW, nftables, iptables
-  - the preferred backend is picked automatically (a running firewalld, then an
-    enabled UFW, then an enabled nftables service, then iptables) and the manual
-    choice is remembered in the browser
-  - for UFW: status, enable, disable, reload, add rule, delete by number
-  - for iptables: full ruleset from `iptables -S`, per-chain insert, delete by
-    rule spec, and rule persistence (`netfilter-persistent save` or
-    `iptables-save` into `/etc/iptables/rules.v4`, `/etc/sysconfig/iptables`)
-  - for nftables: ruleset from `nft -a list ruleset`, add/delete rules by chain
-    and handle, save into `/etc/nftables.conf` and enable `nftables.service`
-  - nftables only offers edit actions for tables the host's own
-    `/etc/nftables.conf` declares, and only when `nftables.service` is enabled.
-    On hosts where `iptables` is the nftables kernel implementation (Debian 12,
-    Ubuntu) plus Docker, the whole live ruleset belongs to iptables/Docker; those
-    tables are shown read-only and saving is blocked, because
-    `nft list ruleset > /etc/nftables.conf` there would copy Docker's rules into
-    the nftables config and duplicate them at boot. A `flush ruleset` in that
-    file is reported as well, since enabling the service would then wipe the
-    live ruleset.
-  - for firewalld: default zone services, ports and rich rules, configured in
-    both the runtime and the permanent configuration
-  - every backend reports whether its rules are persisted, and warns when the
-    runtime state is not saved
-- Fail2Ban page
-  - refresh service and global status
-  - start, stop, restart, reload
-  - inspect a jail
-  - unban an IP from a jail
-- Read-only mode
-  - read-only commands run with `superuser: "try"`, so an unprivileged session
-    still sees everything the host lets it see
-  - the page is never hidden behind an admin gate; mutating controls are hidden
-    and a banner offers "开启管理员访问"
-
-# Backend abstraction
-
-All firewall managers implement the same small driver interface in
-`src/index.js` (`FIREWALL_BACKENDS`), and the UI only talks to the selected
-driver:
-
-- `capabilities` - which actions the UI may show (`enable`, `disable`, `reload`,
-  `addRule`, `deleteRule`, `persist`)
-- `read(ctx)` - turns manager specific output into
-  `{ summary, statusLabel, tone, details, columns, rows, chains, persist, emptyText }`,
-  or `{ kind: "permission" }` / `{ kind: "error" }`
-- `buildAddRule(ctx, values)` / `buildDeleteRule(ctx, rule)` / `quickActions(ctx)`
-  - return command steps, so multi-command operations (firewalld writes both the
-  runtime and the permanent configuration) stay declarative
-- `fields` / `actionOptions` / `fallbackChains` - which dialog fields the backend
-  needs and what they contain
-
-Adding another firewall manager means adding one object to `FIREWALL_BACKENDS`.
-
-# Notes
-
-- Write operations are executed through `cockpit.spawn()` with
-  `superuser: "require"`; read operations use `superuser: "try"` and degrade to
-  a permission notice instead of failing the page.
-- If the target host does not have `ufw`, `iptables`, `nft`, `firewall-cmd` or
-  `fail2ban-client`, the install hint is shown instead of the data.
-- iptables persistence is detected and reported (`netfilter-persistent` or a
-  saved rules file); reads that cannot be answered without root say so instead
-  of showing a raw error.
-- A rules file alone does not survive a reboot: the UI also checks whether
-  `netfilter-persistent.service` or `iptables.service` is enabled, and says so
-  when saving would have no effect.
-- Docker-managed chains (`DOCKER*`) are labelled and cannot be deleted from the
-  iptables view.
-- An `INPUT` policy of `ACCEPT` with no `INPUT` rules is reported as "no inbound
-  filtering" instead of a healthy firewall.
-- This repository currently ships a lightweight build chain. It does not yet reintroduce the full starter-kit packaging, translation, and CI stack.
-- The current build uses `npm` only to vendor frontend assets such as PatternFly into the plugin package; the UI code itself is still plain HTML/CSS/JS.
-
-# Further reading
-
-- [Cockpit Deployment and Developer documentation](https://cockpit-project.org/guide/latest/)
-- [Cockpit Starter Kit announcement](https://cockpit-project.org/blog/cockpit-starter-kit.html)
-- [Make your project easily discoverable](https://cockpit-project.org/blog/making-a-cockpit-application.html)
