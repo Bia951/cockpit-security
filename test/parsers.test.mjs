@@ -209,6 +209,9 @@ test("nftables parser blocks foreign tables and enforces declared-table + servic
     );
     const mixed = backend.parseNftablesRuleset(ruleset, enabledPersist);
     assert.equal(mixed.readOnly, false);
+    assert.equal(mixed.statusText, "Input defaults: IPv4 DROP, IPv6 DROP");
+    assert.equal(mixed.tone, "success");
+    assert.equal(mixed.summary, "Rules: 2 total · 2 in active tables · 0 in dormant tables");
     assert.equal(mixed.chains.length, 1);
     assert.equal(mixed.chains[0].value, "inet custom/input");
     assert.equal(mixed.rows[0].deleteSpec.disabled, true);   // ip filter/INPUT (foreign)
@@ -227,6 +230,151 @@ test("nftables parser blocks foreign tables and enforces declared-table + servic
         "/usr/sbin/nft", "add", "rule", "inet", "custom", "input",
         "ip6", "saddr", "2001:db8::/32", "tcp", "dport", "8000-8080", "accept",
     ]);
+});
+
+function nftInputTable(table, policy, flags = "") {
+    return [
+        `table ${table} {`,
+        ...(flags ? [`\tflags ${flags}`] : []),
+        "\tchain inbound {",
+        "\t\ttype filter hook input priority filter;" + (policy ? ` policy ${policy};` : ""),
+        "\t}",
+        "}",
+    ].join("\n");
+}
+
+function parseNftInputs(...tables) {
+    const persist = backend.parsePersistenceReport(
+        "MECHANISM=nftables.service\nFILE=/etc/nftables.conf\nSAVE=saved\nBOOT=enabled\nFLUSH=none"
+    );
+    return backend.parseNftablesRuleset(tables.join("\n"), persist);
+}
+
+test("nftables reports separate IPv4 and IPv6 input defaults in either table order", () => {
+    const v4 = nftInputTable("ip four", "drop");
+    const v6 = nftInputTable("ip6 six", "accept");
+    for (const tables of [[v4, v6], [v6, v4]]) {
+        const parsed = parseNftInputs(...tables);
+        assert.equal(parsed.statusText, "Input defaults: IPv4 DROP, IPv6 ACCEPT");
+        assert.ok(parsed.notices.some(n => n.id === "nft-input-policy"));
+    }
+});
+
+test("nftables applies inet to both families and DROP takes precedence per family", () => {
+    const shared = nftInputTable("inet shared", "accept");
+    const v6 = nftInputTable("ip6 six", "drop");
+    assert.equal(parseNftInputs(shared, v6).statusText, "Input defaults: IPv4 ACCEPT, IPv6 DROP");
+    assert.equal(parseNftInputs(v6, shared).statusText, "Input defaults: IPv4 ACCEPT, IPv6 DROP");
+
+    const parsed = parseNftInputs(shared, nftInputTable("inet firewall", "drop"));
+    assert.equal(parsed.statusText, "Input defaults: IPv4 DROP, IPv6 DROP");
+    assert.equal(parsed.notices.some(n => n.id === "nft-input-policy"), false);
+});
+
+test("nftables combines input chains within a table without counting headers as rules", () => {
+    const first = [
+        "\tchain early { # handle 2",
+        "\t\ttype filter hook input priority -10; policy accept;",
+        "\t\ttcp dport 443 accept # handle 4",
+        "\t}",
+    ];
+    const second = [
+        "\tchain late { # handle 3",
+        "\t\ttype filter hook input priority filter; policy drop;",
+        "\t}",
+    ];
+    for (const chains of [[...first, ...second], [...second, ...first]]) {
+        const parsed = parseNftInputs(["table inet shared { # handle 1", ...chains, "}"].join("\n"));
+        assert.equal(parsed.statusText, "Input defaults: IPv4 DROP, IPv6 DROP");
+        assert.equal(parsed.active, true);
+        assert.equal(parsed.rows.length, 1);
+        assert.equal(parsed.rows[0].deleteSpec.handle, "4");
+    }
+});
+
+test("nftables distinguishes a missing family and an unknown policy from ACCEPT", () => {
+    const v4 = nftInputTable("ip four", "accept");
+    const v6 = nftInputTable("ip6 six", "drop");
+    assert.equal(parseNftInputs(v6).statusText, "Input defaults: IPv4 unknown, IPv6 DROP");
+    assert.equal(parseNftInputs(v6).active, false);
+    assert.equal(parseNftInputs(v4).statusText, "Input defaults: IPv4 ACCEPT, IPv6 unknown");
+    const shared = nftInputTable("inet shared", "accept");
+    for (const policy of ["", "unexpected", "drop2"]) {
+        const extra = nftInputTable("ip four", policy);
+        assert.equal(parseNftInputs(shared, extra).statusText, "Input defaults: IPv4 unknown, IPv6 ACCEPT");
+    }
+});
+
+test("nftables ignores other hooks, chain types and non-IP families for input defaults", () => {
+    const output = nftInputTable("inet example", "drop");
+    const parsed = parseNftInputs(
+        output.replace("hook input", "hook forward"),
+        nftInputTable("ip custom", "drop").replace("type filter", "type nat"),
+        nftInputTable("bridge network", "drop")
+    );
+    assert.equal(parsed.statusText, "Input defaults: IPv4 unknown, IPv6 unknown");
+    assert.ok(parsed.notices.some(n => n.id === "nft-no-input-hook"));
+    assert.equal(parsed.summary, "Rules (read-only): 0 total · 0 in active tables · 0 in dormant tables");
+});
+
+test("nftables excludes dormant tables even when other flags are present", () => {
+    const active = nftInputTable("ip four", "accept");
+    for (const flags of ["dormant", "owner,dormant", "dormant, owner"]) {
+        const inactive = nftInputTable("inet sleeping", "drop", flags);
+        const parsed = parseNftInputs(inactive, active);
+        assert.equal(parsed.statusText, "Input defaults: IPv4 ACCEPT, IPv6 unknown");
+        assert.ok(parsed.notices.some(n => n.id === "nft-input-policy"));
+    }
+});
+
+test("nftables ignores policy-like text in comments and lists dormant tables separately", () => {
+    const active = [
+        "table inet regular {",
+        '\tcomment "}"',
+        "\tchain inbound {",
+        "\t\ttype filter hook input priority filter; policy accept;",
+        '\t\tcomment "type filter hook input priority 0; policy drop;"',
+        "\t}",
+        "}",
+    ].join("\n");
+    const sleeping = nftInputTable("inet sleeping", "drop", "dormant");
+    const result = parseNftInputs(sleeping, active);
+    assert.equal(result.statusText, "Input defaults: IPv4 ACCEPT, IPv6 ACCEPT");
+    assert.equal(result.active, false);
+    assert.doesNotMatch(result.policySummary, /sleeping/);
+    assert.equal(Object.fromEntries(result.details)["Dormant tables"], "inet sleeping");
+});
+
+test("nftables reports no active input filter when only a dormant table has rules", () => {
+    const dormant = nftInputTable("inet custom", "drop", "dormant")
+        .replace("policy drop;", "policy drop;\n\t\ttcp dport 443 accept # handle 9");
+    const persist = backend.parsePersistenceReport(
+        "MECHANISM=nftables.service\nSAVE=saved\nBOOT=enabled\nTABLES=inet custom,"
+    );
+    const parsed = backend.parseNftablesRuleset(dormant, persist);
+    assert.equal(parsed.statusText, "Input defaults: IPv4 unknown, IPv6 unknown");
+    assert.equal(parsed.active, false);
+    assert.equal(parsed.tone, "warning");
+    assert.ok(parsed.notices.some(n => n.id === "nft-no-input-hook"));
+    assert.equal(parsed.summary, "Rules: 1 total · 0 in active tables · 1 in dormant tables");
+    assert.equal(parsed.rows[0].cells[0].badge, "Dormant");
+    assert.match(parsed.chains[0].label, /\(dormant\)$/);
+    assert.equal(parsed.chains[0].value, "inet custom/inbound");
+    assert.equal(parsed.rows.length, 1);
+});
+
+test("nftables counts rules by family and table while keeping read-only labels", () => {
+    const active = nftInputTable("ip shared", "drop")
+        .replace("policy drop;", "policy drop;\n\t\ttcp dport 443 accept # handle 3");
+    const asleep = nftInputTable("ip6 shared", "drop", "dormant")
+        .replace("policy drop;", "policy drop;\n\t\ttcp dport 22 accept # handle 7");
+    const parsed = parseNftInputs(asleep, active);
+    assert.equal(parsed.summary, "Rules (read-only): 2 total · 1 in active tables · 1 in dormant tables");
+    assert.equal(parsed.rows[0].cells[0].badge, "Read-only · Dormant");
+    assert.ok(parsed.rows[0].filterText.includes("dormant"));
+    assert.equal(parsed.rows[1].cells[0].badge, "Read-only");
+    assert.ok(parsed.rows.every(row => row.deleteSpec.disabled));
+    assert.equal(parsed.statusText, "Input defaults: IPv4 DROP, IPv6 unknown");
 });
 
 test("firewalld parser distinguishes runtime-only, permanent-only, and runtime+permanent entries", () => {

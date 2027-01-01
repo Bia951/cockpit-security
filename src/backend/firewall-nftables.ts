@@ -73,14 +73,6 @@ function summarizeNftablesPolicies(hookChains: ParsedNftChain[]): string {
     return [...groups.entries()].map(([table, policies]) => `${table}: ${policies.join(", ")}`).join("; ");
 }
 
-function describeNftablesPolicy(policy: string): string {
-    if (policy === "drop")
-        return _("Input default drop");
-    if (policy === "accept")
-        return _("Input default accept");
-    return policy ? cockpit.format(_("Input $0"), policy) : _("No input policy");
-}
-
 function extractNftVerdict(spec: string): string {
     const match = spec.match(/\b(accept|drop|reject|return|masquerade|snat|dnat|redirect|jump\s+\S+|goto\s+\S+)\b/i);
     return match ? match[1] : "";
@@ -91,6 +83,7 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
     const rules: ParsedNftRule[] = [];
     const stack: Array<{ type: "table"; family: string; table: string } | ParsedNftChain | { type: "other" }> = [];
     const foreignTables = new Map<string, string>();
+    const dormantTables = new Set<string>();
 
     String(output || "").split(/\r?\n/).forEach(line => {
         const trimmed = line.trim();
@@ -103,10 +96,13 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
             return;
         }
 
-        if (trimmed.startsWith("#"))
+        // A table or chain comment may contain braces or look like a declaration.
+        if (trimmed.startsWith("#") || /^comment\s+".*";?$/.test(trimmed))
             return;
 
         const current = stack[stack.length - 1];
+        if (current?.type === "table" && /^flags\s+[^;#]*\bdormant\b/.test(trimmed))
+            dormantTables.add(`${current.family} ${current.table}`);
         if (current && current.type === "chain") {
             const handleMatch = trimmed.match(/^(.*?)#\s*handle\s+(\d+)\s*$/);
             if (handleMatch) {
@@ -120,15 +116,14 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
                 return;
             }
 
-            const typeMatch = trimmed.match(/\btype\s+(\S+)\s/);
-            const policyMatch = trimmed.match(/\bpolicy\s+([a-z-]+)/i);
-            const hookMatch = trimmed.match(/\bhook\s+(\S+?)\s/);
-            if (typeMatch)
-                current.kind = typeMatch[1];
-            if (policyMatch)
-                current.policy = policyMatch[1];
-            if (hookMatch)
-                current.hook = hookMatch[1];
+            const declaration = trimmed.match(/^type\s+(\S+)\s+hook\s+(\S+)/);
+            if (declaration) {
+                current.kind = declaration[1];
+                current.hook = declaration[2];
+            }
+            const policy = trimmed.match(/^(?:type\s+[^;]+;\s*)?policy\s+([^;\s]+)\s*(?:;|$)/);
+            if (policy)
+                current.policy = policy[1];
         }
 
         const opensBlock = trimmed.includes("{");
@@ -155,7 +150,7 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
                     name: chainMatch[1],
                     policy: "",
                     hook: "",
-                    kind: "filter",
+                    kind: "",
                     foreign,
                     docker: /^DOCKER/i.test(chainMatch[1]),
                 };
@@ -181,11 +176,16 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         : [];
     const editableKeySet = new Set(editableChains.map(c => `${c.family} ${c.table}/${c.name}`));
 
-    const hookChains = chains.filter(chain => chain.hook);
+    const hookChains = chains.filter(c => c.hook && !dormantTables.has(`${c.family} ${c.table}`));
     const policySummary = summarizeNftablesPolicies(hookChains);
     const unpersisted = persist.state === "pending" || persist.state === "missing";
-    const inputChains = hookChains.filter(chain => chain.hook === "input");
-    const inputFiltered = inputChains.length > 0 && inputChains.every(chain => chain.policy === "drop");
+
+    const inputChains = hookChains.filter(chain =>
+        chain.hook === "input" && chain.kind === "filter" && ["inet", "ip", "ip6"].includes(chain.family)
+    );
+    const ipv4 = inputDefault(inputChains, "ip");
+    const ipv6 = inputDefault(inputChains, "ip6");
+    const inputFiltered = ipv4 === "DROP" && ipv6 === "DROP";
     const dockerChains = chains
         .filter(chain => chain.docker && !chain.foreign)
         .map(chain => `${chain.family} ${chain.table}/${chain.name}`);
@@ -230,22 +230,22 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
             detail: undeclaredTables.join(", "),
         });
     }
+    const statusText = cockpit.format(
+        _("Input defaults: IPv4 $0, IPv6 $1"), ipv4 ?? _("unknown"), ipv6 ?? _("unknown")
+    );
     if (inputChains.length === 0) {
         notices.push({
             id: "nft-no-input-hook",
             variant: "warning",
-            title: _("No input hook chain detected in nftables."),
-            detail: _("There is no nftables-level inbound filter policy active."),
+            title: _("No active IPv4 or IPv6 nftables input filter chain was detected."),
+            detail: _("Verify that incoming traffic is protected by another firewall mechanism."),
         });
     } else if (!inputFiltered) {
         notices.push({
-            id: "nft-input-accept",
+            id: "nft-input-policy",
             variant: "warning",
-            title: cockpit.format(
-                _("Input hook chain default policy is $0."),
-                inputChains.map(c => c.policy || _("none")).join(", ")
-            ),
-            detail: _("Inbound traffic is accepted by default unless explicitly dropped by rules."),
+            title: statusText,
+            detail: _("These are base-chain defaults. Individual rules may still filter incoming traffic."),
         });
     }
     if (dockerChains.length) {
@@ -279,6 +279,7 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         : persist;
 
     const chainMap = new Map(chains.map(c => [`${c.family} ${c.table}/${c.name}`, c]));
+    let dormantRuleCount = 0;
     const rows: FirewallRuleRow[] = rules.map(rule => {
         const key = `${rule.family} ${rule.table}/${rule.chain}`;
         const chainInfo = chainMap.get(key);
@@ -296,6 +297,11 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         } else if (!editable) {
             badge = _("Read-only");
             disabledReason = _("Table is not managed by nftables.service");
+        }
+
+        if (dormantTables.has(`${rule.family} ${rule.table}`)) {
+            dormantRuleCount++;
+            badge = [badge, _("Dormant")].filter(Boolean).join(" · ");
         }
 
         return {
@@ -338,21 +344,14 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
     return {
         kind: "ok",
         active: serviceManaged && inputFiltered,
-        statusText: inputChains.length ? describeNftablesPolicy(inputChains[0].policy) : _("No input filter"),
+        statusText,
         tone: inputFiltered && !readOnly && !unpersisted ? "success" : "warning",
-        summary: readOnly
-            ? cockpit.format(
-                cockpit.ngettext(
-                    "$0 rule detected (read-only).",
-                    "$0 rules detected (read-only).",
-                    rules.length
-                ),
-                rules.length
-            )
-            : cockpit.format(
-                cockpit.ngettext("$0 nftables rule active.", "$0 nftables rules active.", rules.length),
-                rules.length
-            ),
+        summary: cockpit.format(
+            readOnly
+                ? _("Rules (read-only): $0 total · $1 in active tables · $2 in dormant tables")
+                : _("Rules: $0 total · $1 in active tables · $2 in dormant tables"),
+            rules.length, rules.length - dormantRuleCount, dormantRuleCount
+        ),
         policySummary,
         details: [
             [_("Rules"), String(rules.length)],
@@ -364,6 +363,7 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
                     .join(", ") || _("None"),
             ],
             ...(foreignNames.length ? [[_("External tables"), foreignNames.join(", ")] as [string, string]] : []),
+            ...(dormantTables.size ? [[_("Dormant tables"), [...dormantTables].join(", ")] as [string, string]] : []),
             formatPersistDetail(finalPersist),
         ],
         notices,
@@ -378,9 +378,10 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         categoryFilterLabel: _("All chains"),
         chains: orderedChains.map(chain => {
             const chainName = `${chain.family} ${chain.table}/${chain.name}`;
+            const label = chain.hook ? cockpit.format(_("$0 (hook $1)"), chainName, chain.hook) : chainName;
             return {
                 value: chainName,
-                label: chain.hook ? cockpit.format(_("$0 (hook $1)"), chainName, chain.hook) : chainName,
+                label: dormantTables.has(`${chain.family} ${chain.table}`) ? cockpit.format(_("$0 (dormant)"), label) : label,
                 family: (chain.family === "ip" || chain.family === "ip6" || chain.family === "inet" ? chain.family : "any"),
             };
         }),
@@ -390,6 +391,17 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         emptyText: _("No nftables rules configured."),
         serviceUnit: "nftables.service",
     };
+}
+
+// Summarize base-chain defaults only. A later chain can still drop traffic
+// accepted by an earlier one. Individual rules also affect the verdict.
+function inputDefault(chains: ParsedNftChain[], family: "ip" | "ip6"): "DROP" | "ACCEPT" | null {
+    const applicable = chains.filter(chain => chain.family === "inet" || chain.family === family);
+    if (applicable.some(chain => chain.policy === "drop"))
+        return "DROP";
+    if (applicable.length && applicable.every(chain => chain.policy === "accept"))
+        return "ACCEPT";
+    return null;
 }
 
 async function readNftablesPersistence(ctx: FirewallContext): Promise<FirewallPersistInfo> {
