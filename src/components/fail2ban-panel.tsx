@@ -531,7 +531,12 @@ export const Fail2BanPanel: React.FC<Fail2BanPanelProps> = ({
                         {ipsToDisplay.length === 0 ? (
                             <span className="security-subtle-text">{_("No IP addresses are currently banned in this jail.")}</span>
                         ) : (
-                            <LabelGroup numLabels={15}>
+                            <LabelGroup
+                                numLabels={15}
+                                aria-label={_("Banned IP addresses")}
+                                expandedText={_("Show less")}
+                                collapsedText={cockpit.format(_("$0 more"), "${remaining}")}
+                            >
                                 {ipsToDisplay.map(ip => (
                                     <Label
                                         key={ip}
@@ -568,7 +573,9 @@ export const Fail2BanPanel: React.FC<Fail2BanPanelProps> = ({
                     <ToolbarItem>
                         <SearchInput
                             id="fail2ban-jails-search"
+                            aria-label={_("Filter jails or banned IPs")}
                             placeholder={_("Filter jails or banned IPs")}
+                            resetButtonLabel={_("Clear")}
                             value={searchText}
                             onChange={(_ev, val) => setSearchText(val)}
                             onClear={() => setSearchText("")}
@@ -619,7 +626,7 @@ export const Fail2BanPanel: React.FC<Fail2BanPanelProps> = ({
                         }}
                     >
                         <Flex alignItems={{ default: "alignItemsCenter" }} spaceItems={{ default: "spaceItemsMd" }}>
-                            <CardTitle component="h2">Fail2Ban</CardTitle>
+                            <CardTitle component="h2">{_("Fail2Ban")}</CardTitle>
                             {switchControl}
                         </Flex>
                     </CardHeader>

@@ -1,0 +1,2029 @@
+# Cockpit Security Russian translations
+msgid ""
+msgstr ""
+"Project-Id-Version: cockpit-security\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"PO-Revision-Date: 2027-01-01 05:54+0000\n"
+"Last-Translator: Cockpit Security contributors\n"
+"Language-Team: Russian\n"
+
+#: src/index.html:8
+#: src/manifest.json:0
+msgid "Security"
+msgstr "Безопасность"
+
+#: src/manifest.json:0
+msgid "security"
+msgstr "безопасность"
+
+#: src/manifest.json:0
+msgid "firewall"
+msgstr "Межсетевой экран"
+
+#: src/manifest.json:0
+msgid "ufw"
+msgstr "ufw"
+
+#: src/manifest.json:0
+msgid "iptables"
+msgstr "iptables"
+
+#: src/manifest.json:0
+msgid "nftables"
+msgstr "nftables"
+
+#: src/manifest.json:0
+msgid "firewalld"
+msgstr "firewalld"
+
+#: src/manifest.json:0
+msgid "fail2ban"
+msgstr "fail2ban"
+
+#: src/manifest.json:0
+msgid "jail"
+msgstr "jail"
+
+#: src/manifest.json:0
+msgid "ban"
+msgstr "блокировка"
+
+#: src/manifest.json:0
+msgid "logs"
+msgstr "журналы"
+
+#: src/app.tsx:276
+msgid "Security sections"
+msgstr "Разделы безопасности"
+
+#: src/app.tsx:282
+msgid "Firewall"
+msgstr "Межсетевой экран"
+
+#: src/app.tsx:297
+#: src/components/fail2ban-panel.tsx:629
+msgid "Fail2Ban"
+msgstr "Fail2Ban"
+
+#: src/app.tsx:307
+msgid "Logs"
+msgstr "Журналы"
+
+#: src/app.tsx:315
+msgid "Firewall backend"
+msgstr "Подсистема межсетевого экрана"
+
+#: src/backend/fail2ban.ts:100
+msgid "Permanent"
+msgstr "Постоянный"
+
+#: src/backend/fail2ban.ts:102
+#: src/backend/fail2ban.ts:115
+msgid "$0 second"
+msgid_plural "$0 seconds"
+msgstr[0] "$0 секунда"
+msgstr[1] "$0 секунды"
+msgstr[2] "$0 секунд"
+
+#: src/backend/fail2ban.ts:105
+msgid "$0 day"
+msgid_plural "$0 days"
+msgstr[0] "$0 день"
+msgstr[1] "$0 дня"
+msgstr[2] "$0 дней"
+
+#: src/backend/fail2ban.ts:109
+msgid "$0 hour"
+msgid_plural "$0 hours"
+msgstr[0] "$0 час"
+msgstr[1] "$0 часа"
+msgstr[2] "$0 часов"
+
+#: src/backend/fail2ban.ts:113
+msgid "$0 minute"
+msgid_plural "$0 minutes"
+msgstr[0] "$0 минута"
+msgstr[1] "$0 минуты"
+msgstr[2] "$0 минут"
+
+#: src/backend/fail2ban.ts:170
+#: src/backend/system.ts:156
+msgid "Administrative access is required to communicate with the Fail2Ban socket."
+msgstr "Для связи через сокет Fail2Ban требуются права администратора."
+
+#: src/backend/fail2ban.ts:181
+msgid "Fail2Ban daemon is not running."
+msgstr "Демон Fail2Ban не запущен."
+
+#: src/backend/firewall-firewalld.ts:108
+msgid "Runtime + Permanent"
+msgstr "Текущая и постоянная"
+
+#: src/backend/firewall-firewalld.ts:111
+msgid "Runtime only"
+msgstr "Только текущая"
+
+#: src/backend/firewall-firewalld.ts:115
+msgid "Permanent only"
+msgstr "Только постоянная"
+
+#: src/backend/firewall-firewalld.ts:131
+#: src/backend/firewall-firewalld.ts:244
+msgid "Zone"
+msgstr "Зона"
+
+#: src/backend/firewall-firewalld.ts:132
+#: src/backend/firewall-firewalld.ts:152
+#: src/backend/firewall-firewalld.ts:261
+#: src/components/firewall-rule-modal.tsx:274
+msgid "Rich rule"
+msgstr "Расширенное правило"
+
+#: src/backend/firewall-firewalld.ts:133
+#: src/backend/firewall-firewalld.ts:255
+msgid "Configuration"
+msgstr "Настройка"
+
+#: src/backend/firewall-firewalld.ts:143
+msgid "firewalld $0 $1"
+msgstr "firewalld $0 $1"
+
+#: src/backend/firewall-firewalld.ts:144
+#: src/backend/firewall-iptables.ts:231
+#: src/backend/firewall-nftables.ts:326
+#: src/backend/firewall-ufw.ts:116
+#: src/components/firewall-panel.tsx:299
+#: src/components/firewall-panel.tsx:549
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/backend/firewall-firewalld.ts:150
+#: src/backend/firewall-firewalld.ts:259
+#: src/components/firewall-rule-modal.tsx:266
+msgid "Service"
+msgstr "Служба"
+
+#: src/backend/firewall-firewalld.ts:151
+#: src/backend/firewall-firewalld.ts:260
+#: src/backend/firewall-iptables.ts:275
+#: src/components/firewall-rule-modal.tsx:258
+#: src/components/firewall-rule-modal.tsx:398
+msgid "Port"
+msgstr "Порт"
+
+#: src/backend/firewall-firewalld.ts:155
+msgid "Forward port"
+msgstr "Перенаправление порта"
+
+#: src/backend/firewall-firewalld.ts:156
+msgid "Source port"
+msgstr "Порт источника"
+
+#: src/backend/firewall-firewalld.ts:157
+#: src/backend/firewall-iptables.ts:273
+#: src/components/firewall-rule-modal.tsx:417
+msgid "Protocol"
+msgstr "Протокол"
+
+#: src/backend/firewall-firewalld.ts:158
+msgid "ICMP block"
+msgstr "Блокировка ICMP"
+
+#: src/backend/firewall-firewalld.ts:180
+msgid "firewalld is not running."
+msgstr "Служба firewalld не запущена."
+
+#: src/backend/firewall-firewalld.ts:181
+msgid "Showing permanent configuration. Enable firewalld to activate packet filtering."
+msgstr "Показана постоянная конфигурация. Включите firewalld для фильтрации пакетов."
+
+#: src/backend/firewall-firewalld.ts:189
+msgid "$0 runtime-only entry has not been saved to permanent configuration."
+msgid_plural "$0 runtime-only entries have not been saved to permanent configuration."
+msgstr[0] "$0 текущая запись не сохранена в постоянной конфигурации."
+msgstr[1] "$0 текущие записи не сохранены в постоянной конфигурации."
+msgstr[2] "$0 текущих записей не сохранено в постоянной конфигурации."
+
+#: src/backend/firewall-firewalld.ts:196
+msgid "Runtime-only entries will be lost on reload or reboot."
+msgstr "Записи только в текущей конфигурации будут потеряны при её перечитывании или перезагрузке системы."
+
+#: src/backend/firewall-firewalld.ts:198
+#: src/backend/firewall-firewalld.ts:440
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+msgid "Save runtime to permanent"
+msgstr "Сохранить текущую конфигурацию как постоянную"
+
+#: src/backend/firewall-firewalld.ts:206
+msgid "$0 permanent entry is not active in the current runtime configuration."
+msgid_plural "$0 permanent entries are not active in the current runtime configuration."
+msgstr[0] "$0 постоянная запись сейчас неактивна."
+msgstr[1] "$0 постоянные записи сейчас неактивны."
+msgstr[2] "$0 постоянных записей сейчас неактивны."
+
+#: src/backend/firewall-firewalld.ts:213
+msgid "Reload firewalld to apply permanent-only changes."
+msgstr "Перезагрузите конфигурацию firewalld, чтобы применить изменения постоянных настроек."
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "default"
+msgstr "по умолчанию"
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "active"
+msgstr "активно"
+
+#: src/backend/firewall-firewalld.ts:226
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/system.ts:184
+#: src/components/fail2ban-panel.tsx:386
+msgid "Running"
+msgstr "Работает"
+
+#: src/backend/firewall-firewalld.ts:230
+msgid "Zone $0 has $1 entry."
+msgid_plural "Zone $0 has $1 entries."
+msgstr[0] "В зоне $0 есть $1 запись."
+msgstr[1] "В зоне $0 есть $1 записи."
+msgstr[2] "В зоне $0 есть $1 записей."
+
+#: src/backend/firewall-firewalld.ts:238
+msgid "firewalld is stopped; showing permanent configuration for zone $0."
+msgstr "Служба firewalld остановлена. Показана постоянная конфигурация зоны $0."
+
+#: src/backend/firewall-firewalld.ts:240
+msgid "Zone $0 (target: $1)"
+msgstr "Зона $0 (цель: $1)"
+
+#: src/backend/firewall-firewalld.ts:241
+msgid "Zone $0"
+msgstr "Зона $0"
+
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/firewall-ufw.ts:133
+#: src/components/fail2ban-panel.tsx:640
+#: src/components/firewall-panel.tsx:706
+#: src/components/firewall-panel.tsx:719
+msgid "Status"
+msgstr "Статус"
+
+#: src/backend/firewall-firewalld.ts:245
+#: src/backend/firewall-iptables.ts:272
+msgid "Target"
+msgstr "Цель"
+
+#: src/backend/firewall-firewalld.ts:246
+msgid "Interfaces"
+msgstr "Интерфейсы"
+
+#: src/backend/firewall-firewalld.ts:247
+msgid "Sources"
+msgstr "Источники"
+
+#: src/backend/firewall-firewalld.ts:248
+msgid "Masquerade"
+msgstr "Маскарадинг"
+
+#: src/backend/firewall-firewalld.ts:249
+#: src/backend/firewall-types.ts:214
+#: src/backend/firewall-types.ts:227
+#: src/backend/firewall-ufw.ts:137
+msgid "Persistence"
+msgstr "Сохранение настроек"
+
+#: src/backend/firewall-firewalld.ts:249
+msgid "Managed by firewalld (/etc/firewalld)"
+msgstr "Управляется firewalld (/etc/firewalld)"
+
+#: src/backend/firewall-firewalld.ts:253
+#: src/components/firewall-rule-modal.tsx:254
+msgid "Type"
+msgstr "Тип"
+
+#: src/backend/firewall-firewalld.ts:254
+msgid "Service / Rule"
+msgstr "Служба / правило"
+
+#: src/backend/firewall-firewalld.ts:262
+msgid "Other"
+msgstr "Прочее"
+
+#: src/backend/firewall-firewalld.ts:264
+msgid "All types"
+msgstr "Все типы"
+
+#: src/backend/firewall-firewalld.ts:271
+msgid "No services, ports, or rich rules configured in zone $0."
+msgstr "В зоне $0 не настроены службы, порты или расширенные правила."
+
+#: src/backend/firewall-firewalld.ts:289
+#: src/backend/firewall-nftables.ts:439
+#: src/backend/firewall-ufw.ts:164
+msgid "Add rule"
+msgstr "Добавить правило"
+
+#: src/backend/firewall-firewalld.ts:290
+msgid "Add firewalld entry"
+msgstr "Добавить запись firewalld"
+
+#: src/backend/firewall-firewalld.ts:291
+msgid "Changes are written to both runtime and permanent configuration for the selected zone."
+msgstr "Изменения записываются в текущую и постоянную конфигурации выбранной зоны."
+
+#: src/backend/firewall-firewalld.ts:346
+msgid "Add service $0"
+msgstr "Добавить службу $0"
+
+#: src/backend/firewall-firewalld.ts:350
+msgid "Persist service $0"
+msgstr "Сохранить службу $0 в постоянной конфигурации"
+
+#: src/backend/firewall-firewalld.ts:372
+msgid "Add firewalld rich rule"
+msgstr "Добавить расширенное правило firewalld"
+
+#: src/backend/firewall-firewalld.ts:376
+msgid "Persist firewalld rich rule"
+msgstr "Сохранить расширенное правило firewalld в постоянной конфигурации"
+
+#: src/backend/firewall-firewalld.ts:387
+msgid "Allow port $0"
+msgstr "Разрешить порт $0"
+
+#: src/backend/firewall-firewalld.ts:391
+msgid "Persist port $0"
+msgstr "Сохранить порт $0 в постоянной конфигурации"
+
+#: src/backend/firewall-firewalld.ts:405
+msgid "Remove runtime entry $0"
+msgstr "Удалить текущую запись $0"
+
+#: src/backend/firewall-firewalld.ts:411
+msgid "Remove permanent entry $0"
+msgstr "Удалить постоянную запись $0"
+
+#: src/backend/firewall-firewalld.ts:421
+#: src/backend/firewall-firewalld.ts:422
+msgid "Enable firewalld"
+msgstr "Включить firewalld"
+
+#: src/backend/firewall-firewalld.ts:423
+msgid "Enable firewalld?"
+msgstr "Включить firewalld?"
+
+#: src/backend/firewall-firewalld.ts:424
+msgid "Enabling firewalld starts and enables firewalld.service. Verify that SSH and Cockpit services are allowed in your active zone."
+msgstr "Служба firewalld.service будет запущена и включена при загрузке. Убедитесь, что в активной зоне разрешены службы SSH и Cockpit."
+
+#: src/backend/firewall-firewalld.ts:425
+#: src/backend/firewall-ufw.ts:246
+msgid "Enable"
+msgstr "Включить"
+
+#: src/backend/firewall-firewalld.ts:428
+#: src/backend/firewall-firewalld.ts:429
+msgid "Disable firewalld"
+msgstr "Отключить firewalld"
+
+#: src/backend/firewall-firewalld.ts:430
+msgid "Disable firewalld?"
+msgstr "Отключить firewalld?"
+
+#: src/backend/firewall-firewalld.ts:431
+msgid "Disabling firewalld stops firewalld.service immediately. Inbound traffic will no longer be filtered by firewalld."
+msgstr "Служба firewalld.service будет немедленно остановлена. firewalld перестанет фильтровать входящий трафик."
+
+#: src/backend/firewall-firewalld.ts:432
+#: src/backend/firewall-ufw.ts:253
+msgid "Disable"
+msgstr "Отключить"
+
+#: src/backend/firewall-firewalld.ts:436
+#: src/backend/firewall-firewalld.ts:437
+msgid "Reload firewalld"
+msgstr "Перезагрузить конфигурацию firewalld"
+
+#: src/backend/firewall-firewalld.ts:441
+msgid "Save runtime configuration to permanent"
+msgstr "Сохранить текущую конфигурацию как постоянную"
+
+#: src/backend/firewall-firewalld.ts:442
+msgid "Save runtime configuration to permanent?"
+msgstr "Сохранить текущую конфигурацию как постоянную?"
+
+#: src/backend/firewall-firewalld.ts:443
+msgid "This writes the current runtime firewalld configuration to disk so it persists across reloads and reboots."
+msgstr "Текущая конфигурация firewalld будет записана на диск и сохранится при перечитывании настроек и перезагрузке системы."
+
+#: src/backend/firewall-firewalld.ts:444
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/backend/firewall-iptables.ts:143
+msgid "Undefined"
+msgstr "Не определено"
+
+#: src/backend/firewall-iptables.ts:146
+#: src/backend/firewall-ufw.ts:131
+msgid "Not available"
+msgstr "Недоступно"
+
+#: src/backend/firewall-iptables.ts:158
+msgid "Rules are managed by $0."
+msgstr "Правилами управляет $0."
+
+#: src/backend/firewall-iptables.ts:159
+msgid "Direct changes in iptables may be overwritten when the firewall manager reloads."
+msgstr "При перезагрузке диспетчера межсетевого экрана прямые изменения в iptables могут быть перезаписаны."
+
+#: src/backend/firewall-iptables.ts:166
+msgid "No inbound filtering is configured on the INPUT chain."
+msgstr "В цепочке INPUT не настроена фильтрация входящего трафика."
+
+#: src/backend/firewall-iptables.ts:167
+msgid "The INPUT policy is ACCEPT and no INPUT rules exist; all inbound traffic is accepted."
+msgstr "Политика INPUT — ACCEPT, правил в цепочке INPUT нет. Весь входящий трафик разрешён."
+
+#: src/backend/firewall-iptables.ts:176
+msgid "Saved rules file not found ($0)."
+msgstr "Файл сохранённых правил не найден ($0)."
+
+#: src/backend/firewall-iptables.ts:177
+msgid "Runtime rules differ from the saved rules file ($0)."
+msgstr "Текущие правила отличаются от сохранённых в файле ($0)."
+
+#: src/backend/firewall-iptables.ts:178
+msgid "Unsaved runtime changes will be lost on reboot."
+msgstr "Несохранённые изменения будут потеряны при перезагрузке."
+
+#: src/backend/firewall-iptables.ts:180
+#: src/backend/firewall-iptables.ts:431
+#: src/backend/firewall-iptables.ts:435
+#: src/backend/firewall-nftables.ts:266
+#: src/backend/firewall-nftables.ts:512
+#: src/backend/firewall-nftables.ts:519
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+#: src/components/firewall-panel.tsx:672
+msgid "Save rules"
+msgstr "Сохранить правила"
+
+#: src/backend/firewall-iptables.ts:186
+msgid "Rules are not configured to reload automatically at boot."
+msgstr "Автоматическая загрузка правил при запуске не настроена."
+
+#: src/backend/firewall-iptables.ts:187
+msgid "Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."
+msgstr "Службы netfilter-persistent.service и iptables.service отключены. Для восстановления правил при перезагрузке недостаточно сохранить файл."
+
+#: src/backend/firewall-iptables.ts:200
+#: src/backend/firewall-iptables.ts:201
+msgid "any"
+msgstr "любой"
+
+#: src/backend/firewall-iptables.ts:220
+#: src/backend/firewall-iptables.ts:271
+#: src/backend/firewall-nftables.ts:313
+#: src/components/firewall-rule-modal.tsx:349
+msgid "Chain"
+msgstr "Цепочка"
+
+#: src/backend/firewall-iptables.ts:221
+msgid "Full rule specification"
+msgstr "Полное описание правила"
+
+#: src/backend/firewall-iptables.ts:222
+msgid "Destination"
+msgstr "Назначение"
+
+#: src/backend/firewall-iptables.ts:223
+msgid "Management"
+msgstr "Управление"
+
+#: src/backend/firewall-iptables.ts:223
+#: src/backend/firewall-iptables.ts:233
+#: src/backend/firewall-nftables.ts:295
+msgid "Managed by Docker"
+msgstr "Управляется Docker"
+
+#: src/backend/firewall-iptables.ts:230
+msgid "iptables rule in chain $0"
+msgstr "Правило iptables в цепочке $0"
+
+#: src/backend/firewall-iptables.ts:239
+#: src/backend/firewall-nftables.ts:359
+msgid "Default policies"
+msgstr "Политики по умолчанию"
+
+#: src/backend/firewall-iptables.ts:240
+#: src/backend/firewall-nftables.ts:358
+#: src/backend/firewall-ufw.ts:136
+#: src/components/firewall-panel.tsx:754
+msgid "Rules"
+msgstr "Правила"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:361
+msgid "Chains"
+msgstr "Цепочки"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:364
+msgid "None"
+msgstr "Нет"
+
+#: src/backend/firewall-iptables.ts:242
+msgid "Implementation"
+msgstr "Реализация"
+
+#: src/backend/firewall-iptables.ts:243
+msgid "Docker chains"
+msgstr "Цепочки Docker"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "No inbound filtering"
+msgstr "Нет фильтрации входящего трафика"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "INPUT $0"
+msgstr "INPUT $0"
+
+#: src/backend/firewall-iptables.ts:259
+msgid "INPUT policy is $0 with $1 rule."
+msgid_plural "INPUT policy is $0 with $1 rules."
+msgstr[0] "Политика INPUT: $0, $1 правило."
+msgstr[1] "Политика INPUT: $0, $1 правила."
+msgstr[2] "Политика INPUT: $0, $1 правил."
+
+#: src/backend/firewall-iptables.ts:274
+msgid "Source"
+msgstr "Источник"
+
+#: src/backend/firewall-iptables.ts:276
+#: src/backend/firewall-nftables.ts:373
+msgid "Rule"
+msgstr "Правило"
+
+#: src/backend/firewall-iptables.ts:280
+#: src/backend/firewall-nftables.ts:378
+msgid "All chains"
+msgstr "Все цепочки"
+
+#: src/backend/firewall-iptables.ts:289
+msgid "No iptables rules configured."
+msgstr "Правила iptables не настроены."
+
+#: src/backend/firewall-iptables.ts:341
+msgid "Save iptables rules"
+msgstr "Сохранить правила iptables"
+
+#: src/backend/firewall-iptables.ts:346
+msgid "Save iptables rules to $0"
+msgstr "Сохранить правила iptables в $0"
+
+#: src/backend/firewall-iptables.ts:355
+msgid "Insert rule"
+msgstr "Вставить правило"
+
+#: src/backend/firewall-iptables.ts:356
+msgid "Insert iptables rule"
+msgstr "Вставить правило iptables"
+
+#: src/backend/firewall-iptables.ts:357
+msgid "The rule is inserted at the top of the selected chain and takes effect immediately. Use Save rules to persist across reboots."
+msgstr "Правило вставляется в начало выбранной цепочки и сразу вступает в силу. Нажмите «Сохранить правила», чтобы оно действовало после перезагрузки."
+
+#: src/backend/firewall-iptables.ts:407
+msgid "Insert iptables rule into $0"
+msgstr "Вставить правило iptables в $0"
+
+#: src/backend/firewall-iptables.ts:418
+msgid "Delete iptables rule from $0"
+msgstr "Удалить правило iptables из $0"
+
+#: src/backend/firewall-iptables.ts:426
+msgid "Note: rules are currently managed by $0, and saving directly may conflict with it."
+msgstr "Примечание: правилами управляет $0. Прямое сохранение может вызвать конфликт."
+
+#: src/backend/firewall-iptables.ts:433
+msgid "Save iptables rules?"
+msgstr "Сохранить правила iptables?"
+
+#: src/backend/firewall-iptables.ts:434
+msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
+msgstr "Текущие правила iptables будут записаны в файл для восстановления после перезагрузки."
+
+#: src/backend/firewall-nftables.ts:246
+#: src/backend/firewall-nftables.ts:67
+msgid "none"
+msgstr "нет"
+
+#: src/backend/firewall-nftables.ts:71
+msgid "No filter hook chains detected"
+msgstr "Не обнаружены цепочки с хуком фильтрации"
+
+#: src/backend/firewall-nftables.ts:78
+msgid "Input default drop"
+msgstr "По умолчанию отбрасывать входящие пакеты"
+
+#: src/backend/firewall-nftables.ts:80
+msgid "Input default accept"
+msgstr "По умолчанию принимать входящие пакеты"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "Input $0"
+msgstr "Вход: $0"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "No input policy"
+msgstr "Нет политики для входящего трафика"
+
+#: src/backend/firewall-nftables.ts:204
+msgid "nftables.service is not enabled."
+msgstr "Служба nftables.service отключена."
+
+#: src/backend/firewall-nftables.ts:205
+msgid "Rules are shown read-only because nftables.service does not manage the host firewall. Use the iptables backend or enable nftables.service first."
+msgstr "Правила доступны только для чтения, так как nftables.service не управляет межсетевым экраном узла. Используйте iptables или сначала включите nftables.service."
+
+#: src/backend/firewall-nftables.ts:213
+msgid "Tables managed by $0 detected ($1)."
+msgstr "Обнаружены таблицы под управлением $0 ($1)."
+
+#: src/backend/firewall-nftables.ts:214
+msgid "Foreign tables are shown read-only and saving is disabled to prevent duplicating iptables or Docker rules into /etc/nftables.conf."
+msgstr "Внешние таблицы доступны только для чтения. Сохранение отключено во избежание дублирования правил iptables или Docker в /etc/nftables.conf."
+
+#: src/backend/firewall-nftables.ts:221
+msgid "$0 contains \"flush ruleset\"."
+msgstr "В $0 есть команда «flush ruleset»."
+
+#: src/backend/firewall-nftables.ts:222
+msgid "Starting or reloading nftables.service will clear all live rules, including tables created by iptables or Docker."
+msgstr "При запуске или перезагрузке конфигурации nftables.service будут удалены все активные правила, включая таблицы, созданные iptables или Docker."
+
+#: src/backend/firewall-nftables.ts:229
+msgid "Tables not declared in $0 are read-only."
+msgstr "Таблицы, не объявленные в $0, доступны только для чтения."
+
+#: src/backend/firewall-nftables.ts:237
+msgid "No input hook chain detected in nftables."
+msgstr "В nftables не обнаружено цепочек с хуком input."
+
+#: src/backend/firewall-nftables.ts:238
+msgid "There is no nftables-level inbound filter policy active."
+msgstr "В nftables нет активной политики фильтрации входящего трафика."
+
+#: src/backend/firewall-nftables.ts:245
+msgid "Input hook chain default policy is $0."
+msgstr "Политика по умолчанию для цепочки с хуком input: $0."
+
+#: src/backend/firewall-nftables.ts:248
+msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
+msgstr "Входящий трафик разрешён по умолчанию, если правила явно не предписывают отбрасывать пакеты."
+
+#: src/backend/firewall-nftables.ts:255
+msgid "Docker chains detected ($0)."
+msgstr "Обнаружены цепочки Docker ($0)."
+
+#: src/backend/firewall-nftables.ts:256
+msgid "Docker-managed chains are read-only."
+msgstr "Цепочки под управлением Docker доступны только для чтения."
+
+#: src/backend/firewall-nftables.ts:263
+msgid "Runtime rules differ from $0."
+msgstr "Текущие правила отличаются от правил в $0."
+
+#: src/backend/firewall-nftables.ts:264
+msgid "Save rules to persist your changes across reboots."
+msgstr "Сохраните правила, чтобы изменения действовали после перезагрузки."
+
+#: src/backend/firewall-nftables.ts:275
+msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
+msgstr "$0 управляется извне. Сохранение nftables приведёт к перезаписи или дублированию внешних правил."
+
+#: src/backend/firewall-nftables.ts:292
+msgid "Managed by $0"
+msgstr "Управляется $0"
+
+#: src/backend/firewall-nftables.ts:297
+#: src/components/firewall-panel.tsx:691
+msgid "Read-only"
+msgstr "Только чтение"
+
+#: src/backend/firewall-nftables.ts:298
+msgid "Table is not managed by nftables.service"
+msgstr "Таблица вне управления nftables.service"
+
+#: src/backend/firewall-nftables.ts:312
+msgid "Table"
+msgstr "Таблица"
+
+#: src/backend/firewall-nftables.ts:314
+#: src/backend/firewall-nftables.ts:374
+msgid "Handle"
+msgstr "Дескриптор"
+
+#: src/backend/firewall-nftables.ts:315
+msgid "Expression"
+msgstr "Выражение"
+
+#: src/backend/firewall-nftables.ts:316
+#: src/backend/firewall-types.ts:189
+msgid "Access"
+msgstr "Доступ"
+
+#: src/backend/firewall-nftables.ts:325
+msgid "nftables rule #$0 in $1"
+msgstr "Правило nftables № $0 в $1"
+
+#: src/backend/firewall-nftables.ts:341
+msgid "No input filter"
+msgstr "Нет входного фильтра"
+
+#: src/backend/firewall-nftables.ts:345
+msgid "$0 rule detected (read-only)."
+msgid_plural "$0 rules detected (read-only)."
+msgstr[0] "Обнаружено: $0 правило (только чтение)."
+msgstr[1] "Обнаружено: $0 правила (только чтение)."
+msgstr[2] "Обнаружено: $0 правил (только чтение)."
+
+#: src/backend/firewall-nftables.ts:353
+msgid "$0 nftables rule active."
+msgid_plural "$0 nftables rules active."
+msgstr[0] "Активно $0 правило nftables."
+msgstr[1] "Активны $0 правила nftables."
+msgstr[2] "Активно $0 правил nftables."
+
+#: src/backend/firewall-nftables.ts:366
+msgid "External tables"
+msgstr "Внешние таблицы"
+
+#: src/backend/firewall-nftables.ts:371
+msgid "Table / Chain"
+msgstr "Таблица / цепочка"
+
+#: src/backend/firewall-nftables.ts:372
+msgid "Verdict"
+msgstr "Решение"
+
+#: src/backend/firewall-nftables.ts:383
+msgid "$0 (hook $1)"
+msgstr "$0 (хук $1)"
+
+#: src/backend/firewall-nftables.ts:390
+msgid "No nftables rules configured."
+msgstr "Правила nftables не настроены."
+
+#: src/backend/firewall-nftables.ts:430
+msgid "Save nftables rules to $0"
+msgstr "Сохранить правила nftables в $0"
+
+#: src/backend/firewall-nftables.ts:440
+msgid "Add nftables rule"
+msgstr "Добавить правило nftables"
+
+#: src/backend/firewall-nftables.ts:441
+msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
+msgstr "Правило сразу добавляется в конец выбранной цепочки. Нажмите «Сохранить правила», чтобы записать его в /etc/nftables.conf."
+
+#: src/backend/firewall-nftables.ts:483
+msgid "Add nftables rule to $0"
+msgstr "Добавить правило nftables в $0"
+
+#: src/backend/firewall-nftables.ts:503
+msgid "Delete nftables rule #$0"
+msgstr "Удалить правило nftables № $0"
+
+#: src/backend/firewall-nftables.ts:514
+msgid "Save nftables rules?"
+msgstr "Сохранить правила nftables?"
+
+#: src/backend/firewall-nftables.ts:516
+msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
+msgstr "Записать текущие правила в $0 и включить автозапуск nftables.service."
+
+#: src/backend/firewall-types.ts:189
+msgid "Administrative access is required to read rules."
+msgstr "Для чтения правил требуются права администратора."
+
+#: src/backend/firewall-types.ts:205
+msgid "Administrative access is required to read $0 rules."
+msgstr "Для чтения правил $0 требуются права администратора."
+
+#: src/backend/firewall-types.ts:214
+#: src/backend/system.ts:211
+#: src/backend/system.ts:213
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: src/backend/firewall-types.ts:217
+msgid "Persisted"
+msgstr "Сохранено на диске"
+
+#: src/backend/firewall-types.ts:218
+msgid "Managed by service"
+msgstr "Управляется службой"
+
+#: src/backend/firewall-types.ts:219
+msgid "Unsaved runtime changes"
+msgstr "Несохранённые изменения текущих правил"
+
+#: src/backend/firewall-types.ts:220
+msgid "No saved rules file"
+msgstr "Нет файла сохранённых правил"
+
+#: src/backend/firewall-types.ts:221
+msgid "Unreadable (administrative access required)"
+msgstr "Чтение недоступно (требуются права администратора)"
+
+#: src/backend/firewall-types.ts:222
+msgid "No persistence mechanism detected"
+msgstr "Механизм сохранения правил не обнаружен"
+
+#: src/backend/firewall-types.ts:223
+msgid "Unable to verify"
+msgstr "Не удалось проверить"
+
+#: src/backend/firewall-ufw.ts:82
+msgid "UFW is currently disabled."
+msgstr "Сейчас UFW отключён."
+
+#: src/backend/firewall-ufw.ts:83
+msgid "No UFW rules are actively filtering traffic until the firewall is enabled."
+msgstr "До включения межсетевого экрана правила UFW не фильтруют трафик."
+
+#: src/backend/firewall-ufw.ts:89
+msgid "Incoming traffic is allowed by default."
+msgstr "Входящий трафик разрешён по умолчанию."
+
+#: src/backend/firewall-ufw.ts:90
+msgid "The default incoming policy is set to allow."
+msgstr "Политика по умолчанию для входящего трафика — «Разрешить»."
+
+#: src/backend/firewall-ufw.ts:108
+#: src/components/firewall-rule-modal.tsx:459
+msgid "Comment"
+msgstr "Комментарий"
+
+#: src/backend/firewall-ufw.ts:109
+msgid "IP family"
+msgstr "Семейство IP"
+
+#: src/backend/firewall-ufw.ts:115
+msgid "UFW rule #$0 ($1 $2)"
+msgstr "Правило UFW № $0 ($1 $2)"
+
+#: src/backend/firewall-ufw.ts:123
+#: src/backend/firewall-ufw.ts:133
+msgid "Active"
+msgstr "Активно"
+
+#: src/backend/firewall-ufw.ts:127
+msgid "UFW is active with $0 rule."
+msgid_plural "UFW is active with $0 rules."
+msgstr[0] "UFW активен, действует $0 правило."
+msgstr[1] "UFW активен, действуют $0 правила."
+msgstr[2] "UFW активен, действует $0 правил."
+
+#: src/backend/firewall-ufw.ts:130
+msgid "UFW is disabled."
+msgstr "UFW отключён."
+
+#: src/backend/firewall-ufw.ts:134
+msgid "Default policy"
+msgstr "Политика по умолчанию"
+
+#: src/backend/firewall-ufw.ts:135
+msgid "Logging"
+msgstr "Журналирование"
+
+#: src/backend/firewall-ufw.ts:137
+msgid "Managed by UFW (/etc/ufw)"
+msgstr "Управляется UFW (/etc/ufw)"
+
+#: src/backend/firewall-ufw.ts:141
+msgid "#"
+msgstr "#"
+
+#: src/backend/firewall-ufw.ts:142
+msgid "To"
+msgstr "Куда"
+
+#: src/backend/firewall-ufw.ts:143
+#: src/components/firewall-rule-modal.tsx:367
+msgid "Action"
+msgstr "Действие"
+
+#: src/backend/firewall-ufw.ts:144
+#: src/components/firewall-rule-modal.tsx:382
+msgid "Direction"
+msgstr "Направление"
+
+#: src/backend/firewall-ufw.ts:145
+msgid "From"
+msgstr "Откуда"
+
+#: src/backend/firewall-ufw.ts:149
+msgid "All actions"
+msgstr "Все действия"
+
+#: src/backend/firewall-ufw.ts:154
+msgid "No UFW rules configured."
+msgstr "Правила UFW не настроены."
+
+#: src/backend/firewall-ufw.ts:154
+msgid "Enable UFW to view and manage active rules."
+msgstr "Включите UFW для просмотра активных правил и управления ими."
+
+#: src/backend/firewall-ufw.ts:165
+msgid "Add UFW rule"
+msgstr "Добавить правило UFW"
+
+#: src/backend/firewall-ufw.ts:166
+msgid "Rules take effect immediately and are saved automatically by UFW."
+msgstr "Правила вступают в силу сразу, и UFW сохраняет их автоматически."
+
+#: src/backend/firewall-ufw.ts:225
+msgid "UFW $0 $1"
+msgstr "UFW $0 $1"
+
+#: src/backend/firewall-ufw.ts:233
+msgid "Delete UFW rule #$0"
+msgstr "Удалить правило UFW № $0"
+
+#: src/backend/firewall-ufw.ts:242
+#: src/backend/firewall-ufw.ts:243
+msgid "Enable UFW"
+msgstr "Включить UFW"
+
+#: src/backend/firewall-ufw.ts:244
+msgid "Enable UFW firewall?"
+msgstr "Включить межсетевой экран UFW?"
+
+#: src/backend/firewall-ufw.ts:245
+msgid "Enabling UFW immediately applies its rules. Make sure your SSH and Cockpit web console ports are allowed before enabling to avoid losing remote access."
+msgstr "Правила UFW вступят в силу сразу после включения. Чтобы не потерять удалённый доступ, заранее убедитесь, что порты SSH и веб-консоли Cockpit разрешены."
+
+#: src/backend/firewall-ufw.ts:249
+#: src/backend/firewall-ufw.ts:250
+msgid "Disable UFW"
+msgstr "Отключить UFW"
+
+#: src/backend/firewall-ufw.ts:251
+msgid "Disable UFW firewall?"
+msgstr "Отключить межсетевой экран UFW?"
+
+#: src/backend/firewall-ufw.ts:252
+msgid "Disabling UFW stops all UFW packet filtering immediately. Inbound traffic will no longer be blocked by UFW."
+msgstr "При отключении UFW немедленно прекратит фильтрацию пакетов и больше не будет блокировать входящий трафик."
+
+#: src/backend/firewall-ufw.ts:257
+#: src/backend/firewall-ufw.ts:258
+msgid "Reload UFW"
+msgstr "Перезагрузить правила UFW"
+
+#: src/backend/logs.ts:22
+msgid "All services"
+msgstr "Все службы"
+
+#: src/backend/logs.ts:60
+msgid "Only emergency"
+msgstr "Только экстренные оповещения"
+
+#: src/backend/logs.ts:61
+msgid "Alert and above"
+msgstr "Оповещения и выше"
+
+#: src/backend/logs.ts:62
+msgid "Critical and above"
+msgstr "Критические оповещения и выше"
+
+#: src/backend/logs.ts:63
+msgid "Error and above"
+msgstr "Сообщения об ошибках и выше"
+
+#: src/backend/logs.ts:64
+msgid "Warning and above"
+msgstr "Предупреждающие сообщения и выше"
+
+#: src/backend/logs.ts:65
+msgid "Notice and above"
+msgstr "Уведомления и выше"
+
+#: src/backend/logs.ts:66
+msgid "Info and above"
+msgstr "Информационные сообщения и выше"
+
+#: src/backend/logs.ts:67
+msgid "Debug and above"
+msgstr "Отладочные сообщения и выше"
+
+#: src/backend/system.ts:33
+msgid "Install UFW to view and manage Uncomplicated Firewall rules."
+msgstr "Установите UFW для просмотра правил Uncomplicated Firewall и управления ими."
+
+#: src/backend/system.ts:50
+msgid "Install iptables to inspect and manage netfilter chains and rules."
+msgstr "Установите iptables для просмотра цепочек и правил netfilter и управления ими."
+
+#: src/backend/system.ts:61
+msgid "Install nftables to view and manage nftables tables, chains, and rules."
+msgstr "Установите nftables для просмотра таблиц, цепочек и правил nftables и управления ими."
+
+#: src/backend/system.ts:72
+msgid "Install firewalld to manage zones, services, ports, and rich rules."
+msgstr "Установите firewalld для управления зонами, службами, портами и расширенными правилами."
+
+#: src/backend/system.ts:83
+msgid "Install Fail2Ban to monitor jails and manage banned IP addresses."
+msgstr "Установите Fail2Ban для наблюдения за изоляторами (jail) и управления заблокированными IP-адресами."
+
+#: src/backend/system.ts:133
+msgid "$0 (exit $1)"
+msgstr "$0 (код выхода $1)"
+
+#: src/backend/system.ts:141
+#: src/backend/system.ts:152
+msgid "Command execution failed."
+msgstr "Не удалось выполнить команду."
+
+#: src/backend/system.ts:152
+msgid "Command completed."
+msgstr "Команда выполнена."
+
+#: src/backend/system.ts:158
+msgid "Administrative access is required for this operation."
+msgstr "Для этой операции требуются права администратора."
+
+#: src/backend/system.ts:160
+msgid "The required command or component was not found on this host."
+msgstr "На этом узле нет нужной команды или компонента."
+
+#: src/backend/system.ts:186
+msgid "Reloading"
+msgstr "Перезагрузка"
+
+#: src/backend/system.ts:189
+msgid "Starting"
+msgstr "Запуск"
+
+#: src/backend/system.ts:192
+msgid "Stopping"
+msgstr "Остановка"
+
+#: src/backend/system.ts:195
+#: src/components/fail2ban-panel.tsx:399
+msgid "Not running"
+msgstr "Не работает"
+
+#: src/backend/system.ts:197
+msgid "Failed"
+msgstr "Ошибка"
+
+#: src/backend/system.ts:200
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Enabled"
+msgstr "Включено"
+
+#: src/backend/system.ts:202
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/fail2ban-panel.tsx:654
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Disabled"
+msgstr "Отключено"
+
+#: src/backend/system.ts:204
+msgid "Static"
+msgstr "Статически"
+
+#: src/backend/system.ts:207
+msgid "Masked"
+msgstr "Скрыто"
+
+#: src/backend/system.ts:209
+msgid "Loaded"
+msgstr "Загружено"
+
+#: src/backend/system.ts:256
+#: src/components/firewall-panel.tsx:245
+msgid "$0 failed."
+msgstr "Ошибка: $0."
+
+#: src/backend/system.ts:312
+msgid "Port is required."
+msgstr "Укажите порт."
+
+#: src/backend/system.ts:323
+msgid "Enter a port number (e.g. 22) or range (e.g. 8000-8080 or 8000:8080)."
+msgstr "Введите номер порта (например, 22) или диапазон (например, 8000-8080 или 8000:8080)."
+
+#: src/backend/system.ts:337
+msgid "Port numbers must be between 1 and 65535."
+msgstr "Номера портов должны быть от 1 до 65535."
+
+#: src/backend/system.ts:347
+msgid "Range start port must be smaller than end port."
+msgstr "Начальный порт должен быть меньше конечного."
+
+#: src/backend/system.ts:408
+msgid "Enter a single IPv4 or IPv6 address without a CIDR prefix."
+msgstr "Введите один адрес IPv4 или IPv6 без префикса CIDR."
+
+#: src/backend/system.ts:423
+msgid "Enter a valid IP address or CIDR range (e.g. 192.0.2.10 or 192.0.2.0/24)."
+msgstr "Введите корректный IP-адрес или диапазон CIDR (например, 192.0.2.10 или 192.0.2.0/24)."
+
+#: src/backend/system.ts:424
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "Введите корректный адрес IPv4 или IPv6."
+
+#: src/backend/system.ts:434
+msgid "This chain requires an IPv4 address or CIDR range."
+msgstr "Для этой цепочки требуется адрес IPv4 или диапазон CIDR IPv4."
+
+#: src/backend/system.ts:435
+msgid "This chain requires an IPv6 address or CIDR range."
+msgstr "Для этой цепочки требуется адрес IPv6 или диапазон CIDR IPv6."
+
+#: src/backend/system.ts:446
+msgid "CIDR prefix must be between 0 and $0."
+msgstr "Длина префикса CIDR должна быть от 0 до $0."
+
+#: pkg/lib/superuser-dialogs.tsx:213
+#: pkg/lib/superuser-dialogs.tsx:250
+#: pkg/lib/superuser-dialogs.tsx:306
+#: src/components/confirm-dialog.tsx:96
+#: src/components/fail2ban-modals.tsx:147
+#: src/components/firewall-rule-modal.tsx:485
+#: src/components/install-dialog.tsx:252
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/components/fail2ban-modals.tsx:50
+msgid "IP address is required."
+msgstr "Укажите IP-адрес."
+
+#: src/components/fail2ban-modals.tsx:52
+msgid "Select a jail."
+msgstr "Выберите изолятор."
+
+#: src/components/fail2ban-modals.tsx:79
+msgid "Banned $0 in jail $1."
+msgstr "Адрес $0 заблокирован в изоляторе $1."
+
+#: src/components/fail2ban-modals.tsx:80
+#: src/components/fail2ban-panel.tsx:213
+msgid "Unbanned $0 from jail $1."
+msgstr "Адрес $0 разблокирован в изоляторе $1."
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:462
+msgid "Ban IP address"
+msgstr "Заблокировать IP-адрес"
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:465
+msgid "Unban IP address"
+msgstr "Разблокировать IP-адрес"
+
+#: src/components/fail2ban-modals.tsx:106
+#: src/components/fail2ban-panel.tsx:428
+msgid "Jail"
+msgstr "Изолятор (jail)"
+
+#: src/components/fail2ban-modals.tsx:119
+msgid "IP address"
+msgstr "IP-адрес"
+
+#: src/components/fail2ban-modals.tsx:130
+msgid "Enter an IPv4 or IPv6 address."
+msgstr "Введите адрес IPv4 или IPv6."
+
+#: src/components/fail2ban-modals.tsx:144
+#: src/components/fail2ban-panel.tsx:592
+msgid "Ban IP"
+msgstr "Заблокировать IP"
+
+#: src/components/fail2ban-modals.tsx:144
+msgid "Unban IP"
+msgstr "Разблокировать IP"
+
+#: src/components/fail2ban-panel.tsx:156
+msgid "Fail2Ban enabled and started."
+msgstr "Fail2Ban включён и запущен."
+
+#: src/components/fail2ban-panel.tsx:165
+msgid "Stop and disable Fail2Ban?"
+msgstr "Остановить и отключить Fail2Ban?"
+
+#: src/components/fail2ban-panel.tsx:166
+msgid "Stopping Fail2Ban disables intrusion-prevention monitoring and lifts active bans managed by Fail2Ban."
+msgstr "Остановка Fail2Ban отключит наблюдение для предотвращения вторжений и снимет все действующие блокировки Fail2Ban."
+
+#: src/components/fail2ban-panel.tsx:167
+msgid "Stop and disable"
+msgstr "Остановить и отключить"
+
+#: src/components/fail2ban-panel.tsx:173
+msgid "Fail2Ban stopped and disabled."
+msgstr "Fail2Ban остановлен и отключён."
+
+#: src/components/fail2ban-panel.tsx:182
+msgid "Fail2Ban configuration reloaded."
+msgstr "Конфигурация Fail2Ban перезагружена."
+
+#: src/components/fail2ban-panel.tsx:190
+msgid "Reloaded jail $0."
+msgstr "Изолятор $0 перезагружен."
+
+#: src/components/fail2ban-panel.tsx:203
+msgid "Unban $0 from $1?"
+msgstr "Разблокировать $0 в $1?"
+
+#: src/components/fail2ban-panel.tsx:204
+msgid "Traffic from $0 will be allowed again according to your firewall rules."
+msgstr "Трафик от $0 снова будет разрешён согласно правилам межсетевого экрана."
+
+#: src/components/fail2ban-panel.tsx:205
+msgid "Unban"
+msgstr "Разблокировать"
+
+#: src/components/fail2ban-panel.tsx:210
+msgid "Failed to unban IP address."
+msgstr "Не удалось разблокировать IP-адрес."
+
+#: src/components/fail2ban-panel.tsx:227
+msgid "Unban all IP addresses in $0?"
+msgstr "Разблокировать все IP-адреса в $0?"
+
+#: src/components/fail2ban-panel.tsx:229
+msgid "$0 banned IP address will be unbanned immediately."
+msgid_plural "$0 banned IP addresses will be unbanned immediately."
+msgstr[0] "Будет немедленно разблокирован $0 IP-адрес."
+msgstr[1] "Будут немедленно разблокированы $0 IP-адреса."
+msgstr[2] "Будет немедленно разблокировано $0 IP-адресов."
+
+#: src/components/fail2ban-panel.tsx:236
+msgid "Unban all"
+msgstr "Разблокировать все"
+
+#: src/components/fail2ban-panel.tsx:241
+msgid "Failed to unban IP addresses."
+msgstr "Не удалось разблокировать IP-адреса."
+
+#: src/components/fail2ban-panel.tsx:244
+msgid "Unbanned all IP addresses in jail $0."
+msgstr "Все IP-адреса в изоляторе $0 разблокированы."
+
+#: src/components/fail2ban-panel.tsx:269
+msgid "Checking Fail2Ban status..."
+msgstr "Проверка состояния Fail2Ban…"
+
+#: src/components/fail2ban-panel.tsx:278
+msgid "Fail2Ban is not installed"
+msgstr "Fail2Ban не установлен"
+
+#: src/components/fail2ban-panel.tsx:289
+msgid "Install Fail2Ban"
+msgstr "Установить Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:305
+msgid "Reload configuration"
+msgstr "Перезагрузить конфигурацию"
+
+#: src/components/fail2ban-panel.tsx:310
+msgid "Fail2Ban service restarted."
+msgstr "Служба Fail2Ban перезапущена."
+
+#: src/components/fail2ban-panel.tsx:312
+msgid "Restart"
+msgstr "Перезапустить"
+
+#: src/components/fail2ban-panel.tsx:317
+msgid "Fail2Ban service stopped."
+msgstr "Служба Fail2Ban остановлена."
+
+#: src/components/fail2ban-panel.tsx:319
+msgid "Stop"
+msgstr "Остановить"
+
+#: src/components/fail2ban-panel.tsx:327
+#: src/components/fail2ban-panel.tsx:370
+#: src/components/fail2ban-panel.tsx:731
+msgid "Fail2Ban service started."
+msgstr "Служба Fail2Ban запущена."
+
+#: src/components/fail2ban-panel.tsx:329
+msgid "Start"
+msgstr "Запустить"
+
+#: src/components/fail2ban-panel.tsx:340
+#: src/components/firewall-panel.tsx:452
+msgid "View service details"
+msgstr "Сведения о службе"
+
+#: src/components/fail2ban-panel.tsx:343
+#: src/components/firewall-panel.tsx:458
+msgid "Refresh"
+msgstr "Обновить"
+
+#: src/components/fail2ban-panel.tsx:356
+msgid "Updating status..."
+msgstr "Обновление состояния…"
+
+#: src/components/fail2ban-panel.tsx:364
+msgid "Failed to start"
+msgstr "Сбой запуска"
+
+#: src/components/fail2ban-panel.tsx:372
+#: src/components/fail2ban-panel.tsx:733
+msgid "Start service"
+msgstr "Запустить службу"
+
+#: src/components/fail2ban-panel.tsx:390
+msgid "Active since $0"
+msgstr "Работает с $0"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Stop and disable Fail2Ban"
+msgstr "Остановить и отключить Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Start and enable Fail2Ban"
+msgstr "Запустить и включить Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:415
+msgid "You are not authorized to manage services."
+msgstr "У вас нет прав на управление службами."
+
+#: src/components/fail2ban-panel.tsx:421
+msgid "Not authorized to manage Fail2Ban"
+msgstr "Нет прав на управление Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:429
+msgid "Currently failed"
+msgstr "Текущие неудачные попытки"
+
+#: src/components/fail2ban-panel.tsx:430
+msgid "Total failed"
+msgstr "Всего неудачных попыток"
+
+#: src/components/fail2ban-panel.tsx:431
+#: src/components/fail2ban-panel.tsx:682
+msgid "Currently banned"
+msgstr "Сейчас заблокировано"
+
+#: src/components/fail2ban-panel.tsx:432
+msgid "Total banned"
+msgstr "Всего блокировок"
+
+#: src/components/fail2ban-panel.tsx:433
+#: src/components/firewall-panel.tsx:527
+msgid "Actions"
+msgstr "Действия"
+
+#: src/components/fail2ban-panel.tsx:468
+msgid "Reload jail"
+msgstr "Перезагрузить изолятор"
+
+#: src/components/fail2ban-panel.tsx:478
+msgid "Unban all IP addresses"
+msgstr "Разблокировать все IP-адреса"
+
+#: src/components/fail2ban-panel.tsx:500
+msgid "Ban time"
+msgstr "Срок блокировки"
+
+#: src/components/fail2ban-panel.tsx:506
+msgid "Find time"
+msgstr "Интервал обнаружения"
+
+#: src/components/fail2ban-panel.tsx:512
+msgid "Max retry"
+msgstr "Максимум попыток"
+
+#: src/components/fail2ban-panel.tsx:518
+msgid "Monitored logs"
+msgstr "Отслеживаемые журналы"
+
+#: src/components/fail2ban-panel.tsx:530
+#: src/components/fail2ban-panel.tsx:536
+msgid "Banned IP addresses"
+msgstr "Заблокированные IP-адреса"
+
+#: src/components/fail2ban-panel.tsx:532
+msgid "No IP addresses are currently banned in this jail."
+msgstr "Сейчас в этом изоляторе нет заблокированных IP-адресов."
+
+#: src/components/fail2ban-panel.tsx:537
+msgid "Show less"
+msgstr "Свернуть"
+
+#: src/components/fail2ban-panel.tsx:538
+msgid "$0 more"
+msgstr "Ещё $0"
+
+#: src/components/fail2ban-panel.tsx:547
+msgid "Unban $0"
+msgstr "Разблокировать $0"
+
+#: src/components/fail2ban-panel.tsx:576
+#: src/components/fail2ban-panel.tsx:577
+msgid "Filter jails or banned IPs"
+msgstr "Фильтр изоляторов или заблокированных IP"
+
+#: src/components/fail2ban-panel.tsx:578
+#: src/components/firewall-panel.tsx:603
+#: src/components/firewall-rule-modal.tsx:292
+#: src/components/logs-panel.tsx:246
+msgid "Clear"
+msgstr "Очистить"
+
+#: src/components/fail2ban-panel.tsx:619
+#: src/components/firewall-panel.tsx:487
+msgid "Loading..."
+msgstr "Загрузка..."
+
+#: src/components/fail2ban-panel.tsx:644
+msgid "Automatic startup"
+msgstr "Автозапуск"
+
+#: src/components/fail2ban-panel.tsx:649
+msgid "Automatically starts"
+msgstr "Запускается автоматически"
+
+#: src/components/fail2ban-panel.tsx:660
+msgid "Service unit"
+msgstr "Юнит службы"
+
+#: src/components/fail2ban-panel.tsx:672
+msgid "Active jails"
+msgstr "Активные изоляторы"
+
+#: src/components/fail2ban-panel.tsx:677
+#: src/components/fail2ban-panel.tsx:716
+#: src/components/firewall-panel.tsx:771
+#: src/components/logs-panel.tsx:301
+msgid "Administrative access required"
+msgstr "Требуется административный доступ"
+
+#: src/components/fail2ban-panel.tsx:700
+msgid "Jails"
+msgstr "Изоляторы"
+
+#: src/components/fail2ban-panel.tsx:712
+msgid "Loading jails..."
+msgstr "Загрузка изоляторов…"
+
+#: src/components/fail2ban-panel.tsx:717
+msgid "Administrative access is required to inspect Fail2Ban jails and manage banned IP addresses."
+msgstr "Для просмотра изоляторов Fail2Ban и управления заблокированными IP-адресами требуются права администратора."
+
+#: src/components/fail2ban-panel.tsx:723
+msgid "Fail2Ban is not running"
+msgstr "Fail2Ban не запущен"
+
+#: src/components/fail2ban-panel.tsx:724
+msgid "Start the Fail2Ban service to monitor jails and manage banned IP addresses."
+msgstr "Запустите службу Fail2Ban для наблюдения за изоляторами и управления заблокированными IP-адресами."
+
+#: src/components/fail2ban-panel.tsx:742
+msgid "Unable to load Fail2Ban jails"
+msgstr "Не удалось загрузить изоляторы Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:744
+#: src/components/firewall-panel.tsx:780
+msgid "Retry"
+msgstr "Повторить"
+
+#: src/components/fail2ban-panel.tsx:751
+msgid "Fail2Ban jails"
+msgstr "Изоляторы Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:761
+msgid "No matching jails"
+msgstr "Нет подходящих изоляторов"
+
+#: src/components/fail2ban-panel.tsx:762
+msgid "No jails or banned IP addresses match your search."
+msgstr "По запросу не найдено изоляторов или заблокированных IP-адресов."
+
+#: src/components/fail2ban-panel.tsx:763
+#: src/components/firewall-panel.tsx:800
+#: src/components/logs-panel.tsx:317
+msgid "Clear filter"
+msgstr "Сбросить фильтр"
+
+#: src/components/fail2ban-panel.tsx:769
+msgid "No active jails"
+msgstr "Нет активных изоляторов"
+
+#: src/components/fail2ban-panel.tsx:770
+msgid "No Fail2Ban jails are currently enabled in your configuration."
+msgstr "В текущей конфигурации нет включённых изоляторов Fail2Ban."
+
+#: src/components/firewall-panel.tsx:263
+msgid "Continue"
+msgstr "Дальше"
+
+#: src/components/firewall-panel.tsx:291
+msgid "$0 currently manages host rules; direct edits may be overwritten on reload."
+msgstr "Правилами узла управляет $0. При повторной загрузке прямые изменения могут быть перезаписаны."
+
+#: src/components/firewall-panel.tsx:297
+msgid "Delete $0?"
+msgstr "Удалить $0?"
+
+#: src/components/firewall-panel.tsx:298
+msgid "This rule will be removed immediately and cannot be undone."
+msgstr "Правило будет немедленно удалено. Отменить это действие нельзя."
+
+#: src/components/firewall-panel.tsx:304
+msgid "Failed to delete rule."
+msgstr "Не удалось удалить правило."
+
+#: src/components/firewall-panel.tsx:307
+msgid "Deleted $0."
+msgstr "Удалено: $0."
+
+#: src/components/firewall-panel.tsx:323
+msgid "$0 manages firewall rules on this host; direct edits may be overwritten when it reloads."
+msgstr "Правилами межсетевого экрана этого узла управляет $0. При повторной загрузке прямые изменения могут быть перезаписаны."
+
+#: src/components/firewall-panel.tsx:354
+msgid "Detecting firewall backends..."
+msgstr "Поиск подсистем межсетевого экрана…"
+
+#: src/components/firewall-panel.tsx:366
+msgid "No firewall backend is installed"
+msgstr "Подсистема межсетевого экрана не установлена"
+
+#: src/components/firewall-panel.tsx:367
+msgid "Install a firewall manager such as UFW, firewalld, nftables, or iptables to configure firewall rules."
+msgstr "Для настройки правил установите диспетчер межсетевого экрана, например UFW, firewalld, nftables или iptables."
+
+#: src/components/firewall-panel.tsx:372
+#: src/components/firewall-panel.tsx:381
+#: src/components/firewall-panel.tsx:406
+msgid "Install $0"
+msgstr "Установить $0"
+
+#: src/components/firewall-panel.tsx:400
+msgid "$0 is not installed"
+msgstr "$0 не установлен"
+
+#: src/components/firewall-panel.tsx:432
+msgid "Reload rules"
+msgstr "Перезагрузить правила"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Disable firewall"
+msgstr "Отключить межсетевой экран"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Enable firewall"
+msgstr "Включить межсетевой экран"
+
+#: src/components/firewall-panel.tsx:473
+msgid "You are not authorized to modify the firewall."
+msgstr "У вас нет прав на изменение межсетевого экрана."
+
+#: src/components/firewall-panel.tsx:479
+msgid "Not authorized to modify the firewall"
+msgstr "Нет прав на изменение межсетевого экрана"
+
+#: src/components/firewall-panel.tsx:490
+msgid "Firewall zone"
+msgstr "Зона межсетевого экрана"
+
+#: src/components/firewall-panel.tsx:496
+msgid "Zone: $0"
+msgstr "Зона: $0"
+
+#: src/components/firewall-panel.tsx:557
+msgid "Managed externally"
+msgstr "Внешнее управление"
+
+#: src/components/firewall-panel.tsx:601
+#: src/components/firewall-panel.tsx:602
+msgid "Filter rules"
+msgstr "Фильтр правил"
+
+#: src/components/firewall-panel.tsx:619
+msgid "Filter category"
+msgstr "Категория фильтра"
+
+#: src/components/firewall-panel.tsx:627
+msgid "All"
+msgstr "Все"
+
+#: src/components/firewall-panel.tsx:698
+msgid "Loading firewall status..."
+msgstr "Загрузка состояния межсетевого экрана…"
+
+#: src/components/firewall-panel.tsx:740
+msgid "Unable to load firewall status"
+msgstr "Не удалось загрузить состояние межсетевого экрана"
+
+#: src/components/firewall-panel.tsx:754
+msgid "Services and rules"
+msgstr "Службы и правила"
+
+#: src/components/firewall-panel.tsx:767
+msgid "Loading rules..."
+msgstr "Загрузка правил…"
+
+#: src/components/firewall-panel.tsx:778
+msgid "Unable to load firewall rules"
+msgstr "Не удалось загрузить правила межсетевого экрана"
+
+#: src/components/firewall-panel.tsx:788
+msgid "Firewall rules"
+msgstr "Правила межсетевого экрана"
+
+#: src/components/firewall-panel.tsx:798
+msgid "No matching rules"
+msgstr "Нет подходящих правил"
+
+#: src/components/firewall-panel.tsx:799
+msgid "No firewall rules match the current filter criteria."
+msgstr "Нет правил межсетевого экрана, соответствующих текущим фильтрам."
+
+#: src/components/firewall-panel.tsx:806
+msgid "No firewall rules configured."
+msgstr "Правила межсетевого экрана не настроены."
+
+#: src/components/firewall-panel.tsx:830
+#: src/components/firewall-panel.tsx:833
+msgid "Items per page"
+msgstr "Элементов на странице"
+
+#: src/components/firewall-panel.tsx:831
+msgid "per page"
+msgstr "на странице"
+
+#: src/components/firewall-panel.tsx:832
+msgid "of"
+msgstr "из"
+
+#: src/components/firewall-panel.tsx:834
+msgid "Current page"
+msgstr "Текущая страница"
+
+#: src/components/firewall-panel.tsx:835
+msgid "Pagination"
+msgstr "Навигация по страницам"
+
+#: src/components/firewall-panel.tsx:836
+msgid "Go to first page"
+msgstr "На первую страницу"
+
+#: src/components/firewall-panel.tsx:837
+msgid "Go to previous page"
+msgstr "На предыдущую страницу"
+
+#: src/components/firewall-panel.tsx:838
+msgid "Go to next page"
+msgstr "На следующую страницу"
+
+#: src/components/firewall-panel.tsx:839
+msgid "Go to last page"
+msgstr "На последнюю страницу"
+
+#: src/components/firewall-panel.tsx:843
+msgid "$0 of $1"
+msgstr "$0 из $1"
+
+#: src/components/firewall-rule-modal.tsx:129
+msgid "Select at least one service."
+msgstr "Выберите хотя бы одну службу."
+
+#: src/components/firewall-rule-modal.tsx:134
+msgid "Select a chain."
+msgstr "Выберите цепочку."
+
+#: src/components/firewall-rule-modal.tsx:144
+msgid "Source IP address or CIDR is required for a rich rule."
+msgstr "Для расширенного правила нужен IP-адрес источника или диапазон CIDR."
+
+#: src/components/firewall-rule-modal.tsx:199
+msgid "Unable to build firewall command for the provided inputs."
+msgstr "Не удалось составить команду межсетевого экрана по введённым данным."
+
+#: src/components/firewall-rule-modal.tsx:213
+msgid "Rule added."
+msgstr "Правило добавлено."
+
+#: src/components/firewall-rule-modal.tsx:222
+msgid "Add entry to zone $0"
+msgstr "Добавить запись в зону $0"
+
+#: src/components/firewall-rule-modal.tsx:285
+msgid "Loading services..."
+msgstr "Загрузка служб…"
+
+#: src/components/firewall-rule-modal.tsx:290
+#: src/components/firewall-rule-modal.tsx:291
+msgid "Filter services"
+msgstr "Фильтровать службы"
+
+#: src/components/firewall-rule-modal.tsx:299
+msgid "Available firewalld services"
+msgstr "Доступные службы firewalld"
+
+#: src/components/firewall-rule-modal.tsx:309
+msgid "No matching services available."
+msgstr "Нет подходящих доступных служб."
+
+#: src/components/firewall-rule-modal.tsx:389
+msgid "Incoming"
+msgstr "Входящий"
+
+#: src/components/firewall-rule-modal.tsx:390
+msgid "Outgoing"
+msgstr "Исходящий"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "Optional, e.g. 22 or 8000-8080"
+msgstr "Необязательно, например 22 или 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "e.g. 22 or 8000-8080"
+msgstr "например, 22 или 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:411
+msgid "Single port (1–65535) or range."
+msgstr "Один порт (1–65535) или диапазон."
+
+#: src/components/firewall-rule-modal.tsx:426
+msgid "Any (TCP and UDP)"
+msgstr "Любой (TCP и UDP)"
+
+#: src/components/firewall-rule-modal.tsx:434
+msgid "Source address"
+msgstr "Адрес источника"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "e.g. 192.0.2.0/24"
+msgstr "например, 192.0.2.0/24"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "Leave empty for any source"
+msgstr "Оставьте пустым для любого источника"
+
+#: src/components/firewall-rule-modal.tsx:449
+msgid "IPv4 address or CIDR range."
+msgstr "Адрес IPv4 или диапазон CIDR."
+
+#: src/components/firewall-rule-modal.tsx:451
+msgid "IPv6 address or CIDR range."
+msgstr "Адрес IPv6 или диапазон CIDR."
+
+#: src/components/firewall-rule-modal.tsx:452
+msgid "IPv4/IPv6 address or CIDR range."
+msgstr "Адрес IPv4/IPv6 или диапазон CIDR."
+
+#: src/components/firewall-rule-modal.tsx:464
+msgid "Optional description"
+msgstr "Описание (необязательно)"
+
+#: src/components/firewall-rule-modal.tsx:481
+msgid "Add services"
+msgstr "Добавить службы"
+
+#: src/components/install-dialog.tsx:31
+msgid "No supported package manager service (PackageKit or dnf5daemon) is available on this host."
+msgstr "На этом узле нет поддерживаемой службы управления пакетами (PackageKit или dnf5daemon)."
+
+#: src/components/install-dialog.tsx:33
+msgid "Cockpit does not support installing additional packages on immutable operating systems."
+msgstr "Cockpit не поддерживает установку дополнительных пакетов в неизменяемых операционных системах."
+
+#: src/components/install-dialog.tsx:52
+#: src/components/install-dialog.tsx:78
+msgid "Checking installed software"
+msgstr "Проверка установленного ПО"
+
+#: src/components/install-dialog.tsx:147
+#: src/components/install-dialog.tsx:77
+msgid "Waiting for other software management operations to finish"
+msgstr "Ожидание завершения других операций управления программным обеспечением"
+
+#: src/components/install-dialog.tsx:97
+msgid "$0 is not available from any repository."
+msgstr "Компонент $0 недоступен в репозиториях."
+
+#: src/components/install-dialog.tsx:139
+msgid "Installing software"
+msgstr "Установка ПО"
+
+#: src/components/install-dialog.tsx:149
+msgid "Installing $0"
+msgstr "Установка $0"
+
+#: src/components/install-dialog.tsx:151
+msgid "Downloading $0"
+msgstr "Загрузка $0"
+
+#: src/components/install-dialog.tsx:153
+msgid "Removing $0"
+msgstr "Удаление $0"
+
+#: src/components/install-dialog.tsx:192
+msgid "Total size: $0"
+msgstr "Общий размер: $0"
+
+#: src/components/install-dialog.tsx:205
+msgid "Install software"
+msgstr "Установка программного обеспечения"
+
+#: src/components/install-dialog.tsx:210
+msgid "$0 will be installed."
+msgstr "Будет выполнена установка $0."
+
+#: src/components/install-dialog.tsx:217
+msgid "Removals:"
+msgstr "Для удаления:"
+
+#: src/components/install-dialog.tsx:228
+msgid "Additional packages:"
+msgstr "Дополнительные пакеты:"
+
+#: src/components/install-dialog.tsx:244
+msgid "Install"
+msgstr "Установить"
+
+#: src/components/logs-panel.tsx:103
+msgid "Occurrences"
+msgstr "События"
+
+#: src/components/logs-panel.tsx:120
+msgid "Reboot"
+msgstr "Перезагрузка"
+
+#: src/components/logs-panel.tsx:244
+#: src/components/logs-panel.tsx:245
+msgid "Filter logs"
+msgstr "Фильтр журналов"
+
+#: src/components/logs-panel.tsx:254
+msgid "Log source"
+msgstr "Источник журнала"
+
+#: src/components/logs-panel.tsx:266
+msgid "Log priority"
+msgstr "Приоритет записи"
+
+#: src/components/logs-panel.tsx:282
+msgid "View all logs"
+msgstr "Смотреть все журналы"
+
+#: src/components/logs-panel.tsx:292
+#: src/components/logs-panel.tsx:325
+msgid "Security logs"
+msgstr "Журналы безопасности"
+
+#: src/components/logs-panel.tsx:296
+msgid "Loading security logs..."
+msgstr "Загрузка журналов безопасности…"
+
+#: src/components/logs-panel.tsx:302
+msgid "Administrative access is required to read system journal logs."
+msgstr "Для чтения системного журнала требуются права администратора."
+
+#: src/components/logs-panel.tsx:307
+msgid "Unable to load security logs"
+msgstr "Не удалось загрузить журналы безопасности"
+
+#: src/components/logs-panel.tsx:315
+msgid "No matching log entries"
+msgstr "Нет подходящих записей журнала"
+
+#: src/components/logs-panel.tsx:316
+msgid "No security log entries match the current search filter."
+msgstr "Нет записей журнала безопасности, соответствующих текущему фильтру поиска."
+
+#: src/components/logs-panel.tsx:322
+msgid "No security log entries found."
+msgstr "Записи журнала безопасности не найдены."
+
+#: src/components/superuser-alert.tsx:30
+msgid "Web console is running in limited access mode."
+msgstr "Веб-консоль работает в режиме ограниченного доступа."
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show less"
+msgstr "показать меньше"
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show more"
+msgstr "показать больше"
+
+#: pkg/lib/cockpit-components-table.tsx:358
+msgid "Row expansion"
+msgstr "Расширение строки"
+
+#: pkg/lib/cockpit-components-table.tsx:359
+#: pkg/lib/cockpit-components-table.tsx:360
+msgid "Row select"
+msgstr "Выбор строки"
+
+#: pkg/lib/journal.js:198
+msgid "[no data]"
+msgstr "[нет данных]"
+
+#: pkg/lib/journal.js:204
+msgid "[binary data]"
+msgstr "[двоичные данные]"
+
+#: pkg/lib/packagekit.js:122
+msgid "PackageKit crashed"
+msgstr "Сбой PackageKit"
+
+#: pkg/lib/superuser-dialogs.tsx:130
+msgid "You now have administrative access."
+msgstr "Получены права администратора."
+
+#: pkg/lib/superuser-dialogs.tsx:150
+msgid "No methods to gain administrative access are available (sudo -A, pkexec)."
+msgstr "Нет доступных методов получения административного доступа (sudo -A, pkexec)."
+
+#: pkg/lib/superuser-dialogs.tsx:175
+msgid "Please authenticate to gain administrative access"
+msgstr "Пройдите проверку подлинности для получения прав администратора"
+
+#: pkg/lib/superuser-dialogs.tsx:176
+msgid "Password"
+msgstr "Пароль"
+
+#: pkg/lib/superuser-dialogs.tsx:185
+#: pkg/lib/superuser-dialogs.tsx:232
+msgid "Switch to administrative access"
+msgstr "Переключиться на доступ с правами администратора"
+
+#: pkg/lib/superuser-dialogs.tsx:210
+#: pkg/lib/superuser-dialogs.tsx:247
+msgid "Authenticate"
+msgstr "Проверка подлинности"
+
+#: pkg/lib/superuser-dialogs.tsx:217
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Administrative access"
+msgstr "Административный доступ"
+
+#: pkg/lib/superuser-dialogs.tsx:221
+#: pkg/lib/superuser-dialogs.tsx:229
+msgid "Close"
+msgstr "Закрыть"
+
+#: pkg/lib/superuser-dialogs.tsx:225
+msgid "Problem becoming administrator"
+msgstr "При получении прав администратора возникли проблемы"
+
+#: pkg/lib/superuser-dialogs.tsx:236
+msgid "Method"
+msgstr "Метод"
+
+#: pkg/lib/superuser-dialogs.tsx:303
+msgid "Limit access"
+msgstr "Ограничить доступ"
+
+#: pkg/lib/superuser-dialogs.tsx:315
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Switch to limited access"
+msgstr "Переключиться на ограниченный доступ"
+
+#: pkg/lib/superuser-dialogs.tsx:320
+msgid "Limited access mode restricts administrative privileges. Some parts of the web console will have reduced functionality."
+msgstr "В режиме ограниченного доступа сокращены права администратора. Некоторые функции веб-консоли будут недоступны."
+
+#: pkg/lib/superuser-dialogs.tsx:321
+msgid "Your browser will remember your access level across sessions."
+msgstr "Браузер запоминает уровень доступа от сеанса к сеансу."
+
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Limited access"
+msgstr "Ограниченный доступ"
+
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Turn on administrative access"
+msgstr "Включить доступ с правами администратора"
+
+#: pkg/lib/timeformat.ts:59
+msgid "less than a minute ago"
+msgstr "менее минуты назад"
+
+#: pkg/lib/timeformat.ts:61
+msgid "in less than a minute"
+msgstr "менее чем через минуту"

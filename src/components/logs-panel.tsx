@@ -241,7 +241,9 @@ export const SecurityLogsPanel: React.FC = () => {
                 <ToolbarItem>
                     <SearchInput
                         id="security-logs-search"
+                        aria-label={_("Filter logs")}
                         placeholder={_("Filter logs")}
+                        resetButtonLabel={_("Clear")}
                         value={searchText}
                         onChange={(_ev, val) => setSearchText(val)}
                         onClear={() => setSearchText("")}

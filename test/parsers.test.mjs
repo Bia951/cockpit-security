@@ -267,11 +267,13 @@ test("firewalld parser distinguishes runtime-only, permanent-only, and runtime+p
 
     const portRow = parsed.rows.find(r => r.cells[1].text === "8080/tcp");
     assert.equal(portRow.cells[2].text, "Runtime only");
+    assert.equal(portRow.cells[2].persistenceScope, "runtime");
     assert.equal(portRow.deleteSpec.inRuntime, true);
     assert.equal(portRow.deleteSpec.inPermanent, false);
 
     const httpsRow = parsed.rows.find(r => r.cells[1].text === "https");
     assert.equal(httpsRow.cells[2].text, "Permanent only");
+    assert.equal(httpsRow.cells[2].persistenceScope, "permanent");
     assert.equal(httpsRow.deleteSpec.inRuntime, false);
     assert.equal(httpsRow.deleteSpec.inPermanent, true);
 
@@ -316,6 +318,7 @@ test("Fail2Ban parsers extract jails, counts, files, banned IPs, and durations",
     assert.deepEqual(jail.fileList, ["/var/log/auth.log"]);
     assert.deepEqual(jail.bannedIps, ["203.0.113.5", "198.51.100.42"]);
 
+    assert.equal(backend.formatDurationSeconds("0"), "0 seconds");
     assert.equal(backend.formatDurationSeconds("3600"), "1 hour");
     assert.equal(backend.formatDurationSeconds("600"), "10 minutes");
     assert.equal(backend.formatDurationSeconds("-1"), "Permanent");

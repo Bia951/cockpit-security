@@ -197,10 +197,12 @@ export function parseIptablesRuleset(
 
     const rows: FirewallRuleRow[] = rules.map((rule, index) => {
         const isDocker = rule.chain.startsWith("DOCKER");
+        const protocolLabel = rule.protocol || _("any");
+        const sourceLabel = rule.source || _("any");
         return {
             id: `ipt-${index}-${rule.chain}-${rule.spec}`,
             category: rule.chain,
-            filterText: `${rule.chain} ${rule.target} ${rule.protocol} ${rule.source} ${rule.destination} ${rule.ports} ${rule.spec}`.toLowerCase(),
+            filterText: `${rule.chain} ${rule.target} ${protocolLabel} ${sourceLabel} ${rule.destination} ${rule.ports} ${rule.spec}`.toLowerCase(),
             cells: [
                 {
                     text: rule.chain,
@@ -209,8 +211,8 @@ export function parseIptablesRuleset(
                     badge: isDocker ? "Docker" : undefined,
                 },
                 { text: rule.target || "—", kind: rule.target ? "action" : "text", sortKey: rule.target },
-                { text: rule.protocol || "any", kind: "mono", sortKey: rule.protocol || "any" },
-                { text: rule.source || "any", kind: "mono", sortKey: rule.source || "any" },
+                { text: protocolLabel, kind: "mono", sortKey: rule.protocol || "any" },
+                { text: sourceLabel, kind: "mono", sortKey: rule.source || "any" },
                 { text: rule.ports || "—", kind: "mono", sortKey: rule.ports },
                 { text: rule.spec, kind: "mono", sortKey: rule.spec },
             ],

@@ -5,7 +5,7 @@ PREFIX ?= /usr/local
 COCKPITDIR = $(DESTDIR)$(PREFIX)/share/cockpit/$(PACKAGE)
 LOCALDIR = $(HOME)/.local/share/cockpit/$(PACKAGE)
 
-.PHONY: build build-prod watch typecheck test check install devel-install devel-uninstall clean
+.PHONY: build build-prod watch typecheck test po po-check check install devel-install devel-uninstall clean
 
 build:
 	node ./build.js
@@ -19,10 +19,16 @@ watch:
 typecheck:
 	npx tsc --noEmit
 
+po:
+	node ./tools/po.mjs update
+
+po-check:
+	node ./tools/po.mjs check
+
 test:
 	node --test test/*.test.mjs
 
-check: typecheck test build
+check: typecheck po-check test build
 
 install: build-prod
 	rm -rf "$(COCKPITDIR)"

@@ -376,11 +376,14 @@ export function parseNftablesRuleset(output: string, persist: FirewallPersistInf
         rows,
         categories,
         categoryFilterLabel: _("All chains"),
-        chains: orderedChains.map(chain => ({
-            value: `${chain.family} ${chain.table}/${chain.name}`,
-            label: `${chain.family} ${chain.table}/${chain.name}${chain.hook ? ` (hook ${chain.hook})` : ""}`,
-            family: (chain.family === "ip" || chain.family === "ip6" || chain.family === "inet" ? chain.family : "any"),
-        })),
+        chains: orderedChains.map(chain => {
+            const chainName = `${chain.family} ${chain.table}/${chain.name}`;
+            return {
+                value: chainName,
+                label: chain.hook ? cockpit.format(_("$0 (hook $1)"), chainName, chain.hook) : chainName,
+                family: (chain.family === "ip" || chain.family === "ip6" || chain.family === "inet" ? chain.family : "any"),
+            };
+        }),
         persist: finalPersist,
         readOnly,
         manager: foreignNames.length ? (foreignTables.values().next().value || "") : "",

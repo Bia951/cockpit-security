@@ -44,6 +44,7 @@ import { useDialogs } from "dialogs.jsx";
 import { SuperuserButton } from "superuser-dialogs";
 import { superuser } from "superuser.js";
 import { useEvent } from "hooks";
+import { fmt_to_fragments } from "utils";
 
 import {
     FIREWALL_BACKENDS,
@@ -57,6 +58,7 @@ import {
 import {
     REQUIRED_TOOLS,
     executeCommandSteps,
+    formatError,
     summarizeOutput,
     type ToolId,
 } from "../backend/system";
@@ -107,9 +109,9 @@ function renderCellContent(cell: FirewallCell): React.ReactNode {
     }
 
     if (cell.kind === "persistence") {
-        if (cell.text === _("Runtime only"))
+        if (cell.persistenceScope === "runtime")
             return <Label isCompact variant="outline" color="orange">{cell.text}</Label>;
-        if (cell.text === _("Permanent only"))
+        if (cell.persistenceScope === "permanent")
             return <Label isCompact variant="outline" color="grey">{cell.text}</Label>;
         return <span className="security-subtle-text">{cell.text}</span>;
     }
@@ -269,10 +271,11 @@ export const FirewallPanel: React.FC<FirewallPanelProps> = ({
         try {
             await perform();
         } catch (err) {
+            const msg = formatError(err);
             setFeedback({
                 variant: "danger",
-                text: summarizeOutput(err, false),
-                detail: String(err),
+                text: summarizeOutput(msg, false),
+                detail: msg,
             });
         }
     };
@@ -595,7 +598,9 @@ export const FirewallPanel: React.FC<FirewallPanelProps> = ({
                     <ToolbarItem>
                         <SearchInput
                             id="firewall-rules-search"
+                            aria-label={_("Filter rules")}
                             placeholder={_("Filter rules")}
+                            resetButtonLabel={_("Clear")}
                             value={searchText}
                             onChange={(_ev, val) => {
                                 setSearchText(val);
@@ -821,6 +826,25 @@ export const FirewallPanel: React.FC<FirewallPanelProps> = ({
                                             page={currentPage}
                                             variant={PaginationVariant.bottom}
                                             isCompact
+                                            titles={{
+                                                itemsPerPage: _("Items per page"),
+                                                perPageSuffix: _("per page"),
+                                                ofWord: _("of"),
+                                                optionsToggleAriaLabel: _("Items per page"),
+                                                currPageAriaLabel: _("Current page"),
+                                                paginationAriaLabel: _("Pagination"),
+                                                toFirstPageAriaLabel: _("Go to first page"),
+                                                toPreviousPageAriaLabel: _("Go to previous page"),
+                                                toNextPageAriaLabel: _("Go to next page"),
+                                                toLastPageAriaLabel: _("Go to last page"),
+                                            }}
+                                            toggleTemplate={({ firstIndex, lastIndex, itemCount }) =>
+                                                fmt_to_fragments(
+                                                    _("$0 of $1"),
+                                                    <b>{`${firstIndex ?? 0} - ${lastIndex ?? 0}`}</b>,
+                                                    <b>{itemCount ?? 0}</b>
+                                                )
+                                            }
                                             perPageOptions={[
                                                 { title: "15", value: 15 },
                                                 { title: "25", value: 25 },

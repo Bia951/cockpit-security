@@ -11,6 +11,8 @@
     "build:prod": "NODE_ENV=production node ./build.js",
     "watch": "node ./build.js --watch",
     "typecheck": "tsc --noEmit",
+    "po:update": "node ./tools/po.mjs update",
+    "po:check": "node ./tools/po.mjs check",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {

@@ -99,7 +99,7 @@ export function formatDurationSeconds(raw: string): string {
     if (seconds < 0)
         return _("Permanent");
     if (seconds === 0)
-        return "0s";
+        return cockpit.format(cockpit.ngettext("$0 second", "$0 seconds", 0), 0);
     if (seconds % 86400 === 0) {
         const days = seconds / 86400;
         return cockpit.format(cockpit.ngettext("$0 day", "$0 days", days), days);

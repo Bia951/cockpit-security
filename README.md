@@ -22,7 +22,7 @@ Cockpit Security adds a **Security** (`安全`) menu entry in Cockpit organized 
   - Automatic light/dark theme sync (`cockpit-dark-theme`) and Cockpit Red Hat typography.
   - Limited-access banner (`SuperuserAlert`) with Cockpit's standard authentication dialog (`superuser-dialogs`); read-only commands degrade cleanly via `superuser: "try"`.
   - Native software installation dialog via PackageKit / `dnf5daemon` (`packagemanager.ts`) when a tool is not installed.
-  - Full `gettext` / `po.<lang>.js` localization (`en`, `zh_CN`, `de`).
+  - Native Cockpit `gettext` / `po.<lang>.js` & `po.manifest.<lang>.js` localization (`en`, `zh_CN`, `zh_TW`, `de`, `ja`, `ko`, `fr`, `es`, `ru`, `pt_BR`, `it`), automatically switching with the browser's `Accept-Language` header or Cockpit's Display Language setting (`CockpitLang`).
 
 ## Building
 
@@ -39,11 +39,17 @@ For development with watch mode:
 make watch
 ```
 
-To type-check, run unit tests, and build:
+To type-check, validate translations, run unit tests, and build:
 
 ```sh
 make check
 ```
+
+### Translations
+
+Cockpit serves the page and menu translations using the display language selected in Cockpit or the browser's preferred languages. English is the fallback. Shared strings reuse translations from the [Cockpit translation catalogs](https://github.com/cockpit-project/cockpit/tree/main/po).
+
+After editing translatable strings, run `make po` to refresh `po/security.pot` and synchronize `po/*.po`. Fill in the new translations, keeping placeholders such as `$0` and `$1`, then run `make po-check`.
 
 ## Installing
 
@@ -70,7 +76,7 @@ make devel-uninstall
 ```text
 .
 ├── pkg/lib/           # Vendored upstream Cockpit shared components, styles & esbuild plugins
-├── po/                # gettext translations (zh_CN.po, de.po)
+├── po/                # gettext template (security.pot) & translations (zh_CN, zh_TW, de, ja, ko, fr, es, ru, pt_BR, it)
 ├── src/
 │   ├── app.scss
 │   ├── app.tsx
@@ -79,7 +85,8 @@ make devel-uninstall
 │   ├── security.tsx
 │   ├── backend/       # Firewall drivers, Fail2Ban client, journal log filters, validators
 │   └── components/    # PatternFly 6 / Cockpit React views & modals
-├── test/              # Unit tests for parsers, validators, and command builders
+├── test/              # Unit tests for parsers, validators, command builders, and i18n
+├── tools/             # gettext extraction & PO synchronization scripts (po.mjs)
 ├── build.js
 ├── Makefile
 ├── package.json

@@ -103,13 +103,17 @@ export function parseFirewalldStatus(params: {
             const inRuntime = runtimeValues.has(value);
             const inPermanent = permanentValues.has(value);
             let scopeText: string;
+            let persistenceScope: "runtime" | "permanent" | "both";
             if (inRuntime && inPermanent) {
                 scopeText = _("Runtime + Permanent");
+                persistenceScope = "both";
             } else if (inRuntime) {
                 scopeText = _("Runtime only");
+                persistenceScope = "runtime";
                 runtimeOnlyCount++;
             } else {
                 scopeText = _("Permanent only");
+                persistenceScope = "permanent";
                 permanentOnlyCount++;
             }
 
@@ -120,7 +124,7 @@ export function parseFirewalldStatus(params: {
                 cells: [
                     { text: typeLabel, kind: "badge", sortKey: typeLabel },
                     { text: value, kind: "mono", sortKey: value },
-                    { text: scopeText, kind: "persistence", sortKey: scopeText },
+                    { text: scopeText, kind: "persistence", sortKey: scopeText, persistenceScope },
                 ],
                 expandedDetails: type === "rich"
                     ? [

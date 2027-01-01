@@ -125,8 +125,14 @@ export function formatError(error: unknown): string {
         const err = error as { message?: string; problem?: string; exit_status?: number };
         if (err.message)
             return err.message;
-        if (err.problem)
-            return `${err.problem}${err.exit_status ? ` (exit ${err.exit_status})` : ""}`;
+        if (err.problem) {
+            const problemText = typeof cockpit.message === "function"
+                ? cockpit.message(err.problem)
+                : err.problem;
+            return err.exit_status
+                ? cockpit.format(_("$0 (exit $1)"), problemText, err.exit_status)
+                : problemText;
+        }
     }
 
     try {
@@ -201,6 +207,8 @@ export function translateUnitState(value: string): string {
         return _("Masked");
     case "loaded":
         return _("Loaded");
+    case "unknown":
+        return _("Unknown");
     default:
         return value || _("Unknown");
     }

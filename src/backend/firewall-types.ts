@@ -52,6 +52,7 @@ export interface FirewallCell {
     kind?: FirewallCellKind;
     sortKey?: string;
     badge?: string;
+    persistenceScope?: "runtime" | "permanent" | "both";
 }
 
 export interface FirewallColumnDef {

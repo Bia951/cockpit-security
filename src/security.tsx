@@ -12,6 +12,10 @@ import "./app.scss";
 
 document.addEventListener("DOMContentLoaded", () => {
     cockpit.translate();
+    if (!document.documentElement.lang && cockpit.language)
+        document.documentElement.lang = cockpit.language.replace("_", "-").toLowerCase();
+    if (!document.documentElement.dir && cockpit.language_direction)
+        document.documentElement.dir = cockpit.language_direction;
     const container = document.getElementById("app");
     if (container) {
         const root = createRoot(container);

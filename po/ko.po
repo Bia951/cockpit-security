@@ -1,0 +1,2005 @@
+# Cockpit Security Korean translations
+msgid ""
+msgstr ""
+"Project-Id-Version: cockpit-security\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2027-01-01 05:54+0000\n"
+"Last-Translator: Cockpit Security contributors\n"
+"Language-Team: Korean\n"
+
+#: src/index.html:8
+#: src/manifest.json:0
+msgid "Security"
+msgstr "보안"
+
+#: src/manifest.json:0
+msgid "security"
+msgstr "보안"
+
+#: src/manifest.json:0
+msgid "firewall"
+msgstr "방화벽"
+
+#: src/manifest.json:0
+msgid "ufw"
+msgstr "ufw"
+
+#: src/manifest.json:0
+msgid "iptables"
+msgstr "iptables"
+
+#: src/manifest.json:0
+msgid "nftables"
+msgstr "nftables"
+
+#: src/manifest.json:0
+msgid "firewalld"
+msgstr "firewalld"
+
+#: src/manifest.json:0
+msgid "fail2ban"
+msgstr "fail2ban"
+
+#: src/manifest.json:0
+msgid "jail"
+msgstr "jail"
+
+#: src/manifest.json:0
+msgid "ban"
+msgstr "차단"
+
+#: src/manifest.json:0
+msgid "logs"
+msgstr "로그"
+
+#: src/app.tsx:276
+msgid "Security sections"
+msgstr "보안 섹션"
+
+#: src/app.tsx:282
+msgid "Firewall"
+msgstr "방화벽"
+
+#: src/app.tsx:297
+#: src/components/fail2ban-panel.tsx:629
+msgid "Fail2Ban"
+msgstr "Fail2Ban"
+
+#: src/app.tsx:307
+msgid "Logs"
+msgstr "로그"
+
+#: src/app.tsx:315
+msgid "Firewall backend"
+msgstr "방화벽 백엔드"
+
+#: src/backend/fail2ban.ts:100
+msgid "Permanent"
+msgstr "영구적"
+
+#: src/backend/fail2ban.ts:102
+#: src/backend/fail2ban.ts:115
+msgid "$0 second"
+msgid_plural "$0 seconds"
+msgstr[0] "$0초"
+
+#: src/backend/fail2ban.ts:105
+msgid "$0 day"
+msgid_plural "$0 days"
+msgstr[0] "$0일"
+
+#: src/backend/fail2ban.ts:109
+msgid "$0 hour"
+msgid_plural "$0 hours"
+msgstr[0] "$0시간"
+
+#: src/backend/fail2ban.ts:113
+msgid "$0 minute"
+msgid_plural "$0 minutes"
+msgstr[0] "$0분"
+
+#: src/backend/fail2ban.ts:170
+#: src/backend/system.ts:156
+msgid "Administrative access is required to communicate with the Fail2Ban socket."
+msgstr "Fail2Ban 소켓과 통신하려면 관리자 접근 권한이 필요합니다."
+
+#: src/backend/fail2ban.ts:181
+msgid "Fail2Ban daemon is not running."
+msgstr "Fail2Ban 데몬이 실행 중이지 않습니다."
+
+#: src/backend/firewall-firewalld.ts:108
+msgid "Runtime + Permanent"
+msgstr "런타임 + 영구"
+
+#: src/backend/firewall-firewalld.ts:111
+msgid "Runtime only"
+msgstr "런타임 전용"
+
+#: src/backend/firewall-firewalld.ts:115
+msgid "Permanent only"
+msgstr "영구 전용"
+
+#: src/backend/firewall-firewalld.ts:131
+#: src/backend/firewall-firewalld.ts:244
+msgid "Zone"
+msgstr "영역"
+
+#: src/backend/firewall-firewalld.ts:132
+#: src/backend/firewall-firewalld.ts:152
+#: src/backend/firewall-firewalld.ts:261
+#: src/components/firewall-rule-modal.tsx:274
+msgid "Rich rule"
+msgstr "리치 규칙"
+
+#: src/backend/firewall-firewalld.ts:133
+#: src/backend/firewall-firewalld.ts:255
+msgid "Configuration"
+msgstr "설정"
+
+#: src/backend/firewall-firewalld.ts:143
+msgid "firewalld $0 $1"
+msgstr "firewalld $0 $1"
+
+#: src/backend/firewall-firewalld.ts:144
+#: src/backend/firewall-iptables.ts:231
+#: src/backend/firewall-nftables.ts:326
+#: src/backend/firewall-ufw.ts:116
+#: src/components/firewall-panel.tsx:299
+#: src/components/firewall-panel.tsx:549
+msgid "Delete"
+msgstr "삭제"
+
+#: src/backend/firewall-firewalld.ts:150
+#: src/backend/firewall-firewalld.ts:259
+#: src/components/firewall-rule-modal.tsx:266
+msgid "Service"
+msgstr "서비스"
+
+#: src/backend/firewall-firewalld.ts:151
+#: src/backend/firewall-firewalld.ts:260
+#: src/backend/firewall-iptables.ts:275
+#: src/components/firewall-rule-modal.tsx:258
+#: src/components/firewall-rule-modal.tsx:398
+msgid "Port"
+msgstr "포트"
+
+#: src/backend/firewall-firewalld.ts:155
+msgid "Forward port"
+msgstr "전달 포트"
+
+#: src/backend/firewall-firewalld.ts:156
+msgid "Source port"
+msgstr "소스 포트"
+
+#: src/backend/firewall-firewalld.ts:157
+#: src/backend/firewall-iptables.ts:273
+#: src/components/firewall-rule-modal.tsx:417
+msgid "Protocol"
+msgstr "프로토콜"
+
+#: src/backend/firewall-firewalld.ts:158
+msgid "ICMP block"
+msgstr "ICMP 차단"
+
+#: src/backend/firewall-firewalld.ts:180
+msgid "firewalld is not running."
+msgstr "firewalld가 실행 중이지 않습니다."
+
+#: src/backend/firewall-firewalld.ts:181
+msgid "Showing permanent configuration. Enable firewalld to activate packet filtering."
+msgstr "영구 설정을 표시하고 있습니다. 패킷 필터링을 활성화하려면 firewalld를 활성화하세요."
+
+#: src/backend/firewall-firewalld.ts:189
+msgid "$0 runtime-only entry has not been saved to permanent configuration."
+msgid_plural "$0 runtime-only entries have not been saved to permanent configuration."
+msgstr[0] "런타임 전용 항목 $0개가 영구 설정에 저장되지 않았습니다."
+
+#: src/backend/firewall-firewalld.ts:196
+msgid "Runtime-only entries will be lost on reload or reboot."
+msgstr "런타임 전용 항목은 다시 불러오거나 재부팅하면 사라집니다."
+
+#: src/backend/firewall-firewalld.ts:198
+#: src/backend/firewall-firewalld.ts:440
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+msgid "Save runtime to permanent"
+msgstr "런타임을 영구 설정으로 저장"
+
+#: src/backend/firewall-firewalld.ts:206
+msgid "$0 permanent entry is not active in the current runtime configuration."
+msgid_plural "$0 permanent entries are not active in the current runtime configuration."
+msgstr[0] "영구 항목 $0개가 현재 런타임 설정에서 활성화되지 않았습니다."
+
+#: src/backend/firewall-firewalld.ts:213
+msgid "Reload firewalld to apply permanent-only changes."
+msgstr "영구 전용 변경 사항을 적용하려면 firewalld를 다시 불러오세요."
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "default"
+msgstr "기본"
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "active"
+msgstr "활성"
+
+#: src/backend/firewall-firewalld.ts:226
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/system.ts:184
+#: src/components/fail2ban-panel.tsx:386
+msgid "Running"
+msgstr "실행 중"
+
+#: src/backend/firewall-firewalld.ts:230
+msgid "Zone $0 has $1 entry."
+msgid_plural "Zone $0 has $1 entries."
+msgstr[0] "$0 영역에 항목이 $1개 있습니다."
+
+#: src/backend/firewall-firewalld.ts:238
+msgid "firewalld is stopped; showing permanent configuration for zone $0."
+msgstr "firewalld가 중지되어 있습니다. $0 영역의 영구 설정을 표시합니다."
+
+#: src/backend/firewall-firewalld.ts:240
+msgid "Zone $0 (target: $1)"
+msgstr "영역 $0 (대상: $1)"
+
+#: src/backend/firewall-firewalld.ts:241
+msgid "Zone $0"
+msgstr "영역 $0"
+
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/firewall-ufw.ts:133
+#: src/components/fail2ban-panel.tsx:640
+#: src/components/firewall-panel.tsx:706
+#: src/components/firewall-panel.tsx:719
+msgid "Status"
+msgstr "상태"
+
+#: src/backend/firewall-firewalld.ts:245
+#: src/backend/firewall-iptables.ts:272
+msgid "Target"
+msgstr "대상"
+
+#: src/backend/firewall-firewalld.ts:246
+msgid "Interfaces"
+msgstr "인터페이스"
+
+#: src/backend/firewall-firewalld.ts:247
+msgid "Sources"
+msgstr "소스"
+
+#: src/backend/firewall-firewalld.ts:248
+msgid "Masquerade"
+msgstr "마스커레이드"
+
+#: src/backend/firewall-firewalld.ts:249
+#: src/backend/firewall-types.ts:214
+#: src/backend/firewall-types.ts:227
+#: src/backend/firewall-ufw.ts:137
+msgid "Persistence"
+msgstr "영구 저장"
+
+#: src/backend/firewall-firewalld.ts:249
+msgid "Managed by firewalld (/etc/firewalld)"
+msgstr "firewalld에서 관리됨 (/etc/firewalld)"
+
+#: src/backend/firewall-firewalld.ts:253
+#: src/components/firewall-rule-modal.tsx:254
+msgid "Type"
+msgstr "유형"
+
+#: src/backend/firewall-firewalld.ts:254
+msgid "Service / Rule"
+msgstr "서비스 / 규칙"
+
+#: src/backend/firewall-firewalld.ts:262
+msgid "Other"
+msgstr "기타"
+
+#: src/backend/firewall-firewalld.ts:264
+msgid "All types"
+msgstr "모든 유형"
+
+#: src/backend/firewall-firewalld.ts:271
+msgid "No services, ports, or rich rules configured in zone $0."
+msgstr "$0 영역에 설정된 서비스, 포트 또는 리치 규칙이 없습니다."
+
+#: src/backend/firewall-firewalld.ts:289
+#: src/backend/firewall-nftables.ts:439
+#: src/backend/firewall-ufw.ts:164
+msgid "Add rule"
+msgstr "규칙 추가"
+
+#: src/backend/firewall-firewalld.ts:290
+msgid "Add firewalld entry"
+msgstr "firewalld 항목 추가"
+
+#: src/backend/firewall-firewalld.ts:291
+msgid "Changes are written to both runtime and permanent configuration for the selected zone."
+msgstr "변경 사항은 선택한 영역의 런타임 및 영구 설정 모두에 기록됩니다."
+
+#: src/backend/firewall-firewalld.ts:346
+msgid "Add service $0"
+msgstr "$0 서비스 추가"
+
+#: src/backend/firewall-firewalld.ts:350
+msgid "Persist service $0"
+msgstr "$0 서비스 영구 저장"
+
+#: src/backend/firewall-firewalld.ts:372
+msgid "Add firewalld rich rule"
+msgstr "firewalld 리치 규칙 추가"
+
+#: src/backend/firewall-firewalld.ts:376
+msgid "Persist firewalld rich rule"
+msgstr "firewalld 리치 규칙 영구 저장"
+
+#: src/backend/firewall-firewalld.ts:387
+msgid "Allow port $0"
+msgstr "포트 $0 허용"
+
+#: src/backend/firewall-firewalld.ts:391
+msgid "Persist port $0"
+msgstr "포트 $0 영구 저장"
+
+#: src/backend/firewall-firewalld.ts:405
+msgid "Remove runtime entry $0"
+msgstr "런타임 항목 $0 제거"
+
+#: src/backend/firewall-firewalld.ts:411
+msgid "Remove permanent entry $0"
+msgstr "영구 항목 $0 제거"
+
+#: src/backend/firewall-firewalld.ts:421
+#: src/backend/firewall-firewalld.ts:422
+msgid "Enable firewalld"
+msgstr "firewalld 활성화"
+
+#: src/backend/firewall-firewalld.ts:423
+msgid "Enable firewalld?"
+msgstr "firewalld를 활성화하시겠습니까?"
+
+#: src/backend/firewall-firewalld.ts:424
+msgid "Enabling firewalld starts and enables firewalld.service. Verify that SSH and Cockpit services are allowed in your active zone."
+msgstr "firewalld를 활성화하면 firewalld.service가 시작되고 활성화됩니다. 활성 영역에서 SSH 및 Cockpit 서비스가 허용되어 있는지 확인하세요."
+
+#: src/backend/firewall-firewalld.ts:425
+#: src/backend/firewall-ufw.ts:246
+msgid "Enable"
+msgstr "활성화"
+
+#: src/backend/firewall-firewalld.ts:428
+#: src/backend/firewall-firewalld.ts:429
+msgid "Disable firewalld"
+msgstr "firewalld 비활성화"
+
+#: src/backend/firewall-firewalld.ts:430
+msgid "Disable firewalld?"
+msgstr "firewalld를 비활성화하시겠습니까?"
+
+#: src/backend/firewall-firewalld.ts:431
+msgid "Disabling firewalld stops firewalld.service immediately. Inbound traffic will no longer be filtered by firewalld."
+msgstr "firewalld를 비활성화하면 firewalld.service가 즉시 중지됩니다. 인바운드 트래픽은 더 이상 firewalld에 의해 필터링되지 않습니다."
+
+#: src/backend/firewall-firewalld.ts:432
+#: src/backend/firewall-ufw.ts:253
+msgid "Disable"
+msgstr "비활성화"
+
+#: src/backend/firewall-firewalld.ts:436
+#: src/backend/firewall-firewalld.ts:437
+msgid "Reload firewalld"
+msgstr "firewalld 다시 불러오기"
+
+#: src/backend/firewall-firewalld.ts:441
+msgid "Save runtime configuration to permanent"
+msgstr "런타임 설정을 영구 설정으로 저장"
+
+#: src/backend/firewall-firewalld.ts:442
+msgid "Save runtime configuration to permanent?"
+msgstr "런타임 설정을 영구 설정으로 저장하시겠습니까?"
+
+#: src/backend/firewall-firewalld.ts:443
+msgid "This writes the current runtime firewalld configuration to disk so it persists across reloads and reboots."
+msgstr "현재 런타임 firewalld 설정을 디스크에 기록하여 다시 불러오기 및 재부팅 후에도 유지되도록 합니다."
+
+#: src/backend/firewall-firewalld.ts:444
+msgid "Save"
+msgstr "저장"
+
+#: src/backend/firewall-iptables.ts:143
+msgid "Undefined"
+msgstr "정의되지 않음"
+
+#: src/backend/firewall-iptables.ts:146
+#: src/backend/firewall-ufw.ts:131
+msgid "Not available"
+msgstr "사용 불가"
+
+#: src/backend/firewall-iptables.ts:158
+msgid "Rules are managed by $0."
+msgstr "$0에서 규칙을 관리합니다."
+
+#: src/backend/firewall-iptables.ts:159
+msgid "Direct changes in iptables may be overwritten when the firewall manager reloads."
+msgstr "방화벽 관리자를 다시 불러오면 iptables에서 직접 변경한 내용이 덮어써질 수 있습니다."
+
+#: src/backend/firewall-iptables.ts:166
+msgid "No inbound filtering is configured on the INPUT chain."
+msgstr "INPUT 체인에 인바운드 필터링이 설정되지 않았습니다."
+
+#: src/backend/firewall-iptables.ts:167
+msgid "The INPUT policy is ACCEPT and no INPUT rules exist; all inbound traffic is accepted."
+msgstr "INPUT 정책이 ACCEPT이고 INPUT 규칙이 없어 모든 인바운드 트래픽이 허용됩니다."
+
+#: src/backend/firewall-iptables.ts:176
+msgid "Saved rules file not found ($0)."
+msgstr "저장된 규칙 파일을 찾을 수 없습니다($0)."
+
+#: src/backend/firewall-iptables.ts:177
+msgid "Runtime rules differ from the saved rules file ($0)."
+msgstr "런타임 규칙이 저장된 파일($0)의 규칙과 다릅니다."
+
+#: src/backend/firewall-iptables.ts:178
+msgid "Unsaved runtime changes will be lost on reboot."
+msgstr "저장하지 않은 런타임 변경 사항은 재부팅하면 사라집니다."
+
+#: src/backend/firewall-iptables.ts:180
+#: src/backend/firewall-iptables.ts:431
+#: src/backend/firewall-iptables.ts:435
+#: src/backend/firewall-nftables.ts:266
+#: src/backend/firewall-nftables.ts:512
+#: src/backend/firewall-nftables.ts:519
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+#: src/components/firewall-panel.tsx:672
+msgid "Save rules"
+msgstr "규칙 저장"
+
+#: src/backend/firewall-iptables.ts:186
+msgid "Rules are not configured to reload automatically at boot."
+msgstr "부팅 시 규칙을 자동으로 불러오도록 설정되지 않았습니다."
+
+#: src/backend/firewall-iptables.ts:187
+msgid "Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."
+msgstr "netfilter-persistent.service와 iptables.service가 모두 비활성화되어 있습니다. 파일만 저장하면 재부팅 후 규칙이 복원되지 않습니다."
+
+#: src/backend/firewall-iptables.ts:200
+#: src/backend/firewall-iptables.ts:201
+msgid "any"
+msgstr "모두"
+
+#: src/backend/firewall-iptables.ts:220
+#: src/backend/firewall-iptables.ts:271
+#: src/backend/firewall-nftables.ts:313
+#: src/components/firewall-rule-modal.tsx:349
+msgid "Chain"
+msgstr "체인"
+
+#: src/backend/firewall-iptables.ts:221
+msgid "Full rule specification"
+msgstr "전체 규칙 명세"
+
+#: src/backend/firewall-iptables.ts:222
+msgid "Destination"
+msgstr "대상"
+
+#: src/backend/firewall-iptables.ts:223
+msgid "Management"
+msgstr "관리"
+
+#: src/backend/firewall-iptables.ts:223
+#: src/backend/firewall-iptables.ts:233
+#: src/backend/firewall-nftables.ts:295
+msgid "Managed by Docker"
+msgstr "Docker에서 관리"
+
+#: src/backend/firewall-iptables.ts:230
+msgid "iptables rule in chain $0"
+msgstr "$0 체인의 iptables 규칙"
+
+#: src/backend/firewall-iptables.ts:239
+#: src/backend/firewall-nftables.ts:359
+msgid "Default policies"
+msgstr "기본 정책"
+
+#: src/backend/firewall-iptables.ts:240
+#: src/backend/firewall-nftables.ts:358
+#: src/backend/firewall-ufw.ts:136
+#: src/components/firewall-panel.tsx:754
+msgid "Rules"
+msgstr "규칙"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:361
+msgid "Chains"
+msgstr "체인"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:364
+msgid "None"
+msgstr "없음"
+
+#: src/backend/firewall-iptables.ts:242
+msgid "Implementation"
+msgstr "구현"
+
+#: src/backend/firewall-iptables.ts:243
+msgid "Docker chains"
+msgstr "Docker 체인"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "No inbound filtering"
+msgstr "인바운드 필터링 없음"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "INPUT $0"
+msgstr "INPUT $0"
+
+#: src/backend/firewall-iptables.ts:259
+msgid "INPUT policy is $0 with $1 rule."
+msgid_plural "INPUT policy is $0 with $1 rules."
+msgstr[0] "INPUT 정책: $0, 규칙 $1개."
+
+#: src/backend/firewall-iptables.ts:274
+msgid "Source"
+msgstr "소스"
+
+#: src/backend/firewall-iptables.ts:276
+#: src/backend/firewall-nftables.ts:373
+msgid "Rule"
+msgstr "규칙"
+
+#: src/backend/firewall-iptables.ts:280
+#: src/backend/firewall-nftables.ts:378
+msgid "All chains"
+msgstr "모든 체인"
+
+#: src/backend/firewall-iptables.ts:289
+msgid "No iptables rules configured."
+msgstr "설정된 iptables 규칙이 없습니다."
+
+#: src/backend/firewall-iptables.ts:341
+msgid "Save iptables rules"
+msgstr "iptables 규칙 저장"
+
+#: src/backend/firewall-iptables.ts:346
+msgid "Save iptables rules to $0"
+msgstr "iptables 규칙을 $0에 저장"
+
+#: src/backend/firewall-iptables.ts:355
+msgid "Insert rule"
+msgstr "규칙 삽입"
+
+#: src/backend/firewall-iptables.ts:356
+msgid "Insert iptables rule"
+msgstr "iptables 규칙 삽입"
+
+#: src/backend/firewall-iptables.ts:357
+msgid "The rule is inserted at the top of the selected chain and takes effect immediately. Use Save rules to persist across reboots."
+msgstr "선택한 체인의 맨 앞에 규칙이 삽입되어 즉시 적용됩니다. 재부팅 후에도 유지하려면 ‘규칙 저장’을 선택하세요."
+
+#: src/backend/firewall-iptables.ts:407
+msgid "Insert iptables rule into $0"
+msgstr "$0에 iptables 규칙 삽입"
+
+#: src/backend/firewall-iptables.ts:418
+msgid "Delete iptables rule from $0"
+msgstr "$0에서 iptables 규칙 삭제"
+
+#: src/backend/firewall-iptables.ts:426
+msgid "Note: rules are currently managed by $0, and saving directly may conflict with it."
+msgstr "참고: 현재 $0에서 규칙을 관리하므로 직접 저장하면 충돌이 발생할 수 있습니다."
+
+#: src/backend/firewall-iptables.ts:433
+msgid "Save iptables rules?"
+msgstr "iptables 규칙을 저장하시겠습니까?"
+
+#: src/backend/firewall-iptables.ts:434
+msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
+msgstr "재부팅 후 복원할 수 있도록 현재 iptables 규칙 집합을 영구 저장 파일에 기록합니다."
+
+#: src/backend/firewall-nftables.ts:246
+#: src/backend/firewall-nftables.ts:67
+msgid "none"
+msgstr "없음"
+
+#: src/backend/firewall-nftables.ts:71
+msgid "No filter hook chains detected"
+msgstr "필터 후크 체인 없음"
+
+#: src/backend/firewall-nftables.ts:78
+msgid "Input default drop"
+msgstr "기본적으로 입력 폐기"
+
+#: src/backend/firewall-nftables.ts:80
+msgid "Input default accept"
+msgstr "기본적으로 입력 허용"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "Input $0"
+msgstr "입력: $0"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "No input policy"
+msgstr "입력 정책 없음"
+
+#: src/backend/firewall-nftables.ts:204
+msgid "nftables.service is not enabled."
+msgstr "nftables.service가 비활성화되어 있습니다."
+
+#: src/backend/firewall-nftables.ts:205
+msgid "Rules are shown read-only because nftables.service does not manage the host firewall. Use the iptables backend or enable nftables.service first."
+msgstr "nftables.service가 호스트 방화벽을 관리하지 않아 규칙이 읽기 전용입니다. iptables 백엔드를 사용하거나 먼저 nftables.service를 활성화하세요."
+
+#: src/backend/firewall-nftables.ts:213
+msgid "Tables managed by $0 detected ($1)."
+msgstr "$0에서 관리하는 테이블을 감지했습니다($1)."
+
+#: src/backend/firewall-nftables.ts:214
+msgid "Foreign tables are shown read-only and saving is disabled to prevent duplicating iptables or Docker rules into /etc/nftables.conf."
+msgstr "iptables 또는 Docker 규칙이 /etc/nftables.conf에 중복 기록되지 않도록 외부 테이블은 읽기 전용으로 표시되며 저장이 비활성화됩니다."
+
+#: src/backend/firewall-nftables.ts:221
+msgid "$0 contains \"flush ruleset\"."
+msgstr "$0에 “flush ruleset”이 포함되어 있습니다."
+
+#: src/backend/firewall-nftables.ts:222
+msgid "Starting or reloading nftables.service will clear all live rules, including tables created by iptables or Docker."
+msgstr "nftables.service를 시작하거나 다시 불러오면 iptables 또는 Docker에서 만든 테이블을 포함한 모든 활성 규칙이 삭제됩니다."
+
+#: src/backend/firewall-nftables.ts:229
+msgid "Tables not declared in $0 are read-only."
+msgstr "$0에 선언되지 않은 테이블은 읽기 전용입니다."
+
+#: src/backend/firewall-nftables.ts:237
+msgid "No input hook chain detected in nftables."
+msgstr "nftables에서 input 후크 체인을 찾지 못했습니다."
+
+#: src/backend/firewall-nftables.ts:238
+msgid "There is no nftables-level inbound filter policy active."
+msgstr "nftables에 활성 인바운드 필터 정책이 없습니다."
+
+#: src/backend/firewall-nftables.ts:245
+msgid "Input hook chain default policy is $0."
+msgstr "input 후크 체인의 기본 정책은 $0입니다."
+
+#: src/backend/firewall-nftables.ts:248
+msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
+msgstr "규칙에서 명시적으로 폐기하지 않는 한 인바운드 트래픽은 기본적으로 허용됩니다."
+
+#: src/backend/firewall-nftables.ts:255
+msgid "Docker chains detected ($0)."
+msgstr "Docker 체인을 감지했습니다($0)."
+
+#: src/backend/firewall-nftables.ts:256
+msgid "Docker-managed chains are read-only."
+msgstr "Docker에서 관리하는 체인은 읽기 전용입니다."
+
+#: src/backend/firewall-nftables.ts:263
+msgid "Runtime rules differ from $0."
+msgstr "런타임 규칙이 $0의 내용과 다릅니다."
+
+#: src/backend/firewall-nftables.ts:264
+msgid "Save rules to persist your changes across reboots."
+msgstr "재부팅 후에도 변경 사항을 유지하려면 규칙을 저장하세요."
+
+#: src/backend/firewall-nftables.ts:275
+msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
+msgstr "$0은 외부에서 관리됩니다. nftables를 저장하면 외부 규칙이 덮어써지거나 중복됩니다."
+
+#: src/backend/firewall-nftables.ts:292
+msgid "Managed by $0"
+msgstr "$0에서 관리"
+
+#: src/backend/firewall-nftables.ts:297
+#: src/components/firewall-panel.tsx:691
+msgid "Read-only"
+msgstr "읽기 전용"
+
+#: src/backend/firewall-nftables.ts:298
+msgid "Table is not managed by nftables.service"
+msgstr "nftables.service에서 관리하지 않는 테이블"
+
+#: src/backend/firewall-nftables.ts:312
+msgid "Table"
+msgstr "테이블"
+
+#: src/backend/firewall-nftables.ts:314
+#: src/backend/firewall-nftables.ts:374
+msgid "Handle"
+msgstr "핸들"
+
+#: src/backend/firewall-nftables.ts:315
+msgid "Expression"
+msgstr "표현식"
+
+#: src/backend/firewall-nftables.ts:316
+#: src/backend/firewall-types.ts:189
+msgid "Access"
+msgstr "접근"
+
+#: src/backend/firewall-nftables.ts:325
+msgid "nftables rule #$0 in $1"
+msgstr "$1의 nftables 규칙 #$0"
+
+#: src/backend/firewall-nftables.ts:341
+msgid "No input filter"
+msgstr "입력 필터 없음"
+
+#: src/backend/firewall-nftables.ts:345
+msgid "$0 rule detected (read-only)."
+msgid_plural "$0 rules detected (read-only)."
+msgstr[0] "규칙 $0개 감지됨(읽기 전용)."
+
+#: src/backend/firewall-nftables.ts:353
+msgid "$0 nftables rule active."
+msgid_plural "$0 nftables rules active."
+msgstr[0] "활성 nftables 규칙 $0개."
+
+#: src/backend/firewall-nftables.ts:366
+msgid "External tables"
+msgstr "외부 테이블"
+
+#: src/backend/firewall-nftables.ts:371
+msgid "Table / Chain"
+msgstr "테이블 / 체인"
+
+#: src/backend/firewall-nftables.ts:372
+msgid "Verdict"
+msgstr "판정"
+
+#: src/backend/firewall-nftables.ts:383
+msgid "$0 (hook $1)"
+msgstr "$0(후크 $1)"
+
+#: src/backend/firewall-nftables.ts:390
+msgid "No nftables rules configured."
+msgstr "설정된 nftables 규칙이 없습니다."
+
+#: src/backend/firewall-nftables.ts:430
+msgid "Save nftables rules to $0"
+msgstr "nftables 규칙을 $0에 저장"
+
+#: src/backend/firewall-nftables.ts:440
+msgid "Add nftables rule"
+msgstr "nftables 규칙 추가"
+
+#: src/backend/firewall-nftables.ts:441
+msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
+msgstr "선택한 체인 끝에 규칙이 즉시 추가됩니다. /etc/nftables.conf에 저장하려면 ‘규칙 저장’을 선택하세요."
+
+#: src/backend/firewall-nftables.ts:483
+msgid "Add nftables rule to $0"
+msgstr "$0에 nftables 규칙 추가"
+
+#: src/backend/firewall-nftables.ts:503
+msgid "Delete nftables rule #$0"
+msgstr "nftables 규칙 #$0 삭제"
+
+#: src/backend/firewall-nftables.ts:514
+msgid "Save nftables rules?"
+msgstr "nftables 규칙을 저장하시겠습니까?"
+
+#: src/backend/firewall-nftables.ts:516
+msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
+msgstr "현재 규칙 집합을 $0에 기록하고 부팅 시 nftables.service를 활성화합니다."
+
+#: src/backend/firewall-types.ts:189
+msgid "Administrative access is required to read rules."
+msgstr "규칙을 읽으려면 관리자 권한이 필요합니다."
+
+#: src/backend/firewall-types.ts:205
+msgid "Administrative access is required to read $0 rules."
+msgstr "$0 규칙을 읽으려면 관리자 권한이 필요합니다."
+
+#: src/backend/firewall-types.ts:214
+#: src/backend/system.ts:211
+#: src/backend/system.ts:213
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: src/backend/firewall-types.ts:217
+msgid "Persisted"
+msgstr "영구 저장됨"
+
+#: src/backend/firewall-types.ts:218
+msgid "Managed by service"
+msgstr "서비스에서 관리"
+
+#: src/backend/firewall-types.ts:219
+msgid "Unsaved runtime changes"
+msgstr "저장하지 않은 런타임 변경 사항"
+
+#: src/backend/firewall-types.ts:220
+msgid "No saved rules file"
+msgstr "저장된 규칙 파일 없음"
+
+#: src/backend/firewall-types.ts:221
+msgid "Unreadable (administrative access required)"
+msgstr "읽을 수 없음(관리자 권한 필요)"
+
+#: src/backend/firewall-types.ts:222
+msgid "No persistence mechanism detected"
+msgstr "영구 저장 방식이 감지되지 않음"
+
+#: src/backend/firewall-types.ts:223
+msgid "Unable to verify"
+msgstr "확인할 수 없음"
+
+#: src/backend/firewall-ufw.ts:82
+msgid "UFW is currently disabled."
+msgstr "현재 UFW가 비활성화되어 있습니다."
+
+#: src/backend/firewall-ufw.ts:83
+msgid "No UFW rules are actively filtering traffic until the firewall is enabled."
+msgstr "방화벽을 활성화하기 전까지 UFW 규칙은 트래픽을 필터링하지 않습니다."
+
+#: src/backend/firewall-ufw.ts:89
+msgid "Incoming traffic is allowed by default."
+msgstr "인바운드 트래픽은 기본적으로 허용됩니다."
+
+#: src/backend/firewall-ufw.ts:90
+msgid "The default incoming policy is set to allow."
+msgstr "기본 인바운드 정책이 허용으로 설정되어 있습니다."
+
+#: src/backend/firewall-ufw.ts:108
+#: src/components/firewall-rule-modal.tsx:459
+msgid "Comment"
+msgstr "설명"
+
+#: src/backend/firewall-ufw.ts:109
+msgid "IP family"
+msgstr "IP 계열"
+
+#: src/backend/firewall-ufw.ts:115
+msgid "UFW rule #$0 ($1 $2)"
+msgstr "UFW 규칙 #$0 ($1 $2)"
+
+#: src/backend/firewall-ufw.ts:123
+#: src/backend/firewall-ufw.ts:133
+msgid "Active"
+msgstr "활성"
+
+#: src/backend/firewall-ufw.ts:127
+msgid "UFW is active with $0 rule."
+msgid_plural "UFW is active with $0 rules."
+msgstr[0] "UFW가 활성 상태이며 규칙은 $0개입니다."
+
+#: src/backend/firewall-ufw.ts:130
+msgid "UFW is disabled."
+msgstr "UFW가 비활성화되어 있습니다."
+
+#: src/backend/firewall-ufw.ts:134
+msgid "Default policy"
+msgstr "기본 정책"
+
+#: src/backend/firewall-ufw.ts:135
+msgid "Logging"
+msgstr "로깅"
+
+#: src/backend/firewall-ufw.ts:137
+msgid "Managed by UFW (/etc/ufw)"
+msgstr "UFW에서 관리 (/etc/ufw)"
+
+#: src/backend/firewall-ufw.ts:141
+msgid "#"
+msgstr "#"
+
+#: src/backend/firewall-ufw.ts:142
+msgid "To"
+msgstr "대상"
+
+#: src/backend/firewall-ufw.ts:143
+#: src/components/firewall-rule-modal.tsx:367
+msgid "Action"
+msgstr "동작"
+
+#: src/backend/firewall-ufw.ts:144
+#: src/components/firewall-rule-modal.tsx:382
+msgid "Direction"
+msgstr "방향"
+
+#: src/backend/firewall-ufw.ts:145
+msgid "From"
+msgstr "출발지"
+
+#: src/backend/firewall-ufw.ts:149
+msgid "All actions"
+msgstr "모든 동작"
+
+#: src/backend/firewall-ufw.ts:154
+msgid "No UFW rules configured."
+msgstr "설정된 UFW 규칙이 없습니다."
+
+#: src/backend/firewall-ufw.ts:154
+msgid "Enable UFW to view and manage active rules."
+msgstr "활성 규칙을 보고 관리하려면 UFW를 활성화하세요."
+
+#: src/backend/firewall-ufw.ts:165
+msgid "Add UFW rule"
+msgstr "UFW 규칙 추가"
+
+#: src/backend/firewall-ufw.ts:166
+msgid "Rules take effect immediately and are saved automatically by UFW."
+msgstr "규칙은 즉시 적용되며 UFW가 자동으로 저장합니다."
+
+#: src/backend/firewall-ufw.ts:225
+msgid "UFW $0 $1"
+msgstr "UFW $0 $1"
+
+#: src/backend/firewall-ufw.ts:233
+msgid "Delete UFW rule #$0"
+msgstr "UFW 규칙 #$0 삭제"
+
+#: src/backend/firewall-ufw.ts:242
+#: src/backend/firewall-ufw.ts:243
+msgid "Enable UFW"
+msgstr "UFW 활성화"
+
+#: src/backend/firewall-ufw.ts:244
+msgid "Enable UFW firewall?"
+msgstr "UFW 방화벽을 활성화하시겠습니까?"
+
+#: src/backend/firewall-ufw.ts:245
+msgid "Enabling UFW immediately applies its rules. Make sure your SSH and Cockpit web console ports are allowed before enabling to avoid losing remote access."
+msgstr "UFW를 활성화하면 규칙이 즉시 적용됩니다. 원격 연결이 끊기지 않도록 먼저 SSH 및 Cockpit 웹 콘솔 포트가 허용되어 있는지 확인하세요."
+
+#: src/backend/firewall-ufw.ts:249
+#: src/backend/firewall-ufw.ts:250
+msgid "Disable UFW"
+msgstr "UFW 비활성화"
+
+#: src/backend/firewall-ufw.ts:251
+msgid "Disable UFW firewall?"
+msgstr "UFW 방화벽을 비활성화하시겠습니까?"
+
+#: src/backend/firewall-ufw.ts:252
+msgid "Disabling UFW stops all UFW packet filtering immediately. Inbound traffic will no longer be blocked by UFW."
+msgstr "UFW를 비활성화하면 모든 UFW 패킷 필터링이 즉시 중지되며 UFW가 더 이상 인바운드 트래픽을 차단하지 않습니다."
+
+#: src/backend/firewall-ufw.ts:257
+#: src/backend/firewall-ufw.ts:258
+msgid "Reload UFW"
+msgstr "UFW 다시 불러오기"
+
+#: src/backend/logs.ts:22
+msgid "All services"
+msgstr "모든 서비스"
+
+#: src/backend/logs.ts:60
+msgid "Only emergency"
+msgstr "긴급 상황에서만"
+
+#: src/backend/logs.ts:61
+msgid "Alert and above"
+msgstr "경보 이상"
+
+#: src/backend/logs.ts:62
+msgid "Critical and above"
+msgstr "중대한 이상 수준"
+
+#: src/backend/logs.ts:63
+msgid "Error and above"
+msgstr "오류 이상"
+
+#: src/backend/logs.ts:64
+msgid "Warning and above"
+msgstr "경고 이상"
+
+#: src/backend/logs.ts:65
+msgid "Notice and above"
+msgstr "알림 이상의 수준"
+
+#: src/backend/logs.ts:66
+msgid "Info and above"
+msgstr "정보 이상의 수준"
+
+#: src/backend/logs.ts:67
+msgid "Debug and above"
+msgstr "디버그 이상의 수준"
+
+#: src/backend/system.ts:33
+msgid "Install UFW to view and manage Uncomplicated Firewall rules."
+msgstr "Uncomplicated Firewall 규칙을 보고 관리하려면 UFW를 설치하세요."
+
+#: src/backend/system.ts:50
+msgid "Install iptables to inspect and manage netfilter chains and rules."
+msgstr "netfilter 체인과 규칙을 확인하고 관리하려면 iptables를 설치하세요."
+
+#: src/backend/system.ts:61
+msgid "Install nftables to view and manage nftables tables, chains, and rules."
+msgstr "nftables 테이블, 체인 및 규칙을 보고 관리하려면 nftables를 설치하세요."
+
+#: src/backend/system.ts:72
+msgid "Install firewalld to manage zones, services, ports, and rich rules."
+msgstr "영역, 서비스, 포트 및 리치 규칙을 관리하려면 firewalld를 설치하세요."
+
+#: src/backend/system.ts:83
+msgid "Install Fail2Ban to monitor jails and manage banned IP addresses."
+msgstr "Jail을 모니터링하고 차단된 IP 주소를 관리하려면 Fail2Ban을 설치하세요."
+
+#: src/backend/system.ts:133
+msgid "$0 (exit $1)"
+msgstr "$0(종료 코드 $1)"
+
+#: src/backend/system.ts:141
+#: src/backend/system.ts:152
+msgid "Command execution failed."
+msgstr "명령 실행에 실패했습니다."
+
+#: src/backend/system.ts:152
+msgid "Command completed."
+msgstr "명령이 완료되었습니다."
+
+#: src/backend/system.ts:158
+msgid "Administrative access is required for this operation."
+msgstr "이 작업에는 관리자 권한이 필요합니다."
+
+#: src/backend/system.ts:160
+msgid "The required command or component was not found on this host."
+msgstr "이 호스트에서 필요한 명령이나 구성 요소를 찾을 수 없습니다."
+
+#: src/backend/system.ts:186
+msgid "Reloading"
+msgstr "다시 적재 중"
+
+#: src/backend/system.ts:189
+msgid "Starting"
+msgstr "시작 중"
+
+#: src/backend/system.ts:192
+msgid "Stopping"
+msgstr "중지 중"
+
+#: src/backend/system.ts:195
+#: src/components/fail2ban-panel.tsx:399
+msgid "Not running"
+msgstr "실행 중이 아님"
+
+#: src/backend/system.ts:197
+msgid "Failed"
+msgstr "실패함"
+
+#: src/backend/system.ts:200
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Enabled"
+msgstr "사용"
+
+#: src/backend/system.ts:202
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/fail2ban-panel.tsx:654
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Disabled"
+msgstr "사용 안함"
+
+#: src/backend/system.ts:204
+msgid "Static"
+msgstr "정적"
+
+#: src/backend/system.ts:207
+msgid "Masked"
+msgstr "마스킹됨"
+
+#: src/backend/system.ts:209
+msgid "Loaded"
+msgstr "불러옴"
+
+#: src/backend/system.ts:256
+#: src/components/firewall-panel.tsx:245
+msgid "$0 failed."
+msgstr "$0 실패."
+
+#: src/backend/system.ts:312
+msgid "Port is required."
+msgstr "포트를 입력하세요."
+
+#: src/backend/system.ts:323
+msgid "Enter a port number (e.g. 22) or range (e.g. 8000-8080 or 8000:8080)."
+msgstr "포트 번호(예: 22) 또는 범위(예: 8000-8080 또는 8000:8080)를 입력하세요."
+
+#: src/backend/system.ts:337
+msgid "Port numbers must be between 1 and 65535."
+msgstr "포트 번호는 1에서 65535 사이여야 합니다."
+
+#: src/backend/system.ts:347
+msgid "Range start port must be smaller than end port."
+msgstr "시작 포트는 끝 포트보다 작아야 합니다."
+
+#: src/backend/system.ts:408
+msgid "Enter a single IPv4 or IPv6 address without a CIDR prefix."
+msgstr "CIDR 접두사 없이 IPv4 또는 IPv6 주소 하나를 입력하세요."
+
+#: src/backend/system.ts:423
+msgid "Enter a valid IP address or CIDR range (e.g. 192.0.2.10 or 192.0.2.0/24)."
+msgstr "유효한 IP 주소 또는 CIDR 범위(예: 192.0.2.10 또는 192.0.2.0/24)를 입력하세요."
+
+#: src/backend/system.ts:424
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "유효한 IPv4 또는 IPv6 주소를 입력하세요."
+
+#: src/backend/system.ts:434
+msgid "This chain requires an IPv4 address or CIDR range."
+msgstr "이 체인에는 IPv4 주소 또는 IPv4 CIDR 범위가 필요합니다."
+
+#: src/backend/system.ts:435
+msgid "This chain requires an IPv6 address or CIDR range."
+msgstr "이 체인에는 IPv6 주소 또는 IPv6 CIDR 범위가 필요합니다."
+
+#: src/backend/system.ts:446
+msgid "CIDR prefix must be between 0 and $0."
+msgstr "CIDR 접두사 길이는 0에서 $0 사이여야 합니다."
+
+#: pkg/lib/superuser-dialogs.tsx:213
+#: pkg/lib/superuser-dialogs.tsx:250
+#: pkg/lib/superuser-dialogs.tsx:306
+#: src/components/confirm-dialog.tsx:96
+#: src/components/fail2ban-modals.tsx:147
+#: src/components/firewall-rule-modal.tsx:485
+#: src/components/install-dialog.tsx:252
+msgid "Cancel"
+msgstr "취소"
+
+#: src/components/fail2ban-modals.tsx:50
+msgid "IP address is required."
+msgstr "IP 주소를 입력하세요."
+
+#: src/components/fail2ban-modals.tsx:52
+msgid "Select a jail."
+msgstr "Jail을 선택하세요."
+
+#: src/components/fail2ban-modals.tsx:79
+msgid "Banned $0 in jail $1."
+msgstr "Jail $1에서 $0을 차단했습니다."
+
+#: src/components/fail2ban-modals.tsx:80
+#: src/components/fail2ban-panel.tsx:213
+msgid "Unbanned $0 from jail $1."
+msgstr "Jail $1에서 $0의 차단을 해제했습니다."
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:462
+msgid "Ban IP address"
+msgstr "IP 주소 차단"
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:465
+msgid "Unban IP address"
+msgstr "IP 주소 차단 해제"
+
+#: src/components/fail2ban-modals.tsx:106
+#: src/components/fail2ban-panel.tsx:428
+msgid "Jail"
+msgstr "Jail"
+
+#: src/components/fail2ban-modals.tsx:119
+msgid "IP address"
+msgstr "IP 주소"
+
+#: src/components/fail2ban-modals.tsx:130
+msgid "Enter an IPv4 or IPv6 address."
+msgstr "IPv4 또는 IPv6 주소를 입력하세요."
+
+#: src/components/fail2ban-modals.tsx:144
+#: src/components/fail2ban-panel.tsx:592
+msgid "Ban IP"
+msgstr "IP 차단"
+
+#: src/components/fail2ban-modals.tsx:144
+msgid "Unban IP"
+msgstr "IP 차단 해제"
+
+#: src/components/fail2ban-panel.tsx:156
+msgid "Fail2Ban enabled and started."
+msgstr "Fail2Ban을 활성화하고 시작했습니다."
+
+#: src/components/fail2ban-panel.tsx:165
+msgid "Stop and disable Fail2Ban?"
+msgstr "Fail2Ban을 중지하고 비활성화하시겠습니까?"
+
+#: src/components/fail2ban-panel.tsx:166
+msgid "Stopping Fail2Ban disables intrusion-prevention monitoring and lifts active bans managed by Fail2Ban."
+msgstr "Fail2Ban을 중지하면 침입 방지 모니터링이 비활성화되고 Fail2Ban에서 관리하는 활성 차단이 해제됩니다."
+
+#: src/components/fail2ban-panel.tsx:167
+msgid "Stop and disable"
+msgstr "중지 및 비활성화"
+
+#: src/components/fail2ban-panel.tsx:173
+msgid "Fail2Ban stopped and disabled."
+msgstr "Fail2Ban을 중지하고 비활성화했습니다."
+
+#: src/components/fail2ban-panel.tsx:182
+msgid "Fail2Ban configuration reloaded."
+msgstr "Fail2Ban 설정을 다시 불러왔습니다."
+
+#: src/components/fail2ban-panel.tsx:190
+msgid "Reloaded jail $0."
+msgstr "Jail $0을 다시 불러왔습니다."
+
+#: src/components/fail2ban-panel.tsx:203
+msgid "Unban $0 from $1?"
+msgstr "$1에서 $0의 차단을 해제하시겠습니까?"
+
+#: src/components/fail2ban-panel.tsx:204
+msgid "Traffic from $0 will be allowed again according to your firewall rules."
+msgstr "방화벽 규칙에 따라 $0에서 오는 트래픽이 다시 허용됩니다."
+
+#: src/components/fail2ban-panel.tsx:205
+msgid "Unban"
+msgstr "차단 해제"
+
+#: src/components/fail2ban-panel.tsx:210
+msgid "Failed to unban IP address."
+msgstr "IP 주소 차단 해제에 실패했습니다."
+
+#: src/components/fail2ban-panel.tsx:227
+msgid "Unban all IP addresses in $0?"
+msgstr "$0에서 모든 IP 주소의 차단을 해제하시겠습니까?"
+
+#: src/components/fail2ban-panel.tsx:229
+msgid "$0 banned IP address will be unbanned immediately."
+msgid_plural "$0 banned IP addresses will be unbanned immediately."
+msgstr[0] "차단된 IP 주소 $0개의 차단이 즉시 해제됩니다."
+
+#: src/components/fail2ban-panel.tsx:236
+msgid "Unban all"
+msgstr "모두 차단 해제"
+
+#: src/components/fail2ban-panel.tsx:241
+msgid "Failed to unban IP addresses."
+msgstr "IP 주소의 일괄 차단 해제에 실패했습니다."
+
+#: src/components/fail2ban-panel.tsx:244
+msgid "Unbanned all IP addresses in jail $0."
+msgstr "Jail $0에서 모든 IP 주소의 차단을 해제했습니다."
+
+#: src/components/fail2ban-panel.tsx:269
+msgid "Checking Fail2Ban status..."
+msgstr "Fail2Ban 상태 확인 중…"
+
+#: src/components/fail2ban-panel.tsx:278
+msgid "Fail2Ban is not installed"
+msgstr "Fail2Ban이 설치되지 않음"
+
+#: src/components/fail2ban-panel.tsx:289
+msgid "Install Fail2Ban"
+msgstr "Fail2Ban 설치"
+
+#: src/components/fail2ban-panel.tsx:305
+msgid "Reload configuration"
+msgstr "설정 다시 불러오기"
+
+#: src/components/fail2ban-panel.tsx:310
+msgid "Fail2Ban service restarted."
+msgstr "Fail2Ban 서비스를 다시 시작했습니다."
+
+#: src/components/fail2ban-panel.tsx:312
+msgid "Restart"
+msgstr "재시작"
+
+#: src/components/fail2ban-panel.tsx:317
+msgid "Fail2Ban service stopped."
+msgstr "Fail2Ban 서비스를 중지했습니다."
+
+#: src/components/fail2ban-panel.tsx:319
+msgid "Stop"
+msgstr "중지"
+
+#: src/components/fail2ban-panel.tsx:327
+#: src/components/fail2ban-panel.tsx:370
+#: src/components/fail2ban-panel.tsx:731
+msgid "Fail2Ban service started."
+msgstr "Fail2Ban 서비스를 시작했습니다."
+
+#: src/components/fail2ban-panel.tsx:329
+msgid "Start"
+msgstr "시작"
+
+#: src/components/fail2ban-panel.tsx:340
+#: src/components/firewall-panel.tsx:452
+msgid "View service details"
+msgstr "서비스 세부 정보 보기"
+
+#: src/components/fail2ban-panel.tsx:343
+#: src/components/firewall-panel.tsx:458
+msgid "Refresh"
+msgstr "새로고침"
+
+#: src/components/fail2ban-panel.tsx:356
+msgid "Updating status..."
+msgstr "상태 업데이트 중…"
+
+#: src/components/fail2ban-panel.tsx:364
+msgid "Failed to start"
+msgstr "시작하지 못했습니다"
+
+#: src/components/fail2ban-panel.tsx:372
+#: src/components/fail2ban-panel.tsx:733
+msgid "Start service"
+msgstr "서비스 시작"
+
+#: src/components/fail2ban-panel.tsx:390
+msgid "Active since $0"
+msgstr "$0부터 활성 상태"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Stop and disable Fail2Ban"
+msgstr "Fail2Ban 중지 및 비활성화"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Start and enable Fail2Ban"
+msgstr "Fail2Ban 시작 및 활성화"
+
+#: src/components/fail2ban-panel.tsx:415
+msgid "You are not authorized to manage services."
+msgstr "서비스를 관리할 권한이 없습니다."
+
+#: src/components/fail2ban-panel.tsx:421
+msgid "Not authorized to manage Fail2Ban"
+msgstr "Fail2Ban 관리 권한 없음"
+
+#: src/components/fail2ban-panel.tsx:429
+msgid "Currently failed"
+msgstr "현재 실패 수"
+
+#: src/components/fail2ban-panel.tsx:430
+msgid "Total failed"
+msgstr "전체 실패 수"
+
+#: src/components/fail2ban-panel.tsx:431
+#: src/components/fail2ban-panel.tsx:682
+msgid "Currently banned"
+msgstr "현재 차단 수"
+
+#: src/components/fail2ban-panel.tsx:432
+msgid "Total banned"
+msgstr "전체 차단 수"
+
+#: src/components/fail2ban-panel.tsx:433
+#: src/components/firewall-panel.tsx:527
+msgid "Actions"
+msgstr "동작"
+
+#: src/components/fail2ban-panel.tsx:468
+msgid "Reload jail"
+msgstr "Jail 다시 불러오기"
+
+#: src/components/fail2ban-panel.tsx:478
+msgid "Unban all IP addresses"
+msgstr "모든 IP 주소 차단 해제"
+
+#: src/components/fail2ban-panel.tsx:500
+msgid "Ban time"
+msgstr "차단 시간"
+
+#: src/components/fail2ban-panel.tsx:506
+msgid "Find time"
+msgstr "탐지 기간"
+
+#: src/components/fail2ban-panel.tsx:512
+msgid "Max retry"
+msgstr "최대 재시도 횟수"
+
+#: src/components/fail2ban-panel.tsx:518
+msgid "Monitored logs"
+msgstr "모니터링 중인 로그"
+
+#: src/components/fail2ban-panel.tsx:530
+#: src/components/fail2ban-panel.tsx:536
+msgid "Banned IP addresses"
+msgstr "차단된 IP 주소"
+
+#: src/components/fail2ban-panel.tsx:532
+msgid "No IP addresses are currently banned in this jail."
+msgstr "현재 이 Jail에서 차단된 IP 주소가 없습니다."
+
+#: src/components/fail2ban-panel.tsx:537
+msgid "Show less"
+msgstr "간략히 보기"
+
+#: src/components/fail2ban-panel.tsx:538
+msgid "$0 more"
+msgstr "$0개 더 보기"
+
+#: src/components/fail2ban-panel.tsx:547
+msgid "Unban $0"
+msgstr "$0 차단 해제"
+
+#: src/components/fail2ban-panel.tsx:576
+#: src/components/fail2ban-panel.tsx:577
+msgid "Filter jails or banned IPs"
+msgstr "Jail 또는 차단된 IP 필터링"
+
+#: src/components/fail2ban-panel.tsx:578
+#: src/components/firewall-panel.tsx:603
+#: src/components/firewall-rule-modal.tsx:292
+#: src/components/logs-panel.tsx:246
+msgid "Clear"
+msgstr "지우기"
+
+#: src/components/fail2ban-panel.tsx:619
+#: src/components/firewall-panel.tsx:487
+msgid "Loading..."
+msgstr "적재 중..."
+
+#: src/components/fail2ban-panel.tsx:644
+msgid "Automatic startup"
+msgstr "자동 시작"
+
+#: src/components/fail2ban-panel.tsx:649
+msgid "Automatically starts"
+msgstr "자동 시작"
+
+#: src/components/fail2ban-panel.tsx:660
+msgid "Service unit"
+msgstr "서비스 유닛"
+
+#: src/components/fail2ban-panel.tsx:672
+msgid "Active jails"
+msgstr "활성 Jail"
+
+#: src/components/fail2ban-panel.tsx:677
+#: src/components/fail2ban-panel.tsx:716
+#: src/components/firewall-panel.tsx:771
+#: src/components/logs-panel.tsx:301
+msgid "Administrative access required"
+msgstr "관리자 접근 권한이 필요합니다"
+
+#: src/components/fail2ban-panel.tsx:700
+msgid "Jails"
+msgstr "Jail 목록"
+
+#: src/components/fail2ban-panel.tsx:712
+msgid "Loading jails..."
+msgstr "Jail 불러오는 중…"
+
+#: src/components/fail2ban-panel.tsx:717
+msgid "Administrative access is required to inspect Fail2Ban jails and manage banned IP addresses."
+msgstr "Fail2Ban Jail을 확인하고 차단된 IP 주소를 관리하려면 관리자 권한이 필요합니다."
+
+#: src/components/fail2ban-panel.tsx:723
+msgid "Fail2Ban is not running"
+msgstr "Fail2Ban이 실행 중이 아님"
+
+#: src/components/fail2ban-panel.tsx:724
+msgid "Start the Fail2Ban service to monitor jails and manage banned IP addresses."
+msgstr "Jail을 모니터링하고 차단된 IP 주소를 관리하려면 Fail2Ban 서비스를 시작하세요."
+
+#: src/components/fail2ban-panel.tsx:742
+msgid "Unable to load Fail2Ban jails"
+msgstr "Fail2Ban Jail을 불러올 수 없음"
+
+#: src/components/fail2ban-panel.tsx:744
+#: src/components/firewall-panel.tsx:780
+msgid "Retry"
+msgstr "다시 시도"
+
+#: src/components/fail2ban-panel.tsx:751
+msgid "Fail2Ban jails"
+msgstr "Fail2Ban Jail"
+
+#: src/components/fail2ban-panel.tsx:761
+msgid "No matching jails"
+msgstr "일치하는 Jail 없음"
+
+#: src/components/fail2ban-panel.tsx:762
+msgid "No jails or banned IP addresses match your search."
+msgstr "검색 조건에 맞는 Jail 또는 차단된 IP 주소가 없습니다."
+
+#: src/components/fail2ban-panel.tsx:763
+#: src/components/firewall-panel.tsx:800
+#: src/components/logs-panel.tsx:317
+msgid "Clear filter"
+msgstr "필터 지우기"
+
+#: src/components/fail2ban-panel.tsx:769
+msgid "No active jails"
+msgstr "활성 Jail 없음"
+
+#: src/components/fail2ban-panel.tsx:770
+msgid "No Fail2Ban jails are currently enabled in your configuration."
+msgstr "현재 설정에 활성화된 Fail2Ban Jail이 없습니다."
+
+#: src/components/firewall-panel.tsx:263
+msgid "Continue"
+msgstr "진행"
+
+#: src/components/firewall-panel.tsx:291
+msgid "$0 currently manages host rules; direct edits may be overwritten on reload."
+msgstr "현재 $0에서 호스트 규칙을 관리합니다. 다시 불러오면 직접 변경한 내용이 덮어써질 수 있습니다."
+
+#: src/components/firewall-panel.tsx:297
+msgid "Delete $0?"
+msgstr "$0을 삭제하시겠습니까?"
+
+#: src/components/firewall-panel.tsx:298
+msgid "This rule will be removed immediately and cannot be undone."
+msgstr "이 규칙은 즉시 삭제되며 되돌릴 수 없습니다."
+
+#: src/components/firewall-panel.tsx:304
+msgid "Failed to delete rule."
+msgstr "규칙 삭제에 실패했습니다."
+
+#: src/components/firewall-panel.tsx:307
+msgid "Deleted $0."
+msgstr "$0을 삭제했습니다."
+
+#: src/components/firewall-panel.tsx:323
+msgid "$0 manages firewall rules on this host; direct edits may be overwritten when it reloads."
+msgstr "$0에서 이 호스트의 방화벽 규칙을 관리합니다. 다시 불러오면 직접 변경한 내용이 덮어써질 수 있습니다."
+
+#: src/components/firewall-panel.tsx:354
+msgid "Detecting firewall backends..."
+msgstr "방화벽 백엔드 감지 중…"
+
+#: src/components/firewall-panel.tsx:366
+msgid "No firewall backend is installed"
+msgstr "설치된 방화벽 백엔드 없음"
+
+#: src/components/firewall-panel.tsx:367
+msgid "Install a firewall manager such as UFW, firewalld, nftables, or iptables to configure firewall rules."
+msgstr "방화벽 규칙을 설정하려면 UFW, firewalld, nftables 또는 iptables 등의 방화벽 관리자를 설치하세요."
+
+#: src/components/firewall-panel.tsx:372
+#: src/components/firewall-panel.tsx:381
+#: src/components/firewall-panel.tsx:406
+msgid "Install $0"
+msgstr "$0 설치"
+
+#: src/components/firewall-panel.tsx:400
+msgid "$0 is not installed"
+msgstr "$0이 설치되지 않음"
+
+#: src/components/firewall-panel.tsx:432
+msgid "Reload rules"
+msgstr "규칙 다시 불러오기"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Disable firewall"
+msgstr "방화벽 비활성화"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Enable firewall"
+msgstr "방화벽 활성화"
+
+#: src/components/firewall-panel.tsx:473
+msgid "You are not authorized to modify the firewall."
+msgstr "방화벽을 수정할 권한이 없습니다."
+
+#: src/components/firewall-panel.tsx:479
+msgid "Not authorized to modify the firewall"
+msgstr "방화벽 수정 권한 없음"
+
+#: src/components/firewall-panel.tsx:490
+msgid "Firewall zone"
+msgstr "방화벽 영역"
+
+#: src/components/firewall-panel.tsx:496
+msgid "Zone: $0"
+msgstr "영역: $0"
+
+#: src/components/firewall-panel.tsx:557
+msgid "Managed externally"
+msgstr "외부에서 관리"
+
+#: src/components/firewall-panel.tsx:601
+#: src/components/firewall-panel.tsx:602
+msgid "Filter rules"
+msgstr "규칙 필터링"
+
+#: src/components/firewall-panel.tsx:619
+msgid "Filter category"
+msgstr "필터 범주"
+
+#: src/components/firewall-panel.tsx:627
+msgid "All"
+msgstr "모두"
+
+#: src/components/firewall-panel.tsx:698
+msgid "Loading firewall status..."
+msgstr "방화벽 상태 불러오는 중…"
+
+#: src/components/firewall-panel.tsx:740
+msgid "Unable to load firewall status"
+msgstr "방화벽 상태를 불러올 수 없음"
+
+#: src/components/firewall-panel.tsx:754
+msgid "Services and rules"
+msgstr "서비스 및 규칙"
+
+#: src/components/firewall-panel.tsx:767
+msgid "Loading rules..."
+msgstr "규칙 불러오는 중…"
+
+#: src/components/firewall-panel.tsx:778
+msgid "Unable to load firewall rules"
+msgstr "방화벽 규칙을 불러올 수 없음"
+
+#: src/components/firewall-panel.tsx:788
+msgid "Firewall rules"
+msgstr "방화벽 규칙"
+
+#: src/components/firewall-panel.tsx:798
+msgid "No matching rules"
+msgstr "일치하는 규칙 없음"
+
+#: src/components/firewall-panel.tsx:799
+msgid "No firewall rules match the current filter criteria."
+msgstr "현재 필터 조건에 맞는 방화벽 규칙이 없습니다."
+
+#: src/components/firewall-panel.tsx:806
+msgid "No firewall rules configured."
+msgstr "설정된 방화벽 규칙이 없습니다."
+
+#: src/components/firewall-panel.tsx:830
+#: src/components/firewall-panel.tsx:833
+msgid "Items per page"
+msgstr "페이지당 항목 수"
+
+#: src/components/firewall-panel.tsx:831
+msgid "per page"
+msgstr "개씩 표시"
+
+#: src/components/firewall-panel.tsx:832
+msgid "of"
+msgstr "/"
+
+#: src/components/firewall-panel.tsx:834
+msgid "Current page"
+msgstr "현재 페이지"
+
+#: src/components/firewall-panel.tsx:835
+msgid "Pagination"
+msgstr "페이지 탐색"
+
+#: src/components/firewall-panel.tsx:836
+msgid "Go to first page"
+msgstr "첫 페이지로 이동"
+
+#: src/components/firewall-panel.tsx:837
+msgid "Go to previous page"
+msgstr "이전 페이지로 이동"
+
+#: src/components/firewall-panel.tsx:838
+msgid "Go to next page"
+msgstr "다음 페이지로 이동"
+
+#: src/components/firewall-panel.tsx:839
+msgid "Go to last page"
+msgstr "마지막 페이지로 이동"
+
+#: src/components/firewall-panel.tsx:843
+msgid "$0 of $1"
+msgstr "총 $1개 중 $0"
+
+#: src/components/firewall-rule-modal.tsx:129
+msgid "Select at least one service."
+msgstr "서비스를 하나 이상 선택하세요."
+
+#: src/components/firewall-rule-modal.tsx:134
+msgid "Select a chain."
+msgstr "체인을 선택하세요."
+
+#: src/components/firewall-rule-modal.tsx:144
+msgid "Source IP address or CIDR is required for a rich rule."
+msgstr "리치 규칙에는 소스 IP 주소 또는 CIDR 범위가 필요합니다."
+
+#: src/components/firewall-rule-modal.tsx:199
+msgid "Unable to build firewall command for the provided inputs."
+msgstr "입력한 값으로 방화벽 명령을 만들 수 없습니다."
+
+#: src/components/firewall-rule-modal.tsx:213
+msgid "Rule added."
+msgstr "규칙을 추가했습니다."
+
+#: src/components/firewall-rule-modal.tsx:222
+msgid "Add entry to zone $0"
+msgstr "$0 영역에 항목 추가"
+
+#: src/components/firewall-rule-modal.tsx:285
+msgid "Loading services..."
+msgstr "서비스 불러오는 중…"
+
+#: src/components/firewall-rule-modal.tsx:290
+#: src/components/firewall-rule-modal.tsx:291
+msgid "Filter services"
+msgstr "서비스 필터링"
+
+#: src/components/firewall-rule-modal.tsx:299
+msgid "Available firewalld services"
+msgstr "사용 가능한 firewalld 서비스"
+
+#: src/components/firewall-rule-modal.tsx:309
+msgid "No matching services available."
+msgstr "조건에 맞는 서비스가 없습니다."
+
+#: src/components/firewall-rule-modal.tsx:389
+msgid "Incoming"
+msgstr "인바운드"
+
+#: src/components/firewall-rule-modal.tsx:390
+msgid "Outgoing"
+msgstr "아웃바운드"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "Optional, e.g. 22 or 8000-8080"
+msgstr "선택 사항, 예: 22 또는 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "e.g. 22 or 8000-8080"
+msgstr "예: 22 또는 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:411
+msgid "Single port (1–65535) or range."
+msgstr "단일 포트(1–65535) 또는 범위."
+
+#: src/components/firewall-rule-modal.tsx:426
+msgid "Any (TCP and UDP)"
+msgstr "모두(TCP 및 UDP)"
+
+#: src/components/firewall-rule-modal.tsx:434
+msgid "Source address"
+msgstr "소스 주소"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "e.g. 192.0.2.0/24"
+msgstr "예: 192.0.2.0/24"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "Leave empty for any source"
+msgstr "비워 두면 모든 소스에 적용"
+
+#: src/components/firewall-rule-modal.tsx:449
+msgid "IPv4 address or CIDR range."
+msgstr "IPv4 주소 또는 CIDR 범위."
+
+#: src/components/firewall-rule-modal.tsx:451
+msgid "IPv6 address or CIDR range."
+msgstr "IPv6 주소 또는 CIDR 범위."
+
+#: src/components/firewall-rule-modal.tsx:452
+msgid "IPv4/IPv6 address or CIDR range."
+msgstr "IPv4/IPv6 주소 또는 CIDR 범위."
+
+#: src/components/firewall-rule-modal.tsx:464
+msgid "Optional description"
+msgstr "설명(선택 사항)"
+
+#: src/components/firewall-rule-modal.tsx:481
+msgid "Add services"
+msgstr "서비스 추가"
+
+#: src/components/install-dialog.tsx:31
+msgid "No supported package manager service (PackageKit or dnf5daemon) is available on this host."
+msgstr "이 호스트에서 지원되는 패키지 관리 서비스(PackageKit 또는 dnf5daemon)를 사용할 수 없습니다."
+
+#: src/components/install-dialog.tsx:33
+msgid "Cockpit does not support installing additional packages on immutable operating systems."
+msgstr "Cockpit은 변경 불가능한 운영 체제에서 추가 패키지 설치를 지원하지 않습니다."
+
+#: src/components/install-dialog.tsx:52
+#: src/components/install-dialog.tsx:78
+msgid "Checking installed software"
+msgstr "설치된 소프트웨어 확인 중"
+
+#: src/components/install-dialog.tsx:147
+#: src/components/install-dialog.tsx:77
+msgid "Waiting for other software management operations to finish"
+msgstr "다른 소프트웨어 관리 작업이 완료될 때 까지 대기 중"
+
+#: src/components/install-dialog.tsx:97
+msgid "$0 is not available from any repository."
+msgstr "어느 저장소에서도 $0을 사용할 수 없습니다."
+
+#: src/components/install-dialog.tsx:139
+msgid "Installing software"
+msgstr "소프트웨어 설치 중"
+
+#: src/components/install-dialog.tsx:149
+msgid "Installing $0"
+msgstr "$0 설치 중"
+
+#: src/components/install-dialog.tsx:151
+msgid "Downloading $0"
+msgstr "$0 내려받기 중"
+
+#: src/components/install-dialog.tsx:153
+msgid "Removing $0"
+msgstr "$0 삭제 중"
+
+#: src/components/install-dialog.tsx:192
+msgid "Total size: $0"
+msgstr "전체 크기: $0"
+
+#: src/components/install-dialog.tsx:205
+msgid "Install software"
+msgstr "소프트웨어 설치"
+
+#: src/components/install-dialog.tsx:210
+msgid "$0 will be installed."
+msgstr "$0 설치 예정입니다."
+
+#: src/components/install-dialog.tsx:217
+msgid "Removals:"
+msgstr "삭제:"
+
+#: src/components/install-dialog.tsx:228
+msgid "Additional packages:"
+msgstr "추가 패키지:"
+
+#: src/components/install-dialog.tsx:244
+msgid "Install"
+msgstr "설치"
+
+#: src/components/logs-panel.tsx:103
+msgid "Occurrences"
+msgstr "발생"
+
+#: src/components/logs-panel.tsx:120
+msgid "Reboot"
+msgstr "재시작"
+
+#: src/components/logs-panel.tsx:244
+#: src/components/logs-panel.tsx:245
+msgid "Filter logs"
+msgstr "로그 필터링"
+
+#: src/components/logs-panel.tsx:254
+msgid "Log source"
+msgstr "로그 소스"
+
+#: src/components/logs-panel.tsx:266
+msgid "Log priority"
+msgstr "로그 우선순위"
+
+#: src/components/logs-panel.tsx:282
+msgid "View all logs"
+msgstr "모든 로그 보기"
+
+#: src/components/logs-panel.tsx:292
+#: src/components/logs-panel.tsx:325
+msgid "Security logs"
+msgstr "보안 로그"
+
+#: src/components/logs-panel.tsx:296
+msgid "Loading security logs..."
+msgstr "보안 로그 불러오는 중…"
+
+#: src/components/logs-panel.tsx:302
+msgid "Administrative access is required to read system journal logs."
+msgstr "시스템 저널 로그를 읽으려면 관리자 권한이 필요합니다."
+
+#: src/components/logs-panel.tsx:307
+msgid "Unable to load security logs"
+msgstr "보안 로그를 불러올 수 없음"
+
+#: src/components/logs-panel.tsx:315
+msgid "No matching log entries"
+msgstr "일치하는 로그 항목 없음"
+
+#: src/components/logs-panel.tsx:316
+msgid "No security log entries match the current search filter."
+msgstr "현재 검색 필터에 맞는 보안 로그 항목이 없습니다."
+
+#: src/components/logs-panel.tsx:322
+msgid "No security log entries found."
+msgstr "보안 로그 항목을 찾을 수 없습니다."
+
+#: src/components/superuser-alert.tsx:30
+msgid "Web console is running in limited access mode."
+msgstr "웹 콘솔이 제한된 접근 방식으로 실행 중입니다."
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show less"
+msgstr "덜 보기"
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show more"
+msgstr "더 보기"
+
+#: pkg/lib/cockpit-components-table.tsx:358
+msgid "Row expansion"
+msgstr "행 확장"
+
+#: pkg/lib/cockpit-components-table.tsx:359
+#: pkg/lib/cockpit-components-table.tsx:360
+msgid "Row select"
+msgstr "행 선택"
+
+#: pkg/lib/journal.js:198
+msgid "[no data]"
+msgstr "[데이터 없음]"
+
+#: pkg/lib/journal.js:204
+msgid "[binary data]"
+msgstr "[바이너리 데이터]"
+
+#: pkg/lib/packagekit.js:122
+msgid "PackageKit crashed"
+msgstr "PackageKit가 충돌했습니다"
+
+#: pkg/lib/superuser-dialogs.tsx:130
+msgid "You now have administrative access."
+msgstr "이제 관리자 접근 권한이 있습니다."
+
+#: pkg/lib/superuser-dialogs.tsx:150
+msgid "No methods to gain administrative access are available (sudo -A, pkexec)."
+msgstr "관리자 접근을 획득 할 수 있는 방법이 없습니다 (sudo -A, pkexec)."
+
+#: pkg/lib/superuser-dialogs.tsx:175
+msgid "Please authenticate to gain administrative access"
+msgstr "관리 접근 권한을 얻으려면 인증하세요"
+
+#: pkg/lib/superuser-dialogs.tsx:176
+msgid "Password"
+msgstr "비밀번호"
+
+#: pkg/lib/superuser-dialogs.tsx:185
+#: pkg/lib/superuser-dialogs.tsx:232
+msgid "Switch to administrative access"
+msgstr "관리자 접근으로 전환"
+
+#: pkg/lib/superuser-dialogs.tsx:210
+#: pkg/lib/superuser-dialogs.tsx:247
+msgid "Authenticate"
+msgstr "인증"
+
+#: pkg/lib/superuser-dialogs.tsx:217
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Administrative access"
+msgstr "관리 접근"
+
+#: pkg/lib/superuser-dialogs.tsx:221
+#: pkg/lib/superuser-dialogs.tsx:229
+msgid "Close"
+msgstr "닫기"
+
+#: pkg/lib/superuser-dialogs.tsx:225
+msgid "Problem becoming administrator"
+msgstr "관리자 전환 중 문제 발생"
+
+#: pkg/lib/superuser-dialogs.tsx:236
+msgid "Method"
+msgstr "방식"
+
+#: pkg/lib/superuser-dialogs.tsx:303
+msgid "Limit access"
+msgstr "접근 제한"
+
+#: pkg/lib/superuser-dialogs.tsx:315
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Switch to limited access"
+msgstr "제한된 접근으로 전환"
+
+#: pkg/lib/superuser-dialogs.tsx:320
+msgid "Limited access mode restricts administrative privileges. Some parts of the web console will have reduced functionality."
+msgstr "제한된 접근 방식은 관리 권한을 제한합니다. 웹 콘솔의 일부 부분은 기능이 축소됩니다."
+
+#: pkg/lib/superuser-dialogs.tsx:321
+msgid "Your browser will remember your access level across sessions."
+msgstr "브라우저는 다음 세션에서도 접근 권한 수준을 기억합니다."
+
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Limited access"
+msgstr "제한된 접근"
+
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Turn on administrative access"
+msgstr "관리자 접근 켜기"
+
+#: pkg/lib/timeformat.ts:59
+msgid "less than a minute ago"
+msgstr "1분 미만 전"
+
+#: pkg/lib/timeformat.ts:61
+msgid "in less than a minute"
+msgstr "1분 이내"

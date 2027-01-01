@@ -1,0 +1,2017 @@
+# Cockpit Security Italian translations
+msgid ""
+msgstr ""
+"Project-Id-Version: cockpit-security\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2027-01-01 05:54+0000\n"
+"Last-Translator: Cockpit Security contributors\n"
+"Language-Team: Italian\n"
+
+#: src/index.html:8
+#: src/manifest.json:0
+msgid "Security"
+msgstr "Sicurezza"
+
+#: src/manifest.json:0
+msgid "security"
+msgstr "sicurezza"
+
+#: src/manifest.json:0
+msgid "firewall"
+msgstr "firewall"
+
+#: src/manifest.json:0
+msgid "ufw"
+msgstr "ufw"
+
+#: src/manifest.json:0
+msgid "iptables"
+msgstr "iptables"
+
+#: src/manifest.json:0
+msgid "nftables"
+msgstr "nftables"
+
+#: src/manifest.json:0
+msgid "firewalld"
+msgstr "firewalld"
+
+#: src/manifest.json:0
+msgid "fail2ban"
+msgstr "fail2ban"
+
+#: src/manifest.json:0
+msgid "jail"
+msgstr "jail"
+
+#: src/manifest.json:0
+msgid "ban"
+msgstr "blocco"
+
+#: src/manifest.json:0
+msgid "logs"
+msgstr "registri"
+
+#: src/app.tsx:276
+msgid "Security sections"
+msgstr "Sezioni di sicurezza"
+
+#: src/app.tsx:282
+msgid "Firewall"
+msgstr "Firewall"
+
+#: src/app.tsx:297
+#: src/components/fail2ban-panel.tsx:629
+msgid "Fail2Ban"
+msgstr "Fail2Ban"
+
+#: src/app.tsx:307
+msgid "Logs"
+msgstr "Registri"
+
+#: src/app.tsx:315
+msgid "Firewall backend"
+msgstr "Backend del firewall"
+
+#: src/backend/fail2ban.ts:100
+msgid "Permanent"
+msgstr "Permanente"
+
+#: src/backend/fail2ban.ts:102
+#: src/backend/fail2ban.ts:115
+msgid "$0 second"
+msgid_plural "$0 seconds"
+msgstr[0] "$0 secondo"
+msgstr[1] "$0 secondi"
+
+#: src/backend/fail2ban.ts:105
+msgid "$0 day"
+msgid_plural "$0 days"
+msgstr[0] "$0 giorno"
+msgstr[1] "$0 giorni"
+
+#: src/backend/fail2ban.ts:109
+msgid "$0 hour"
+msgid_plural "$0 hours"
+msgstr[0] "$0 ora"
+msgstr[1] "$0 ore"
+
+#: src/backend/fail2ban.ts:113
+msgid "$0 minute"
+msgid_plural "$0 minutes"
+msgstr[0] "$0 minuto"
+msgstr[1] "$0 minuti"
+
+#: src/backend/fail2ban.ts:170
+#: src/backend/system.ts:156
+msgid "Administrative access is required to communicate with the Fail2Ban socket."
+msgstr "Per comunicare con il socket di Fail2Ban sono necessari privilegi di amministratore."
+
+#: src/backend/fail2ban.ts:181
+msgid "Fail2Ban daemon is not running."
+msgstr "Il demone Fail2Ban non è in esecuzione."
+
+#: src/backend/firewall-firewalld.ts:108
+msgid "Runtime + Permanent"
+msgstr "Attiva e permanente"
+
+#: src/backend/firewall-firewalld.ts:111
+msgid "Runtime only"
+msgstr "Solo attiva"
+
+#: src/backend/firewall-firewalld.ts:115
+msgid "Permanent only"
+msgstr "Solo permanente"
+
+#: src/backend/firewall-firewalld.ts:131
+#: src/backend/firewall-firewalld.ts:244
+msgid "Zone"
+msgstr "Zona"
+
+#: src/backend/firewall-firewalld.ts:132
+#: src/backend/firewall-firewalld.ts:152
+#: src/backend/firewall-firewalld.ts:261
+#: src/components/firewall-rule-modal.tsx:274
+msgid "Rich rule"
+msgstr "Regola avanzata"
+
+#: src/backend/firewall-firewalld.ts:133
+#: src/backend/firewall-firewalld.ts:255
+msgid "Configuration"
+msgstr "Configurazione"
+
+#: src/backend/firewall-firewalld.ts:143
+msgid "firewalld $0 $1"
+msgstr "firewalld $0 $1"
+
+#: src/backend/firewall-firewalld.ts:144
+#: src/backend/firewall-iptables.ts:231
+#: src/backend/firewall-nftables.ts:326
+#: src/backend/firewall-ufw.ts:116
+#: src/components/firewall-panel.tsx:299
+#: src/components/firewall-panel.tsx:549
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/backend/firewall-firewalld.ts:150
+#: src/backend/firewall-firewalld.ts:259
+#: src/components/firewall-rule-modal.tsx:266
+msgid "Service"
+msgstr "Servizio"
+
+#: src/backend/firewall-firewalld.ts:151
+#: src/backend/firewall-firewalld.ts:260
+#: src/backend/firewall-iptables.ts:275
+#: src/components/firewall-rule-modal.tsx:258
+#: src/components/firewall-rule-modal.tsx:398
+msgid "Port"
+msgstr "Porta"
+
+#: src/backend/firewall-firewalld.ts:155
+msgid "Forward port"
+msgstr "Inoltro porta"
+
+#: src/backend/firewall-firewalld.ts:156
+msgid "Source port"
+msgstr "Porta di origine"
+
+#: src/backend/firewall-firewalld.ts:157
+#: src/backend/firewall-iptables.ts:273
+#: src/components/firewall-rule-modal.tsx:417
+msgid "Protocol"
+msgstr "Protocollo"
+
+#: src/backend/firewall-firewalld.ts:158
+msgid "ICMP block"
+msgstr "Blocco ICMP"
+
+#: src/backend/firewall-firewalld.ts:180
+msgid "firewalld is not running."
+msgstr "firewalld non è in esecuzione."
+
+#: src/backend/firewall-firewalld.ts:181
+msgid "Showing permanent configuration. Enable firewalld to activate packet filtering."
+msgstr "È visualizzata la configurazione permanente. Abilitare firewalld per filtrare i pacchetti."
+
+#: src/backend/firewall-firewalld.ts:189
+msgid "$0 runtime-only entry has not been saved to permanent configuration."
+msgid_plural "$0 runtime-only entries have not been saved to permanent configuration."
+msgstr[0] "$0 voce attiva non è stata salvata nella configurazione permanente."
+msgstr[1] "$0 voci attive non sono state salvate nella configurazione permanente."
+
+#: src/backend/firewall-firewalld.ts:196
+msgid "Runtime-only entries will be lost on reload or reboot."
+msgstr "Le voci solo attive andranno perse al ricaricamento o al riavvio."
+
+#: src/backend/firewall-firewalld.ts:198
+#: src/backend/firewall-firewalld.ts:440
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+msgid "Save runtime to permanent"
+msgstr "Rendi permanente la configurazione attiva"
+
+#: src/backend/firewall-firewalld.ts:206
+msgid "$0 permanent entry is not active in the current runtime configuration."
+msgid_plural "$0 permanent entries are not active in the current runtime configuration."
+msgstr[0] "$0 voce permanente non è attualmente attiva."
+msgstr[1] "$0 voci permanenti non sono attualmente attive."
+
+#: src/backend/firewall-firewalld.ts:213
+msgid "Reload firewalld to apply permanent-only changes."
+msgstr "Ricaricare firewalld per applicare le modifiche alla configurazione permanente."
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "default"
+msgstr "predefinita"
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "active"
+msgstr "attivo"
+
+#: src/backend/firewall-firewalld.ts:226
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/system.ts:184
+#: src/components/fail2ban-panel.tsx:386
+msgid "Running"
+msgstr "In esecuzione"
+
+#: src/backend/firewall-firewalld.ts:230
+msgid "Zone $0 has $1 entry."
+msgid_plural "Zone $0 has $1 entries."
+msgstr[0] "La zona $0 contiene $1 voce."
+msgstr[1] "La zona $0 contiene $1 voci."
+
+#: src/backend/firewall-firewalld.ts:238
+msgid "firewalld is stopped; showing permanent configuration for zone $0."
+msgstr "firewalld è fermo. È visualizzata la configurazione permanente della zona $0."
+
+#: src/backend/firewall-firewalld.ts:240
+msgid "Zone $0 (target: $1)"
+msgstr "Zona $0 (destinazione: $1)"
+
+#: src/backend/firewall-firewalld.ts:241
+msgid "Zone $0"
+msgstr "Zona $0"
+
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/firewall-ufw.ts:133
+#: src/components/fail2ban-panel.tsx:640
+#: src/components/firewall-panel.tsx:706
+#: src/components/firewall-panel.tsx:719
+msgid "Status"
+msgstr "Stato"
+
+#: src/backend/firewall-firewalld.ts:245
+#: src/backend/firewall-iptables.ts:272
+msgid "Target"
+msgstr "Target"
+
+#: src/backend/firewall-firewalld.ts:246
+msgid "Interfaces"
+msgstr "Interfacce"
+
+#: src/backend/firewall-firewalld.ts:247
+msgid "Sources"
+msgstr "Origini"
+
+#: src/backend/firewall-firewalld.ts:248
+msgid "Masquerade"
+msgstr "Mascheramento"
+
+#: src/backend/firewall-firewalld.ts:249
+#: src/backend/firewall-types.ts:214
+#: src/backend/firewall-types.ts:227
+#: src/backend/firewall-ufw.ts:137
+msgid "Persistence"
+msgstr "Persistenza"
+
+#: src/backend/firewall-firewalld.ts:249
+msgid "Managed by firewalld (/etc/firewalld)"
+msgstr "Gestito da firewalld (/etc/firewalld)"
+
+#: src/backend/firewall-firewalld.ts:253
+#: src/components/firewall-rule-modal.tsx:254
+msgid "Type"
+msgstr "Tipo"
+
+#: src/backend/firewall-firewalld.ts:254
+msgid "Service / Rule"
+msgstr "Servizio / Regola"
+
+#: src/backend/firewall-firewalld.ts:262
+msgid "Other"
+msgstr "Altro"
+
+#: src/backend/firewall-firewalld.ts:264
+msgid "All types"
+msgstr "Tutti i tipi"
+
+#: src/backend/firewall-firewalld.ts:271
+msgid "No services, ports, or rich rules configured in zone $0."
+msgstr "Nella zona $0 non sono configurati servizi, porte o regole avanzate."
+
+#: src/backend/firewall-firewalld.ts:289
+#: src/backend/firewall-nftables.ts:439
+#: src/backend/firewall-ufw.ts:164
+msgid "Add rule"
+msgstr "Aggiungi regola"
+
+#: src/backend/firewall-firewalld.ts:290
+msgid "Add firewalld entry"
+msgstr "Aggiungi voce di firewalld"
+
+#: src/backend/firewall-firewalld.ts:291
+msgid "Changes are written to both runtime and permanent configuration for the selected zone."
+msgstr "Le modifiche vengono scritte sia nella configurazione attiva sia in quella permanente della zona selezionata."
+
+#: src/backend/firewall-firewalld.ts:346
+msgid "Add service $0"
+msgstr "Aggiungi servizio $0"
+
+#: src/backend/firewall-firewalld.ts:350
+msgid "Persist service $0"
+msgstr "Rendi permanente il servizio $0"
+
+#: src/backend/firewall-firewalld.ts:372
+msgid "Add firewalld rich rule"
+msgstr "Aggiungi regola avanzata di firewalld"
+
+#: src/backend/firewall-firewalld.ts:376
+msgid "Persist firewalld rich rule"
+msgstr "Rendi permanente la regola avanzata di firewalld"
+
+#: src/backend/firewall-firewalld.ts:387
+msgid "Allow port $0"
+msgstr "Consenti porta $0"
+
+#: src/backend/firewall-firewalld.ts:391
+msgid "Persist port $0"
+msgstr "Rendi permanente la porta $0"
+
+#: src/backend/firewall-firewalld.ts:405
+msgid "Remove runtime entry $0"
+msgstr "Rimuovi voce attiva $0"
+
+#: src/backend/firewall-firewalld.ts:411
+msgid "Remove permanent entry $0"
+msgstr "Rimuovi voce permanente $0"
+
+#: src/backend/firewall-firewalld.ts:421
+#: src/backend/firewall-firewalld.ts:422
+msgid "Enable firewalld"
+msgstr "Abilita firewalld"
+
+#: src/backend/firewall-firewalld.ts:423
+msgid "Enable firewalld?"
+msgstr "Abilitare firewalld?"
+
+#: src/backend/firewall-firewalld.ts:424
+msgid "Enabling firewalld starts and enables firewalld.service. Verify that SSH and Cockpit services are allowed in your active zone."
+msgstr "Verrà avviato firewalld.service e ne verrà abilitato l’avvio automatico. Verificare che i servizi SSH e Cockpit siano consentiti nella zona attiva."
+
+#: src/backend/firewall-firewalld.ts:425
+#: src/backend/firewall-ufw.ts:246
+msgid "Enable"
+msgstr "Abilita"
+
+#: src/backend/firewall-firewalld.ts:428
+#: src/backend/firewall-firewalld.ts:429
+msgid "Disable firewalld"
+msgstr "Disabilita firewalld"
+
+#: src/backend/firewall-firewalld.ts:430
+msgid "Disable firewalld?"
+msgstr "Disabilitare firewalld?"
+
+#: src/backend/firewall-firewalld.ts:431
+msgid "Disabling firewalld stops firewalld.service immediately. Inbound traffic will no longer be filtered by firewalld."
+msgstr "La disabilitazione arresta subito firewalld.service. firewalld non filtrerà più il traffico in entrata."
+
+#: src/backend/firewall-firewalld.ts:432
+#: src/backend/firewall-ufw.ts:253
+msgid "Disable"
+msgstr "Disabilita"
+
+#: src/backend/firewall-firewalld.ts:436
+#: src/backend/firewall-firewalld.ts:437
+msgid "Reload firewalld"
+msgstr "Ricarica firewalld"
+
+#: src/backend/firewall-firewalld.ts:441
+msgid "Save runtime configuration to permanent"
+msgstr "Rendi permanente la configurazione attiva"
+
+#: src/backend/firewall-firewalld.ts:442
+msgid "Save runtime configuration to permanent?"
+msgstr "Rendere permanente la configurazione attiva?"
+
+#: src/backend/firewall-firewalld.ts:443
+msgid "This writes the current runtime firewalld configuration to disk so it persists across reloads and reboots."
+msgstr "La configurazione attiva di firewalld verrà scritta su disco per conservarla al ricaricamento e al riavvio."
+
+#: src/backend/firewall-firewalld.ts:444
+msgid "Save"
+msgstr "Salva"
+
+#: src/backend/firewall-iptables.ts:143
+msgid "Undefined"
+msgstr "Non definito"
+
+#: src/backend/firewall-iptables.ts:146
+#: src/backend/firewall-ufw.ts:131
+msgid "Not available"
+msgstr "Non disponibile"
+
+#: src/backend/firewall-iptables.ts:158
+msgid "Rules are managed by $0."
+msgstr "Le regole sono gestite da $0."
+
+#: src/backend/firewall-iptables.ts:159
+msgid "Direct changes in iptables may be overwritten when the firewall manager reloads."
+msgstr "Le modifiche dirette a iptables potrebbero essere sovrascritte al ricaricamento del gestore del firewall."
+
+#: src/backend/firewall-iptables.ts:166
+msgid "No inbound filtering is configured on the INPUT chain."
+msgstr "Nessun filtro in entrata configurato nella catena INPUT."
+
+#: src/backend/firewall-iptables.ts:167
+msgid "The INPUT policy is ACCEPT and no INPUT rules exist; all inbound traffic is accepted."
+msgstr "La politica di INPUT è ACCEPT e la catena INPUT non ha regole. Tutto il traffico in entrata è accettato."
+
+#: src/backend/firewall-iptables.ts:176
+msgid "Saved rules file not found ($0)."
+msgstr "File delle regole salvate non trovato ($0)."
+
+#: src/backend/firewall-iptables.ts:177
+msgid "Runtime rules differ from the saved rules file ($0)."
+msgstr "Le regole attive differiscono da quelle nel file salvato ($0)."
+
+#: src/backend/firewall-iptables.ts:178
+msgid "Unsaved runtime changes will be lost on reboot."
+msgstr "Le modifiche attive non salvate andranno perse al riavvio."
+
+#: src/backend/firewall-iptables.ts:180
+#: src/backend/firewall-iptables.ts:431
+#: src/backend/firewall-iptables.ts:435
+#: src/backend/firewall-nftables.ts:266
+#: src/backend/firewall-nftables.ts:512
+#: src/backend/firewall-nftables.ts:519
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+#: src/components/firewall-panel.tsx:672
+msgid "Save rules"
+msgstr "Salva regole"
+
+#: src/backend/firewall-iptables.ts:186
+msgid "Rules are not configured to reload automatically at boot."
+msgstr "Il caricamento automatico delle regole all’avvio non è configurato."
+
+#: src/backend/firewall-iptables.ts:187
+msgid "Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."
+msgstr "Né netfilter-persistent.service né iptables.service sono abilitati. Il solo salvataggio del file non ripristina le regole al riavvio."
+
+#: src/backend/firewall-iptables.ts:200
+#: src/backend/firewall-iptables.ts:201
+msgid "any"
+msgstr "qualsiasi"
+
+#: src/backend/firewall-iptables.ts:220
+#: src/backend/firewall-iptables.ts:271
+#: src/backend/firewall-nftables.ts:313
+#: src/components/firewall-rule-modal.tsx:349
+msgid "Chain"
+msgstr "Catena"
+
+#: src/backend/firewall-iptables.ts:221
+msgid "Full rule specification"
+msgstr "Specifica completa della regola"
+
+#: src/backend/firewall-iptables.ts:222
+msgid "Destination"
+msgstr "Destinazione"
+
+#: src/backend/firewall-iptables.ts:223
+msgid "Management"
+msgstr "Gestione"
+
+#: src/backend/firewall-iptables.ts:223
+#: src/backend/firewall-iptables.ts:233
+#: src/backend/firewall-nftables.ts:295
+msgid "Managed by Docker"
+msgstr "Gestito da Docker"
+
+#: src/backend/firewall-iptables.ts:230
+msgid "iptables rule in chain $0"
+msgstr "Regola di iptables nella catena $0"
+
+#: src/backend/firewall-iptables.ts:239
+#: src/backend/firewall-nftables.ts:359
+msgid "Default policies"
+msgstr "Politiche predefinite"
+
+#: src/backend/firewall-iptables.ts:240
+#: src/backend/firewall-nftables.ts:358
+#: src/backend/firewall-ufw.ts:136
+#: src/components/firewall-panel.tsx:754
+msgid "Rules"
+msgstr "Regole"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:361
+msgid "Chains"
+msgstr "Catene"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:364
+msgid "None"
+msgstr "Nessuno"
+
+#: src/backend/firewall-iptables.ts:242
+msgid "Implementation"
+msgstr "Implementazione"
+
+#: src/backend/firewall-iptables.ts:243
+msgid "Docker chains"
+msgstr "Catene di Docker"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "No inbound filtering"
+msgstr "Nessun filtro in entrata"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "INPUT $0"
+msgstr "INPUT $0"
+
+#: src/backend/firewall-iptables.ts:259
+msgid "INPUT policy is $0 with $1 rule."
+msgid_plural "INPUT policy is $0 with $1 rules."
+msgstr[0] "Politica di INPUT: $0, $1 regola."
+msgstr[1] "Politica di INPUT: $0, $1 regole."
+
+#: src/backend/firewall-iptables.ts:274
+msgid "Source"
+msgstr "Origine"
+
+#: src/backend/firewall-iptables.ts:276
+#: src/backend/firewall-nftables.ts:373
+msgid "Rule"
+msgstr "Regola"
+
+#: src/backend/firewall-iptables.ts:280
+#: src/backend/firewall-nftables.ts:378
+msgid "All chains"
+msgstr "Tutte le catene"
+
+#: src/backend/firewall-iptables.ts:289
+msgid "No iptables rules configured."
+msgstr "Nessuna regola di iptables configurata."
+
+#: src/backend/firewall-iptables.ts:341
+msgid "Save iptables rules"
+msgstr "Salva regole di iptables"
+
+#: src/backend/firewall-iptables.ts:346
+msgid "Save iptables rules to $0"
+msgstr "Salva regole di iptables in $0"
+
+#: src/backend/firewall-iptables.ts:355
+msgid "Insert rule"
+msgstr "Inserisci regola"
+
+#: src/backend/firewall-iptables.ts:356
+msgid "Insert iptables rule"
+msgstr "Inserisci regola di iptables"
+
+#: src/backend/firewall-iptables.ts:357
+msgid "The rule is inserted at the top of the selected chain and takes effect immediately. Use Save rules to persist across reboots."
+msgstr "La regola viene inserita all’inizio della catena selezionata ed è subito attiva. Usare «Salva regole» per mantenerla dopo il riavvio."
+
+#: src/backend/firewall-iptables.ts:407
+msgid "Insert iptables rule into $0"
+msgstr "Inserisci regola di iptables in $0"
+
+#: src/backend/firewall-iptables.ts:418
+msgid "Delete iptables rule from $0"
+msgstr "Elimina regola di iptables da $0"
+
+#: src/backend/firewall-iptables.ts:426
+msgid "Note: rules are currently managed by $0, and saving directly may conflict with it."
+msgstr "Nota: le regole sono gestite da $0. Il salvataggio diretto può causare conflitti."
+
+#: src/backend/firewall-iptables.ts:433
+msgid "Save iptables rules?"
+msgstr "Salvare le regole di iptables?"
+
+#: src/backend/firewall-iptables.ts:434
+msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
+msgstr "Le regole attive di iptables saranno salvate su file per poterle ripristinare al riavvio."
+
+#: src/backend/firewall-nftables.ts:246
+#: src/backend/firewall-nftables.ts:67
+msgid "none"
+msgstr "nessuno"
+
+#: src/backend/firewall-nftables.ts:71
+msgid "No filter hook chains detected"
+msgstr "Nessuna catena con hook di filtro rilevata"
+
+#: src/backend/firewall-nftables.ts:78
+msgid "Input default drop"
+msgstr "Scarta in ingresso per impostazione predefinita"
+
+#: src/backend/firewall-nftables.ts:80
+msgid "Input default accept"
+msgstr "Accetta in ingresso per impostazione predefinita"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "Input $0"
+msgstr "Ingresso: $0"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "No input policy"
+msgstr "Nessuna politica di ingresso"
+
+#: src/backend/firewall-nftables.ts:204
+msgid "nftables.service is not enabled."
+msgstr "nftables.service non è abilitato."
+
+#: src/backend/firewall-nftables.ts:205
+msgid "Rules are shown read-only because nftables.service does not manage the host firewall. Use the iptables backend or enable nftables.service first."
+msgstr "Le regole sono in sola lettura perché nftables.service non gestisce il firewall dell’host. Usare il backend iptables o abilitare prima nftables.service."
+
+#: src/backend/firewall-nftables.ts:213
+msgid "Tables managed by $0 detected ($1)."
+msgstr "Rilevate tabelle gestite da $0 ($1)."
+
+#: src/backend/firewall-nftables.ts:214
+msgid "Foreign tables are shown read-only and saving is disabled to prevent duplicating iptables or Docker rules into /etc/nftables.conf."
+msgstr "Le tabelle esterne sono in sola lettura e il salvataggio è disabilitato per non duplicare le regole di iptables o Docker in /etc/nftables.conf."
+
+#: src/backend/firewall-nftables.ts:221
+msgid "$0 contains \"flush ruleset\"."
+msgstr "$0 contiene «flush ruleset»."
+
+#: src/backend/firewall-nftables.ts:222
+msgid "Starting or reloading nftables.service will clear all live rules, including tables created by iptables or Docker."
+msgstr "L’avvio o il ricaricamento di nftables.service cancellerà tutte le regole attive, incluse le tabelle create da iptables o Docker."
+
+#: src/backend/firewall-nftables.ts:229
+msgid "Tables not declared in $0 are read-only."
+msgstr "Le tabelle non dichiarate in $0 sono in sola lettura."
+
+#: src/backend/firewall-nftables.ts:237
+msgid "No input hook chain detected in nftables."
+msgstr "Nessuna catena con hook input rilevata in nftables."
+
+#: src/backend/firewall-nftables.ts:238
+msgid "There is no nftables-level inbound filter policy active."
+msgstr "Nessuna politica di filtro in entrata attiva in nftables."
+
+#: src/backend/firewall-nftables.ts:245
+msgid "Input hook chain default policy is $0."
+msgstr "Politica predefinita della catena con hook input: $0."
+
+#: src/backend/firewall-nftables.ts:248
+msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
+msgstr "Il traffico in entrata è accettato a meno che una regola non lo scarti esplicitamente."
+
+#: src/backend/firewall-nftables.ts:255
+msgid "Docker chains detected ($0)."
+msgstr "Rilevate catene di Docker ($0)."
+
+#: src/backend/firewall-nftables.ts:256
+msgid "Docker-managed chains are read-only."
+msgstr "Le catene gestite da Docker sono in sola lettura."
+
+#: src/backend/firewall-nftables.ts:263
+msgid "Runtime rules differ from $0."
+msgstr "Le regole attive differiscono da quelle in $0."
+
+#: src/backend/firewall-nftables.ts:264
+msgid "Save rules to persist your changes across reboots."
+msgstr "Salvare le regole per mantenere le modifiche al riavvio."
+
+#: src/backend/firewall-nftables.ts:275
+msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
+msgstr "$0 è gestito esternamente. Salvare nftables sovrascriverebbe o duplicherebbe le regole esterne."
+
+#: src/backend/firewall-nftables.ts:292
+msgid "Managed by $0"
+msgstr "Gestito da $0"
+
+#: src/backend/firewall-nftables.ts:297
+#: src/components/firewall-panel.tsx:691
+msgid "Read-only"
+msgstr "Sola lettura"
+
+#: src/backend/firewall-nftables.ts:298
+msgid "Table is not managed by nftables.service"
+msgstr "Tabella non gestita da nftables.service"
+
+#: src/backend/firewall-nftables.ts:312
+msgid "Table"
+msgstr "Tabella"
+
+#: src/backend/firewall-nftables.ts:314
+#: src/backend/firewall-nftables.ts:374
+msgid "Handle"
+msgstr "Identificatore"
+
+#: src/backend/firewall-nftables.ts:315
+msgid "Expression"
+msgstr "Espressione"
+
+#: src/backend/firewall-nftables.ts:316
+#: src/backend/firewall-types.ts:189
+msgid "Access"
+msgstr "Accesso"
+
+#: src/backend/firewall-nftables.ts:325
+msgid "nftables rule #$0 in $1"
+msgstr "Regola nftables n. $0 in $1"
+
+#: src/backend/firewall-nftables.ts:341
+msgid "No input filter"
+msgstr "Nessun filtro in entrata"
+
+#: src/backend/firewall-nftables.ts:345
+msgid "$0 rule detected (read-only)."
+msgid_plural "$0 rules detected (read-only)."
+msgstr[0] "Rilevata $0 regola (sola lettura)."
+msgstr[1] "Rilevate $0 regole (sola lettura)."
+
+#: src/backend/firewall-nftables.ts:353
+msgid "$0 nftables rule active."
+msgid_plural "$0 nftables rules active."
+msgstr[0] "$0 regola di nftables attiva."
+msgstr[1] "$0 regole di nftables attive."
+
+#: src/backend/firewall-nftables.ts:366
+msgid "External tables"
+msgstr "Tabelle esterne"
+
+#: src/backend/firewall-nftables.ts:371
+msgid "Table / Chain"
+msgstr "Tabella / Catena"
+
+#: src/backend/firewall-nftables.ts:372
+msgid "Verdict"
+msgstr "Verdetto"
+
+#: src/backend/firewall-nftables.ts:383
+msgid "$0 (hook $1)"
+msgstr "$0 (hook $1)"
+
+#: src/backend/firewall-nftables.ts:390
+msgid "No nftables rules configured."
+msgstr "Nessuna regola di nftables configurata."
+
+#: src/backend/firewall-nftables.ts:430
+msgid "Save nftables rules to $0"
+msgstr "Salva regole di nftables in $0"
+
+#: src/backend/firewall-nftables.ts:440
+msgid "Add nftables rule"
+msgstr "Aggiungi regola di nftables"
+
+#: src/backend/firewall-nftables.ts:441
+msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
+msgstr "La regola viene aggiunta subito alla fine della catena selezionata. Usare «Salva regole» per salvarla in /etc/nftables.conf."
+
+#: src/backend/firewall-nftables.ts:483
+msgid "Add nftables rule to $0"
+msgstr "Aggiungi regola di nftables a $0"
+
+#: src/backend/firewall-nftables.ts:503
+msgid "Delete nftables rule #$0"
+msgstr "Elimina regola nftables n. $0"
+
+#: src/backend/firewall-nftables.ts:514
+msgid "Save nftables rules?"
+msgstr "Salvare le regole di nftables?"
+
+#: src/backend/firewall-nftables.ts:516
+msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
+msgstr "Scrivi le regole attive in $0 e abilita nftables.service all’avvio."
+
+#: src/backend/firewall-types.ts:189
+msgid "Administrative access is required to read rules."
+msgstr "Per leggere le regole servono privilegi di amministratore."
+
+#: src/backend/firewall-types.ts:205
+msgid "Administrative access is required to read $0 rules."
+msgstr "Per leggere le regole di $0 servono privilegi di amministratore."
+
+#: src/backend/firewall-types.ts:214
+#: src/backend/system.ts:211
+#: src/backend/system.ts:213
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+#: src/backend/firewall-types.ts:217
+msgid "Persisted"
+msgstr "Salvato in modo permanente"
+
+#: src/backend/firewall-types.ts:218
+msgid "Managed by service"
+msgstr "Gestito dal servizio"
+
+#: src/backend/firewall-types.ts:219
+msgid "Unsaved runtime changes"
+msgstr "Modifiche attive non salvate"
+
+#: src/backend/firewall-types.ts:220
+msgid "No saved rules file"
+msgstr "Nessun file di regole salvato"
+
+#: src/backend/firewall-types.ts:221
+msgid "Unreadable (administrative access required)"
+msgstr "Non leggibile (servono privilegi di amministratore)"
+
+#: src/backend/firewall-types.ts:222
+msgid "No persistence mechanism detected"
+msgstr "Nessun meccanismo di persistenza rilevato"
+
+#: src/backend/firewall-types.ts:223
+msgid "Unable to verify"
+msgstr "Impossibile verificare"
+
+#: src/backend/firewall-ufw.ts:82
+msgid "UFW is currently disabled."
+msgstr "UFW è attualmente disabilitato."
+
+#: src/backend/firewall-ufw.ts:83
+msgid "No UFW rules are actively filtering traffic until the firewall is enabled."
+msgstr "Le regole di UFW non filtrano il traffico finché il firewall non viene abilitato."
+
+#: src/backend/firewall-ufw.ts:89
+msgid "Incoming traffic is allowed by default."
+msgstr "Il traffico in entrata è consentito per impostazione predefinita."
+
+#: src/backend/firewall-ufw.ts:90
+msgid "The default incoming policy is set to allow."
+msgstr "La politica di ingresso predefinita è «Consenti»."
+
+#: src/backend/firewall-ufw.ts:108
+#: src/components/firewall-rule-modal.tsx:459
+msgid "Comment"
+msgstr "Commento"
+
+#: src/backend/firewall-ufw.ts:109
+msgid "IP family"
+msgstr "Famiglia IP"
+
+#: src/backend/firewall-ufw.ts:115
+msgid "UFW rule #$0 ($1 $2)"
+msgstr "Regola UFW n. $0 ($1 $2)"
+
+#: src/backend/firewall-ufw.ts:123
+#: src/backend/firewall-ufw.ts:133
+msgid "Active"
+msgstr "Attivo"
+
+#: src/backend/firewall-ufw.ts:127
+msgid "UFW is active with $0 rule."
+msgid_plural "UFW is active with $0 rules."
+msgstr[0] "UFW è attivo con $0 regola."
+msgstr[1] "UFW è attivo con $0 regole."
+
+#: src/backend/firewall-ufw.ts:130
+msgid "UFW is disabled."
+msgstr "UFW è disabilitato."
+
+#: src/backend/firewall-ufw.ts:134
+msgid "Default policy"
+msgstr "Politica predefinita"
+
+#: src/backend/firewall-ufw.ts:135
+msgid "Logging"
+msgstr "Registrazione"
+
+#: src/backend/firewall-ufw.ts:137
+msgid "Managed by UFW (/etc/ufw)"
+msgstr "Gestito da UFW (/etc/ufw)"
+
+#: src/backend/firewall-ufw.ts:141
+msgid "#"
+msgstr "#"
+
+#: src/backend/firewall-ufw.ts:142
+msgid "To"
+msgstr "A"
+
+#: src/backend/firewall-ufw.ts:143
+#: src/components/firewall-rule-modal.tsx:367
+msgid "Action"
+msgstr "Azione"
+
+#: src/backend/firewall-ufw.ts:144
+#: src/components/firewall-rule-modal.tsx:382
+msgid "Direction"
+msgstr "Direzione"
+
+#: src/backend/firewall-ufw.ts:145
+msgid "From"
+msgstr "Da"
+
+#: src/backend/firewall-ufw.ts:149
+msgid "All actions"
+msgstr "Tutte le azioni"
+
+#: src/backend/firewall-ufw.ts:154
+msgid "No UFW rules configured."
+msgstr "Nessuna regola di UFW configurata."
+
+#: src/backend/firewall-ufw.ts:154
+msgid "Enable UFW to view and manage active rules."
+msgstr "Abilitare UFW per visualizzare e gestire le regole attive."
+
+#: src/backend/firewall-ufw.ts:165
+msgid "Add UFW rule"
+msgstr "Aggiungi regola di UFW"
+
+#: src/backend/firewall-ufw.ts:166
+msgid "Rules take effect immediately and are saved automatically by UFW."
+msgstr "Le regole hanno effetto immediato e UFW le salva automaticamente."
+
+#: src/backend/firewall-ufw.ts:225
+msgid "UFW $0 $1"
+msgstr "UFW $0 $1"
+
+#: src/backend/firewall-ufw.ts:233
+msgid "Delete UFW rule #$0"
+msgstr "Elimina regola UFW n. $0"
+
+#: src/backend/firewall-ufw.ts:242
+#: src/backend/firewall-ufw.ts:243
+msgid "Enable UFW"
+msgstr "Abilita UFW"
+
+#: src/backend/firewall-ufw.ts:244
+msgid "Enable UFW firewall?"
+msgstr "Abilitare il firewall UFW?"
+
+#: src/backend/firewall-ufw.ts:245
+msgid "Enabling UFW immediately applies its rules. Make sure your SSH and Cockpit web console ports are allowed before enabling to avoid losing remote access."
+msgstr "Le regole di UFW si applicano subito all’attivazione. Per non perdere l’accesso remoto, verificare prima che le porte di SSH e della console web di Cockpit siano consentite."
+
+#: src/backend/firewall-ufw.ts:249
+#: src/backend/firewall-ufw.ts:250
+msgid "Disable UFW"
+msgstr "Disabilita UFW"
+
+#: src/backend/firewall-ufw.ts:251
+msgid "Disable UFW firewall?"
+msgstr "Disabilitare il firewall UFW?"
+
+#: src/backend/firewall-ufw.ts:252
+msgid "Disabling UFW stops all UFW packet filtering immediately. Inbound traffic will no longer be blocked by UFW."
+msgstr "La disabilitazione interrompe subito il filtraggio dei pacchetti da parte di UFW. UFW non bloccherà più il traffico in entrata."
+
+#: src/backend/firewall-ufw.ts:257
+#: src/backend/firewall-ufw.ts:258
+msgid "Reload UFW"
+msgstr "Ricarica UFW"
+
+#: src/backend/logs.ts:22
+msgid "All services"
+msgstr "Tutti i servizi"
+
+#: src/backend/logs.ts:60
+msgid "Only emergency"
+msgstr "Solo emergenza"
+
+#: src/backend/logs.ts:61
+msgid "Alert and above"
+msgstr "Allarme e oltre"
+
+#: src/backend/logs.ts:62
+msgid "Critical and above"
+msgstr "Critico e superiore"
+
+#: src/backend/logs.ts:63
+msgid "Error and above"
+msgstr "Errore e superiore"
+
+#: src/backend/logs.ts:64
+msgid "Warning and above"
+msgstr "Avvertenza e superiore"
+
+#: src/backend/logs.ts:65
+msgid "Notice and above"
+msgstr "Notifica e superiore"
+
+#: src/backend/logs.ts:66
+msgid "Info and above"
+msgstr "Info e superiore"
+
+#: src/backend/logs.ts:67
+msgid "Debug and above"
+msgstr "Debug e superiore"
+
+#: src/backend/system.ts:33
+msgid "Install UFW to view and manage Uncomplicated Firewall rules."
+msgstr "Installare UFW per visualizzare e gestire le regole di Uncomplicated Firewall."
+
+#: src/backend/system.ts:50
+msgid "Install iptables to inspect and manage netfilter chains and rules."
+msgstr "Installare iptables per esaminare e gestire catene e regole di netfilter."
+
+#: src/backend/system.ts:61
+msgid "Install nftables to view and manage nftables tables, chains, and rules."
+msgstr "Installare nftables per visualizzare e gestire tabelle, catene e regole di nftables."
+
+#: src/backend/system.ts:72
+msgid "Install firewalld to manage zones, services, ports, and rich rules."
+msgstr "Installare firewalld per gestire zone, servizi, porte e regole avanzate."
+
+#: src/backend/system.ts:83
+msgid "Install Fail2Ban to monitor jails and manage banned IP addresses."
+msgstr "Installare Fail2Ban per monitorare le jail e gestire gli indirizzi IP bloccati."
+
+#: src/backend/system.ts:133
+msgid "$0 (exit $1)"
+msgstr "$0 (codice di uscita $1)"
+
+#: src/backend/system.ts:141
+#: src/backend/system.ts:152
+msgid "Command execution failed."
+msgstr "Esecuzione del comando non riuscita."
+
+#: src/backend/system.ts:152
+msgid "Command completed."
+msgstr "Comando completato."
+
+#: src/backend/system.ts:158
+msgid "Administrative access is required for this operation."
+msgstr "Questa operazione richiede privilegi di amministratore."
+
+#: src/backend/system.ts:160
+msgid "The required command or component was not found on this host."
+msgstr "Comando o componente richiesto non trovato su questo host."
+
+#: src/backend/system.ts:186
+msgid "Reloading"
+msgstr "Ricarica"
+
+#: src/backend/system.ts:189
+msgid "Starting"
+msgstr "Avvio in corso"
+
+#: src/backend/system.ts:192
+msgid "Stopping"
+msgstr "Arresto in corso"
+
+#: src/backend/system.ts:195
+#: src/components/fail2ban-panel.tsx:399
+msgid "Not running"
+msgstr "Non in esecuzione"
+
+#: src/backend/system.ts:197
+msgid "Failed"
+msgstr "Fallito"
+
+#: src/backend/system.ts:200
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Enabled"
+msgstr "Attivato"
+
+#: src/backend/system.ts:202
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/fail2ban-panel.tsx:654
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Disabled"
+msgstr "Disabilitato"
+
+#: src/backend/system.ts:204
+msgid "Static"
+msgstr "Statico"
+
+#: src/backend/system.ts:207
+msgid "Masked"
+msgstr "Mascherato"
+
+#: src/backend/system.ts:209
+msgid "Loaded"
+msgstr "Caricato"
+
+#: src/backend/system.ts:256
+#: src/components/firewall-panel.tsx:245
+msgid "$0 failed."
+msgstr "Operazione non riuscita: $0."
+
+#: src/backend/system.ts:312
+msgid "Port is required."
+msgstr "È richiesta una porta."
+
+#: src/backend/system.ts:323
+msgid "Enter a port number (e.g. 22) or range (e.g. 8000-8080 or 8000:8080)."
+msgstr "Inserire un numero di porta (es. 22) o un intervallo (es. 8000-8080 o 8000:8080)."
+
+#: src/backend/system.ts:337
+msgid "Port numbers must be between 1 and 65535."
+msgstr "I numeri di porta devono essere compresi tra 1 e 65535."
+
+#: src/backend/system.ts:347
+msgid "Range start port must be smaller than end port."
+msgstr "La porta iniziale deve essere inferiore a quella finale."
+
+#: src/backend/system.ts:408
+msgid "Enter a single IPv4 or IPv6 address without a CIDR prefix."
+msgstr "Inserire un solo indirizzo IPv4 o IPv6 senza prefisso CIDR."
+
+#: src/backend/system.ts:423
+msgid "Enter a valid IP address or CIDR range (e.g. 192.0.2.10 or 192.0.2.0/24)."
+msgstr "Inserire un indirizzo IP o un intervallo CIDR valido (es. 192.0.2.10 o 192.0.2.0/24)."
+
+#: src/backend/system.ts:424
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "Inserire un indirizzo IPv4 o IPv6 valido."
+
+#: src/backend/system.ts:434
+msgid "This chain requires an IPv4 address or CIDR range."
+msgstr "Questa catena richiede un indirizzo IPv4 o un intervallo CIDR IPv4."
+
+#: src/backend/system.ts:435
+msgid "This chain requires an IPv6 address or CIDR range."
+msgstr "Questa catena richiede un indirizzo IPv6 o un intervallo CIDR IPv6."
+
+#: src/backend/system.ts:446
+msgid "CIDR prefix must be between 0 and $0."
+msgstr "La lunghezza del prefisso CIDR deve essere compresa tra 0 e $0."
+
+#: pkg/lib/superuser-dialogs.tsx:213
+#: pkg/lib/superuser-dialogs.tsx:250
+#: pkg/lib/superuser-dialogs.tsx:306
+#: src/components/confirm-dialog.tsx:96
+#: src/components/fail2ban-modals.tsx:147
+#: src/components/firewall-rule-modal.tsx:485
+#: src/components/install-dialog.tsx:252
+msgid "Cancel"
+msgstr "Annulla"
+
+#: src/components/fail2ban-modals.tsx:50
+msgid "IP address is required."
+msgstr "È richiesto un indirizzo IP."
+
+#: src/components/fail2ban-modals.tsx:52
+msgid "Select a jail."
+msgstr "Selezionare una jail."
+
+#: src/components/fail2ban-modals.tsx:79
+msgid "Banned $0 in jail $1."
+msgstr "$0 bloccato nella jail $1."
+
+#: src/components/fail2ban-modals.tsx:80
+#: src/components/fail2ban-panel.tsx:213
+msgid "Unbanned $0 from jail $1."
+msgstr "$0 sbloccato nella jail $1."
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:462
+msgid "Ban IP address"
+msgstr "Blocca indirizzo IP"
+
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:465
+msgid "Unban IP address"
+msgstr "Sblocca indirizzo IP"
+
+#: src/components/fail2ban-modals.tsx:106
+#: src/components/fail2ban-panel.tsx:428
+msgid "Jail"
+msgstr "Jail"
+
+#: src/components/fail2ban-modals.tsx:119
+msgid "IP address"
+msgstr "Indirizzo IP"
+
+#: src/components/fail2ban-modals.tsx:130
+msgid "Enter an IPv4 or IPv6 address."
+msgstr "Inserire un indirizzo IPv4 o IPv6."
+
+#: src/components/fail2ban-modals.tsx:144
+#: src/components/fail2ban-panel.tsx:592
+msgid "Ban IP"
+msgstr "Blocca IP"
+
+#: src/components/fail2ban-modals.tsx:144
+msgid "Unban IP"
+msgstr "Sblocca IP"
+
+#: src/components/fail2ban-panel.tsx:156
+msgid "Fail2Ban enabled and started."
+msgstr "Fail2Ban abilitato e avviato."
+
+#: src/components/fail2ban-panel.tsx:165
+msgid "Stop and disable Fail2Ban?"
+msgstr "Arrestare e disabilitare Fail2Ban?"
+
+#: src/components/fail2ban-panel.tsx:166
+msgid "Stopping Fail2Ban disables intrusion-prevention monitoring and lifts active bans managed by Fail2Ban."
+msgstr "L’arresto di Fail2Ban disattiva il monitoraggio per la prevenzione delle intrusioni e rimuove i blocchi attivi gestiti da Fail2Ban."
+
+#: src/components/fail2ban-panel.tsx:167
+msgid "Stop and disable"
+msgstr "Arresta e disabilita"
+
+#: src/components/fail2ban-panel.tsx:173
+msgid "Fail2Ban stopped and disabled."
+msgstr "Fail2Ban arrestato e disabilitato."
+
+#: src/components/fail2ban-panel.tsx:182
+msgid "Fail2Ban configuration reloaded."
+msgstr "Configurazione di Fail2Ban ricaricata."
+
+#: src/components/fail2ban-panel.tsx:190
+msgid "Reloaded jail $0."
+msgstr "Jail $0 ricaricata."
+
+#: src/components/fail2ban-panel.tsx:203
+msgid "Unban $0 from $1?"
+msgstr "Sbloccare $0 in $1?"
+
+#: src/components/fail2ban-panel.tsx:204
+msgid "Traffic from $0 will be allowed again according to your firewall rules."
+msgstr "Il traffico da $0 sarà di nuovo consentito secondo le regole del firewall."
+
+#: src/components/fail2ban-panel.tsx:205
+msgid "Unban"
+msgstr "Sblocca"
+
+#: src/components/fail2ban-panel.tsx:210
+msgid "Failed to unban IP address."
+msgstr "Impossibile sbloccare l’indirizzo IP."
+
+#: src/components/fail2ban-panel.tsx:227
+msgid "Unban all IP addresses in $0?"
+msgstr "Sbloccare tutti gli indirizzi IP in $0?"
+
+#: src/components/fail2ban-panel.tsx:229
+msgid "$0 banned IP address will be unbanned immediately."
+msgid_plural "$0 banned IP addresses will be unbanned immediately."
+msgstr[0] "$0 indirizzo IP sarà sbloccato immediatamente."
+msgstr[1] "$0 indirizzi IP saranno sbloccati immediatamente."
+
+#: src/components/fail2ban-panel.tsx:236
+msgid "Unban all"
+msgstr "Sblocca tutti"
+
+#: src/components/fail2ban-panel.tsx:241
+msgid "Failed to unban IP addresses."
+msgstr "Impossibile sbloccare gli indirizzi IP."
+
+#: src/components/fail2ban-panel.tsx:244
+msgid "Unbanned all IP addresses in jail $0."
+msgstr "Tutti gli indirizzi IP della jail $0 sono stati sbloccati."
+
+#: src/components/fail2ban-panel.tsx:269
+msgid "Checking Fail2Ban status..."
+msgstr "Verifica dello stato di Fail2Ban…"
+
+#: src/components/fail2ban-panel.tsx:278
+msgid "Fail2Ban is not installed"
+msgstr "Fail2Ban non è installato"
+
+#: src/components/fail2ban-panel.tsx:289
+msgid "Install Fail2Ban"
+msgstr "Installa Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:305
+msgid "Reload configuration"
+msgstr "Ricarica configurazione"
+
+#: src/components/fail2ban-panel.tsx:310
+msgid "Fail2Ban service restarted."
+msgstr "Servizio Fail2Ban riavviato."
+
+#: src/components/fail2ban-panel.tsx:312
+msgid "Restart"
+msgstr "Riavvia"
+
+#: src/components/fail2ban-panel.tsx:317
+msgid "Fail2Ban service stopped."
+msgstr "Servizio Fail2Ban arrestato."
+
+#: src/components/fail2ban-panel.tsx:319
+msgid "Stop"
+msgstr "Arresta"
+
+#: src/components/fail2ban-panel.tsx:327
+#: src/components/fail2ban-panel.tsx:370
+#: src/components/fail2ban-panel.tsx:731
+msgid "Fail2Ban service started."
+msgstr "Servizio Fail2Ban avviato."
+
+#: src/components/fail2ban-panel.tsx:329
+msgid "Start"
+msgstr "Avvia"
+
+#: src/components/fail2ban-panel.tsx:340
+#: src/components/firewall-panel.tsx:452
+msgid "View service details"
+msgstr "Visualizza dettagli del servizio"
+
+#: src/components/fail2ban-panel.tsx:343
+#: src/components/firewall-panel.tsx:458
+msgid "Refresh"
+msgstr "Aggiorna"
+
+#: src/components/fail2ban-panel.tsx:356
+msgid "Updating status..."
+msgstr "Aggiornamento dello stato..."
+
+#: src/components/fail2ban-panel.tsx:364
+msgid "Failed to start"
+msgstr "Impossibile avviare"
+
+#: src/components/fail2ban-panel.tsx:372
+#: src/components/fail2ban-panel.tsx:733
+msgid "Start service"
+msgstr "Avvia il servizio"
+
+#: src/components/fail2ban-panel.tsx:390
+msgid "Active since $0"
+msgstr "Attivo dal $0"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Stop and disable Fail2Ban"
+msgstr "Arresta e disabilita Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:411
+msgid "Start and enable Fail2Ban"
+msgstr "Avvia e abilita Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:415
+msgid "You are not authorized to manage services."
+msgstr "Non si dispone dei permessi per gestire i servizi."
+
+#: src/components/fail2ban-panel.tsx:421
+msgid "Not authorized to manage Fail2Ban"
+msgstr "Permessi insufficienti per gestire Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:429
+msgid "Currently failed"
+msgstr "Errori attuali"
+
+#: src/components/fail2ban-panel.tsx:430
+msgid "Total failed"
+msgstr "Errori totali"
+
+#: src/components/fail2ban-panel.tsx:431
+#: src/components/fail2ban-panel.tsx:682
+msgid "Currently banned"
+msgstr "Blocchi attivi"
+
+#: src/components/fail2ban-panel.tsx:432
+msgid "Total banned"
+msgstr "Blocchi totali"
+
+#: src/components/fail2ban-panel.tsx:433
+#: src/components/firewall-panel.tsx:527
+msgid "Actions"
+msgstr "Azioni"
+
+#: src/components/fail2ban-panel.tsx:468
+msgid "Reload jail"
+msgstr "Ricarica jail"
+
+#: src/components/fail2ban-panel.tsx:478
+msgid "Unban all IP addresses"
+msgstr "Sblocca tutti gli indirizzi IP"
+
+#: src/components/fail2ban-panel.tsx:500
+msgid "Ban time"
+msgstr "Durata del blocco"
+
+#: src/components/fail2ban-panel.tsx:506
+msgid "Find time"
+msgstr "Intervallo di rilevamento"
+
+#: src/components/fail2ban-panel.tsx:512
+msgid "Max retry"
+msgstr "Tentativi massimi"
+
+#: src/components/fail2ban-panel.tsx:518
+msgid "Monitored logs"
+msgstr "Registri monitorati"
+
+#: src/components/fail2ban-panel.tsx:530
+#: src/components/fail2ban-panel.tsx:536
+msgid "Banned IP addresses"
+msgstr "Indirizzi IP bloccati"
+
+#: src/components/fail2ban-panel.tsx:532
+msgid "No IP addresses are currently banned in this jail."
+msgstr "Al momento non ci sono indirizzi IP bloccati in questa jail."
+
+#: src/components/fail2ban-panel.tsx:537
+msgid "Show less"
+msgstr "Mostra meno"
+
+#: src/components/fail2ban-panel.tsx:538
+msgid "$0 more"
+msgstr "Altri $0"
+
+#: src/components/fail2ban-panel.tsx:547
+msgid "Unban $0"
+msgstr "Sblocca $0"
+
+#: src/components/fail2ban-panel.tsx:576
+#: src/components/fail2ban-panel.tsx:577
+msgid "Filter jails or banned IPs"
+msgstr "Filtra jail o IP bloccati"
+
+#: src/components/fail2ban-panel.tsx:578
+#: src/components/firewall-panel.tsx:603
+#: src/components/firewall-rule-modal.tsx:292
+#: src/components/logs-panel.tsx:246
+msgid "Clear"
+msgstr "Cancella"
+
+#: src/components/fail2ban-panel.tsx:619
+#: src/components/firewall-panel.tsx:487
+msgid "Loading..."
+msgstr "Caricamento in corso..."
+
+#: src/components/fail2ban-panel.tsx:644
+msgid "Automatic startup"
+msgstr "Avvio automatico"
+
+#: src/components/fail2ban-panel.tsx:649
+msgid "Automatically starts"
+msgstr "Si avvia automaticamente"
+
+#: src/components/fail2ban-panel.tsx:660
+msgid "Service unit"
+msgstr "Unità di servizio"
+
+#: src/components/fail2ban-panel.tsx:672
+msgid "Active jails"
+msgstr "Jail attive"
+
+#: src/components/fail2ban-panel.tsx:677
+#: src/components/fail2ban-panel.tsx:716
+#: src/components/firewall-panel.tsx:771
+#: src/components/logs-panel.tsx:301
+msgid "Administrative access required"
+msgstr "Richiesto accesso amministrativo"
+
+#: src/components/fail2ban-panel.tsx:700
+msgid "Jails"
+msgstr "Jail"
+
+#: src/components/fail2ban-panel.tsx:712
+msgid "Loading jails..."
+msgstr "Caricamento delle jail…"
+
+#: src/components/fail2ban-panel.tsx:717
+msgid "Administrative access is required to inspect Fail2Ban jails and manage banned IP addresses."
+msgstr "Per esaminare le jail di Fail2Ban e gestire gli indirizzi IP bloccati servono privilegi di amministratore."
+
+#: src/components/fail2ban-panel.tsx:723
+msgid "Fail2Ban is not running"
+msgstr "Fail2Ban non è in esecuzione"
+
+#: src/components/fail2ban-panel.tsx:724
+msgid "Start the Fail2Ban service to monitor jails and manage banned IP addresses."
+msgstr "Avviare il servizio Fail2Ban per monitorare le jail e gestire gli indirizzi IP bloccati."
+
+#: src/components/fail2ban-panel.tsx:742
+msgid "Unable to load Fail2Ban jails"
+msgstr "Impossibile caricare le jail di Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:744
+#: src/components/firewall-panel.tsx:780
+msgid "Retry"
+msgstr "Riprova"
+
+#: src/components/fail2ban-panel.tsx:751
+msgid "Fail2Ban jails"
+msgstr "Jail di Fail2Ban"
+
+#: src/components/fail2ban-panel.tsx:761
+msgid "No matching jails"
+msgstr "Nessuna jail corrispondente"
+
+#: src/components/fail2ban-panel.tsx:762
+msgid "No jails or banned IP addresses match your search."
+msgstr "Nessuna jail o indirizzo IP bloccato corrisponde alla ricerca."
+
+#: src/components/fail2ban-panel.tsx:763
+#: src/components/firewall-panel.tsx:800
+#: src/components/logs-panel.tsx:317
+msgid "Clear filter"
+msgstr "Cancella filtro"
+
+#: src/components/fail2ban-panel.tsx:769
+msgid "No active jails"
+msgstr "Nessuna jail attiva"
+
+#: src/components/fail2ban-panel.tsx:770
+msgid "No Fail2Ban jails are currently enabled in your configuration."
+msgstr "Nessuna jail di Fail2Ban è abilitata nella configurazione attuale."
+
+#: src/components/firewall-panel.tsx:263
+msgid "Continue"
+msgstr "Continua"
+
+#: src/components/firewall-panel.tsx:291
+msgid "$0 currently manages host rules; direct edits may be overwritten on reload."
+msgstr "$0 gestisce le regole dell’host. Le modifiche dirette potrebbero essere sovrascritte al ricaricamento."
+
+#: src/components/firewall-panel.tsx:297
+msgid "Delete $0?"
+msgstr "Eliminare $0?"
+
+#: src/components/firewall-panel.tsx:298
+msgid "This rule will be removed immediately and cannot be undone."
+msgstr "La regola sarà rimossa immediatamente. L’operazione è irreversibile."
+
+#: src/components/firewall-panel.tsx:304
+msgid "Failed to delete rule."
+msgstr "Impossibile eliminare la regola."
+
+#: src/components/firewall-panel.tsx:307
+msgid "Deleted $0."
+msgstr "Eliminazione completata: $0."
+
+#: src/components/firewall-panel.tsx:323
+msgid "$0 manages firewall rules on this host; direct edits may be overwritten when it reloads."
+msgstr "$0 gestisce le regole del firewall di questo host. Le modifiche dirette potrebbero essere sovrascritte al ricaricamento."
+
+#: src/components/firewall-panel.tsx:354
+msgid "Detecting firewall backends..."
+msgstr "Rilevamento dei backend del firewall…"
+
+#: src/components/firewall-panel.tsx:366
+msgid "No firewall backend is installed"
+msgstr "Nessun backend del firewall installato"
+
+#: src/components/firewall-panel.tsx:367
+msgid "Install a firewall manager such as UFW, firewalld, nftables, or iptables to configure firewall rules."
+msgstr "Installare un gestore del firewall come UFW, firewalld, nftables o iptables per configurare le regole."
+
+#: src/components/firewall-panel.tsx:372
+#: src/components/firewall-panel.tsx:381
+#: src/components/firewall-panel.tsx:406
+msgid "Install $0"
+msgstr "Installa $0"
+
+#: src/components/firewall-panel.tsx:400
+msgid "$0 is not installed"
+msgstr "$0 non è installato"
+
+#: src/components/firewall-panel.tsx:432
+msgid "Reload rules"
+msgstr "Ricarica regole"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Disable firewall"
+msgstr "Disabilita firewall"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Enable firewall"
+msgstr "Abilita firewall"
+
+#: src/components/firewall-panel.tsx:473
+msgid "You are not authorized to modify the firewall."
+msgstr "Non sei autorizzato a modificare il firewall."
+
+#: src/components/firewall-panel.tsx:479
+msgid "Not authorized to modify the firewall"
+msgstr "Permessi insufficienti per modificare il firewall"
+
+#: src/components/firewall-panel.tsx:490
+msgid "Firewall zone"
+msgstr "Zona del firewall"
+
+#: src/components/firewall-panel.tsx:496
+msgid "Zone: $0"
+msgstr "Zona: $0"
+
+#: src/components/firewall-panel.tsx:557
+msgid "Managed externally"
+msgstr "Gestito esternamente"
+
+#: src/components/firewall-panel.tsx:601
+#: src/components/firewall-panel.tsx:602
+msgid "Filter rules"
+msgstr "Filtra regole"
+
+#: src/components/firewall-panel.tsx:619
+msgid "Filter category"
+msgstr "Categoria del filtro"
+
+#: src/components/firewall-panel.tsx:627
+msgid "All"
+msgstr "Tutti"
+
+#: src/components/firewall-panel.tsx:698
+msgid "Loading firewall status..."
+msgstr "Caricamento dello stato del firewall…"
+
+#: src/components/firewall-panel.tsx:740
+msgid "Unable to load firewall status"
+msgstr "Impossibile caricare lo stato del firewall"
+
+#: src/components/firewall-panel.tsx:754
+msgid "Services and rules"
+msgstr "Servizi e regole"
+
+#: src/components/firewall-panel.tsx:767
+msgid "Loading rules..."
+msgstr "Caricamento delle regole…"
+
+#: src/components/firewall-panel.tsx:778
+msgid "Unable to load firewall rules"
+msgstr "Impossibile caricare le regole del firewall"
+
+#: src/components/firewall-panel.tsx:788
+msgid "Firewall rules"
+msgstr "Regole del firewall"
+
+#: src/components/firewall-panel.tsx:798
+msgid "No matching rules"
+msgstr "Nessuna regola corrispondente"
+
+#: src/components/firewall-panel.tsx:799
+msgid "No firewall rules match the current filter criteria."
+msgstr "Nessuna regola del firewall corrisponde ai filtri attuali."
+
+#: src/components/firewall-panel.tsx:806
+msgid "No firewall rules configured."
+msgstr "Nessuna regola del firewall configurata."
+
+#: src/components/firewall-panel.tsx:830
+#: src/components/firewall-panel.tsx:833
+msgid "Items per page"
+msgstr "Elementi per pagina"
+
+#: src/components/firewall-panel.tsx:831
+msgid "per page"
+msgstr "per pagina"
+
+#: src/components/firewall-panel.tsx:832
+msgid "of"
+msgstr "di"
+
+#: src/components/firewall-panel.tsx:834
+msgid "Current page"
+msgstr "Pagina corrente"
+
+#: src/components/firewall-panel.tsx:835
+msgid "Pagination"
+msgstr "Paginazione"
+
+#: src/components/firewall-panel.tsx:836
+msgid "Go to first page"
+msgstr "Vai alla prima pagina"
+
+#: src/components/firewall-panel.tsx:837
+msgid "Go to previous page"
+msgstr "Vai alla pagina precedente"
+
+#: src/components/firewall-panel.tsx:838
+msgid "Go to next page"
+msgstr "Vai alla pagina successiva"
+
+#: src/components/firewall-panel.tsx:839
+msgid "Go to last page"
+msgstr "Vai all’ultima pagina"
+
+#: src/components/firewall-panel.tsx:843
+msgid "$0 of $1"
+msgstr "$0 di $1"
+
+#: src/components/firewall-rule-modal.tsx:129
+msgid "Select at least one service."
+msgstr "Selezionare almeno un servizio."
+
+#: src/components/firewall-rule-modal.tsx:134
+msgid "Select a chain."
+msgstr "Selezionare una catena."
+
+#: src/components/firewall-rule-modal.tsx:144
+msgid "Source IP address or CIDR is required for a rich rule."
+msgstr "Una regola avanzata richiede un indirizzo IP di origine o un intervallo CIDR."
+
+#: src/components/firewall-rule-modal.tsx:199
+msgid "Unable to build firewall command for the provided inputs."
+msgstr "Impossibile creare il comando del firewall con i dati forniti."
+
+#: src/components/firewall-rule-modal.tsx:213
+msgid "Rule added."
+msgstr "Regola aggiunta."
+
+#: src/components/firewall-rule-modal.tsx:222
+msgid "Add entry to zone $0"
+msgstr "Aggiungi voce alla zona $0"
+
+#: src/components/firewall-rule-modal.tsx:285
+msgid "Loading services..."
+msgstr "Caricamento dei servizi…"
+
+#: src/components/firewall-rule-modal.tsx:290
+#: src/components/firewall-rule-modal.tsx:291
+msgid "Filter services"
+msgstr "Filtra servizi"
+
+#: src/components/firewall-rule-modal.tsx:299
+msgid "Available firewalld services"
+msgstr "Servizi di firewalld disponibili"
+
+#: src/components/firewall-rule-modal.tsx:309
+msgid "No matching services available."
+msgstr "Nessun servizio corrispondente disponibile."
+
+#: src/components/firewall-rule-modal.tsx:389
+msgid "Incoming"
+msgstr "In entrata"
+
+#: src/components/firewall-rule-modal.tsx:390
+msgid "Outgoing"
+msgstr "In uscita"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "Optional, e.g. 22 or 8000-8080"
+msgstr "Facoltativo, es. 22 o 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "e.g. 22 or 8000-8080"
+msgstr "es. 22 o 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:411
+msgid "Single port (1–65535) or range."
+msgstr "Porta singola (1–65535) o intervallo."
+
+#: src/components/firewall-rule-modal.tsx:426
+msgid "Any (TCP and UDP)"
+msgstr "Qualsiasi (TCP e UDP)"
+
+#: src/components/firewall-rule-modal.tsx:434
+msgid "Source address"
+msgstr "Indirizzo di origine"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "e.g. 192.0.2.0/24"
+msgstr "es. 192.0.2.0/24"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "Leave empty for any source"
+msgstr "Lascia vuoto per qualsiasi origine"
+
+#: src/components/firewall-rule-modal.tsx:449
+msgid "IPv4 address or CIDR range."
+msgstr "Indirizzo IPv4 o intervallo CIDR."
+
+#: src/components/firewall-rule-modal.tsx:451
+msgid "IPv6 address or CIDR range."
+msgstr "Indirizzo IPv6 o intervallo CIDR."
+
+#: src/components/firewall-rule-modal.tsx:452
+msgid "IPv4/IPv6 address or CIDR range."
+msgstr "Indirizzo IPv4/IPv6 o intervallo CIDR."
+
+#: src/components/firewall-rule-modal.tsx:464
+msgid "Optional description"
+msgstr "Descrizione facoltativa"
+
+#: src/components/firewall-rule-modal.tsx:481
+msgid "Add services"
+msgstr "Aggiungi servizi"
+
+#: src/components/install-dialog.tsx:31
+msgid "No supported package manager service (PackageKit or dnf5daemon) is available on this host."
+msgstr "Nessun servizio di gestione dei pacchetti supportato (PackageKit o dnf5daemon) è disponibile su questo host."
+
+#: src/components/install-dialog.tsx:33
+msgid "Cockpit does not support installing additional packages on immutable operating systems."
+msgstr "Cockpit non supporta l’installazione di pacchetti aggiuntivi su sistemi operativi immutabili."
+
+#: src/components/install-dialog.tsx:52
+#: src/components/install-dialog.tsx:78
+msgid "Checking installed software"
+msgstr "Verifica del software installato"
+
+#: src/components/install-dialog.tsx:147
+#: src/components/install-dialog.tsx:77
+msgid "Waiting for other software management operations to finish"
+msgstr "In attesa che finiscano le altre operazioni di gestione del software"
+
+#: src/components/install-dialog.tsx:97
+msgid "$0 is not available from any repository."
+msgstr "$0 non è disponibile in alcun repository."
+
+#: src/components/install-dialog.tsx:139
+msgid "Installing software"
+msgstr "Installazione del software"
+
+#: src/components/install-dialog.tsx:149
+msgid "Installing $0"
+msgstr "Installazione di $0"
+
+#: src/components/install-dialog.tsx:151
+msgid "Downloading $0"
+msgstr "Download di $0"
+
+#: src/components/install-dialog.tsx:153
+msgid "Removing $0"
+msgstr "Rimozione $0"
+
+#: src/components/install-dialog.tsx:192
+msgid "Total size: $0"
+msgstr "Dimensione totale: $0"
+
+#: src/components/install-dialog.tsx:205
+msgid "Install software"
+msgstr "Installa il software"
+
+#: src/components/install-dialog.tsx:210
+msgid "$0 will be installed."
+msgstr "$0 sarà installato."
+
+#: src/components/install-dialog.tsx:217
+msgid "Removals:"
+msgstr "Rimozioni:"
+
+#: src/components/install-dialog.tsx:228
+msgid "Additional packages:"
+msgstr "Pacchetti aggiuntivi:"
+
+#: src/components/install-dialog.tsx:244
+msgid "Install"
+msgstr "Installa"
+
+#: src/components/logs-panel.tsx:103
+msgid "Occurrences"
+msgstr "Occorrenze"
+
+#: src/components/logs-panel.tsx:120
+msgid "Reboot"
+msgstr "Riavvia"
+
+#: src/components/logs-panel.tsx:244
+#: src/components/logs-panel.tsx:245
+msgid "Filter logs"
+msgstr "Filtra registri"
+
+#: src/components/logs-panel.tsx:254
+msgid "Log source"
+msgstr "Origine del registro"
+
+#: src/components/logs-panel.tsx:266
+msgid "Log priority"
+msgstr "Priorità del registro"
+
+#: src/components/logs-panel.tsx:282
+msgid "View all logs"
+msgstr "Visualizza tutti i registri"
+
+#: src/components/logs-panel.tsx:292
+#: src/components/logs-panel.tsx:325
+msgid "Security logs"
+msgstr "Registri di sicurezza"
+
+#: src/components/logs-panel.tsx:296
+msgid "Loading security logs..."
+msgstr "Caricamento dei registri di sicurezza…"
+
+#: src/components/logs-panel.tsx:302
+msgid "Administrative access is required to read system journal logs."
+msgstr "Per leggere il registro di sistema servono privilegi di amministratore."
+
+#: src/components/logs-panel.tsx:307
+msgid "Unable to load security logs"
+msgstr "Impossibile caricare i registri di sicurezza"
+
+#: src/components/logs-panel.tsx:315
+msgid "No matching log entries"
+msgstr "Nessuna voce di registro corrispondente"
+
+#: src/components/logs-panel.tsx:316
+msgid "No security log entries match the current search filter."
+msgstr "Nessuna voce dei registri di sicurezza corrisponde al filtro di ricerca attuale."
+
+#: src/components/logs-panel.tsx:322
+msgid "No security log entries found."
+msgstr "Nessuna voce trovata nei registri di sicurezza."
+
+#: src/components/superuser-alert.tsx:30
+msgid "Web console is running in limited access mode."
+msgstr "La Web Console è in esecuzione in modalità di accesso limitato."
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show less"
+msgstr "mostra meno"
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show more"
+msgstr "mostra di più"
+
+#: pkg/lib/cockpit-components-table.tsx:358
+msgid "Row expansion"
+msgstr "Espansione delle righe"
+
+#: pkg/lib/cockpit-components-table.tsx:359
+#: pkg/lib/cockpit-components-table.tsx:360
+msgid "Row select"
+msgstr "Seleziona riga"
+
+#: pkg/lib/journal.js:198
+msgid "[no data]"
+msgstr "[nessun dato]"
+
+#: pkg/lib/journal.js:204
+msgid "[binary data]"
+msgstr "[dati binari]"
+
+#: pkg/lib/packagekit.js:122
+msgid "PackageKit crashed"
+msgstr "PackageKit si è interrotto"
+
+#: pkg/lib/superuser-dialogs.tsx:130
+msgid "You now have administrative access."
+msgstr "Ora hai accesso amministrativo."
+
+#: pkg/lib/superuser-dialogs.tsx:150
+msgid "No methods to gain administrative access are available (sudo -A, pkexec)."
+msgstr "Nessun metodo per ottenere l'accesso amministrativo è disponibile (sudo -A, pkexec)."
+
+#: pkg/lib/superuser-dialogs.tsx:175
+msgid "Please authenticate to gain administrative access"
+msgstr "Autenticarsi per ottenere l'accesso amministrativo"
+
+#: pkg/lib/superuser-dialogs.tsx:176
+msgid "Password"
+msgstr "Password"
+
+#: pkg/lib/superuser-dialogs.tsx:185
+#: pkg/lib/superuser-dialogs.tsx:232
+msgid "Switch to administrative access"
+msgstr "Passa all'accesso amministrativo"
+
+#: pkg/lib/superuser-dialogs.tsx:210
+#: pkg/lib/superuser-dialogs.tsx:247
+msgid "Authenticate"
+msgstr "Autenticare"
+
+#: pkg/lib/superuser-dialogs.tsx:217
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Administrative access"
+msgstr "Accesso amministrativo"
+
+#: pkg/lib/superuser-dialogs.tsx:221
+#: pkg/lib/superuser-dialogs.tsx:229
+msgid "Close"
+msgstr "Chiudi"
+
+#: pkg/lib/superuser-dialogs.tsx:225
+msgid "Problem becoming administrator"
+msgstr "Problema durante il passaggio ad amministratore"
+
+#: pkg/lib/superuser-dialogs.tsx:236
+msgid "Method"
+msgstr "Metodo"
+
+#: pkg/lib/superuser-dialogs.tsx:303
+msgid "Limit access"
+msgstr "Limitare l'accesso"
+
+#: pkg/lib/superuser-dialogs.tsx:315
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Switch to limited access"
+msgstr "Passa ad accesso limitato"
+
+#: pkg/lib/superuser-dialogs.tsx:320
+msgid "Limited access mode restricts administrative privileges. Some parts of the web console will have reduced functionality."
+msgstr "La modalità di accesso limitato limita i privilegi di amministratore. Alcune parti della Web Console avranno funzionalità ridotte."
+
+#: pkg/lib/superuser-dialogs.tsx:321
+msgid "Your browser will remember your access level across sessions."
+msgstr "Il tuo browser ricorderà il tuo livello di accesso tra le sessioni."
+
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Limited access"
+msgstr "Accesso limitato"
+
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Turn on administrative access"
+msgstr "Attiva l'accesso amministrativo"
+
+#: pkg/lib/timeformat.ts:59
+msgid "less than a minute ago"
+msgstr "meno di un minuto fa"
+
+#: pkg/lib/timeformat.ts:61
+msgid "in less than a minute"
+msgstr "in meno di un minuto"

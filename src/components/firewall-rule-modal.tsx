@@ -287,7 +287,9 @@ export const FirewallRuleModal: React.FC<FirewallRuleModalProps> = ({
                                         <>
                                             <SearchInput
                                                 id="firewalld-service-filter"
+                                                aria-label={_("Filter services")}
                                                 placeholder={_("Filter services")}
+                                                resetButtonLabel={_("Clear")}
                                                 value={serviceFilter}
                                                 onChange={(_ev, val) => setServiceFilter(val)}
                                                 onClear={() => setServiceFilter("")}

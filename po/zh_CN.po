@@ -3,1759 +3,2003 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cockpit-security\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2027-01-01 05:54+0000\n"
+"Last-Translator: Cockpit Security contributors\n"
+"Language-Team: Simplified Chinese\n"
 
-#: src/manifest.json:0 src/index.html:0
+#: src/index.html:8
+#: src/manifest.json:0
 msgid "Security"
 msgstr "安全"
 
-#: src/app.tsx:0
+#: src/manifest.json:0
+msgid "security"
+msgstr "安全"
+
+#: src/manifest.json:0
+msgid "firewall"
+msgstr "防火墙"
+
+#: src/manifest.json:0
+msgid "ufw"
+msgstr "ufw"
+
+#: src/manifest.json:0
+msgid "iptables"
+msgstr "iptables"
+
+#: src/manifest.json:0
+msgid "nftables"
+msgstr "nftables"
+
+#: src/manifest.json:0
+msgid "firewalld"
+msgstr "firewalld"
+
+#: src/manifest.json:0
+msgid "fail2ban"
+msgstr "fail2ban"
+
+#: src/manifest.json:0
+msgid "jail"
+msgstr "jail"
+
+#: src/manifest.json:0
+msgid "ban"
+msgstr "封禁"
+
+#: src/manifest.json:0
+msgid "logs"
+msgstr "日志"
+
+#: src/app.tsx:276
 msgid "Security sections"
 msgstr "安全管理导航"
 
-#: src/app.tsx:0
+#: src/app.tsx:282
 msgid "Firewall"
 msgstr "防火墙"
 
-#: src/app.tsx:0
+#: src/app.tsx:297
+#: src/components/fail2ban-panel.tsx:629
 msgid "Fail2Ban"
 msgstr "Fail2Ban"
 
-#: src/app.tsx:0
+#: src/app.tsx:307
 msgid "Logs"
 msgstr "日志"
 
-#: src/app.tsx:0
+#: src/app.tsx:315
 msgid "Firewall backend"
 msgstr "防火墙后端"
 
-#: src/components/superuser-alert.tsx:0
-msgid "Web console is running in limited access mode."
-msgstr "Web 控制台正在以受限访问模式运行。"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Turn on administrative access"
-msgstr "开启管理员权限"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Switch to limited access"
-msgstr "切换到受限访问"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Switch to administrative access"
-msgstr "切换到管理员权限"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Administrative access"
-msgstr "管理员权限"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Limited access"
-msgstr "受限访问"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Limit access"
-msgstr "限制访问"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Authenticate"
-msgstr "认证"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Password"
-msgstr "密码"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Method"
-msgstr "模式"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Close"
-msgstr "关闭"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Problem becoming administrator"
-msgstr "成为管理员时出现问题"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Please authenticate to gain administrative access"
-msgstr "请验证身份以获取管理员权限"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "You now have administrative access."
-msgstr "您现在拥有管理员权限。"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Limited access mode restricts administrative privileges. Some parts of the web console will have reduced functionality."
-msgstr "受限访问模式会限制管理员权限，Web 控制台部分功能将会减少。"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "Your browser will remember your access level across sessions."
-msgstr "您的浏览器将会在不同会话之间记住您的访问级别。"
-
-#: pkg/lib/superuser-dialogs.tsx:0
-msgid "No methods to gain administrative access are available (sudo -A, pkexec)."
-msgstr "没有可用的管理员权限获取方式（sudo -A、pkexec）。"
-
-#: pkg/lib/cockpit-components-table.tsx:0
-msgid "Row expansion"
-msgstr "行展开"
-
-#: pkg/lib/cockpit-components-table.tsx:0
-msgid "Row select"
-msgstr "行选择"
-
-#: pkg/lib/cockpit-components-inline-notification.tsx:0
-msgid "show more"
-msgstr "显示更多"
-
-#: pkg/lib/cockpit-components-inline-notification.tsx:0
-msgid "show less"
-msgstr "收起详情"
-
-#: pkg/lib/journal.js:0
-msgid "[no data]"
-msgstr "[无数据]"
-
-#: pkg/lib/journal.js:0
-msgid "[binary data]"
-msgstr "[二进制数据]"
-
-#: pkg/lib/timeformat.ts:0
-msgid "less than a minute ago"
-msgstr "不到 1 分钟前"
-
-#: pkg/lib/timeformat.ts:0
-msgid "in less than a minute"
-msgstr "不到 1 分钟内"
-
-#: src/components/confirm-dialog.tsx:0
-msgid "Cancel"
-msgstr "取消"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Continue"
-msgstr "继续"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Detecting firewall backends..."
-msgstr "正在检测防火墙后端..."
-
-#: src/components/firewall-panel.tsx:0
-msgid "No firewall backend is installed"
-msgstr "未安装防火墙后端"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Install a firewall manager such as UFW, firewalld, nftables, or iptables to configure firewall rules."
-msgstr "请安装防火墙管理工具（如 UFW、firewalld、nftables 或 iptables）以配置防火墙规则。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Install $0"
-msgstr "安装 $0"
-
-#: src/components/firewall-panel.tsx:0
-msgid "$0 is not installed"
-msgstr "未安装 $0"
-
-#: src/backend/system.ts:0
-msgid "Install UFW to view and manage Uncomplicated Firewall rules."
-msgstr "安装 UFW 以查看和管理 UFW 防火墙规则。"
-
-#: src/backend/system.ts:0
-msgid "Install iptables to inspect and manage netfilter chains and rules."
-msgstr "安装 iptables 以查看和管理 netfilter 链与规则。"
-
-#: src/backend/system.ts:0
-msgid "Install nftables to view and manage nftables tables, chains, and rules."
-msgstr "安装 nftables 以查看和管理 nftables 表、链与规则。"
-
-#: src/backend/system.ts:0
-msgid "Install firewalld to manage zones, services, ports, and rich rules."
-msgstr "安装 firewalld 以管理区域、服务、端口与富规则。"
-
-#: src/backend/system.ts:0
-msgid "Install Fail2Ban to monitor jails and manage banned IP addresses."
-msgstr "安装 Fail2Ban 以监控 jail 状态并管理封禁 IP 地址。"
-
-#: src/components/install-dialog.tsx:0
-msgid "Install software"
-msgstr "安装软件"
-
-#: src/components/install-dialog.tsx:0
-msgid "Install"
-msgstr "安装"
-
-#: src/components/install-dialog.tsx:0
-msgid "$0 will be installed."
-msgstr "即将安装 $0。"
-
-#: src/components/install-dialog.tsx:0
-msgid "Additional packages:"
-msgstr "附加软件包："
-
-#: src/components/install-dialog.tsx:0
-msgid "Removals:"
-msgstr "将被移除："
-
-#: src/components/install-dialog.tsx:0
-msgid "Total size: $0"
-msgstr "总大小：$0"
-
-#: src/components/install-dialog.tsx:0
-msgid "Checking installed software"
-msgstr "正在检查已安装的软件"
-
-#: src/components/install-dialog.tsx:0
-msgid "Waiting for other software management operations to finish"
-msgstr "正在等待其他软件管理操作完成"
-
-#: src/components/install-dialog.tsx:0
-msgid "Installing software"
-msgstr "正在安装软件"
-
-#: src/components/install-dialog.tsx:0
-msgid "Downloading $0"
-msgstr "正在下载 $0"
-
-#: src/components/install-dialog.tsx:0
-msgid "Installing $0"
-msgstr "正在安装 $0"
-
-#: src/components/install-dialog.tsx:0
-msgid "Removing $0"
-msgstr "正在移除 $0"
-
-#: src/components/install-dialog.tsx:0
-msgid "$0 is not available from any repository."
-msgstr "没有提供 $0 软件包的可用仓库。"
-
-#: src/components/install-dialog.tsx:0
-msgid "No supported package manager service (PackageKit or dnf5daemon) is available on this host."
-msgstr "当前主机没有可用的软件管理服务（PackageKit 或 dnf5daemon）。"
-
-#: src/components/install-dialog.tsx:0
-msgid "Cockpit does not support installing additional packages on immutable operating systems."
-msgstr "Cockpit 不支持在不可变操作系统上安装附加软件包。"
-
-#: src/backend/system.ts:0
-msgid "Command completed."
-msgstr "命令执行完成。"
-
-#: src/backend/system.ts:0
-msgid "Command execution failed."
-msgstr "命令执行失败。"
-
-#: src/backend/system.ts:0
-msgid "$0 failed."
-msgstr "$0 失败。"
-
-#: src/backend/system.ts:0
-msgid "Administrative access is required to communicate with the Fail2Ban socket."
-msgstr "需要管理员权限才能访问 Fail2Ban 套接字。"
-
-#: src/backend/system.ts:0
-msgid "Administrative access is required for this operation."
-msgstr "此操作需要管理员权限。"
-
-#: src/backend/system.ts:0
-msgid "The required command or component was not found on this host."
-msgstr "当前主机未找到所需的命令或组件。"
-
-#: src/backend/system.ts:0
-msgid "Running"
-msgstr "正在运行"
-
-#: src/backend/system.ts:0
-msgid "Reloading"
-msgstr "重新加载中"
-
-#: src/backend/system.ts:0
-msgid "Starting"
-msgstr "正在启动"
-
-#: src/backend/system.ts:0
-msgid "Stopping"
-msgstr "正在停止"
-
-#: src/backend/system.ts:0
-msgid "Not running"
-msgstr "未运行"
-
-#: src/backend/system.ts:0
-msgid "Failed"
-msgstr "失败"
-
-#: src/backend/system.ts:0
-msgid "Enabled"
-msgstr "已启用"
-
-#: src/backend/system.ts:0
-msgid "Disabled"
-msgstr "已禁用"
-
-#: src/backend/system.ts:0
-msgid "Static"
-msgstr "静态"
-
-#: src/backend/system.ts:0
-msgid "Masked"
-msgstr "已屏蔽"
-
-#: src/backend/system.ts:0
-msgid "Loaded"
-msgstr "已加载"
-
-#: src/backend/system.ts:0
-msgid "Unknown"
-msgstr "未知"
-
-#: src/backend/system.ts:0
-msgid "Port is required."
-msgstr "请输入端口。"
-
-#: src/backend/system.ts:0
-msgid "Enter a port number (e.g. 22) or range (e.g. 8000-8080 or 8000:8080)."
-msgstr "请输入端口号（如 22）或端口范围（如 8000-8080 或 8000:8080）。"
-
-#: src/backend/system.ts:0
-msgid "Port numbers must be between 1 and 65535."
-msgstr "端口号必须在 1 到 65535 之间。"
-
-#: src/backend/system.ts:0
-msgid "Range start port must be smaller than end port."
-msgstr "范围起始端口必须小于结束端口。"
-
-#: src/backend/system.ts:0
-msgid "Enter a single IPv4 or IPv6 address without a CIDR prefix."
-msgstr "请输入单个 IPv4 或 IPv6 地址（不含 CIDR 前缀）。"
-
-#: src/backend/system.ts:0
-msgid "Enter a valid IP address or CIDR range (e.g. 192.0.2.10 or 192.0.2.0/24)."
-msgstr "请输入有效的 IP 地址或 CIDR 网段（如 192.0.2.10 或 192.0.2.0/24）。"
-
-#: src/backend/system.ts:0
-msgid "Enter a valid IPv4 or IPv6 address."
-msgstr "请输入有效的 IPv4 或 IPv6 地址。"
-
-#: src/backend/system.ts:0
-msgid "This chain requires an IPv4 address or CIDR range."
-msgstr "该链仅支持 IPv4 地址或 CIDR 网段。"
-
-#: src/backend/system.ts:0
-msgid "This chain requires an IPv6 address or CIDR range."
-msgstr "该链仅支持 IPv6 地址或 CIDR 网段。"
-
-#: src/backend/system.ts:0
-msgid "CIDR prefix must be between 0 and $0."
-msgstr "CIDR 前缀长度必须在 0 到 $0 之间。"
-
-#: src/backend/firewall-types.ts:0
-msgid "Access"
-msgstr "权限"
-
-#: src/backend/firewall-types.ts:0
-msgid "Administrative access is required to read rules."
-msgstr "需要管理员权限才能读取规则。"
-
-#: src/backend/firewall-types.ts:0
-msgid "Administrative access is required to read $0 rules."
-msgstr "需要管理员权限才能读取 $0 规则。"
-
-#: src/backend/firewall-types.ts:0
-msgid "Persistence"
-msgstr "持久化"
-
-#: src/backend/firewall-types.ts:0
-msgid "Persisted"
-msgstr "已持久化"
-
-#: src/backend/firewall-types.ts:0
-msgid "Managed by service"
-msgstr "由服务管理"
-
-#: src/backend/firewall-types.ts:0
-msgid "Unsaved runtime changes"
-msgstr "运行时规则未保存"
-
-#: src/backend/firewall-types.ts:0
-msgid "No saved rules file"
-msgstr "未找到持久化规则文件"
-
-#: src/backend/firewall-types.ts:0
-msgid "Unreadable (administrative access required)"
-msgstr "无法读取（需要管理员权限）"
-
-#: src/backend/firewall-types.ts:0
-msgid "No persistence mechanism detected"
-msgstr "未检测到持久化机制"
-
-#: src/backend/firewall-types.ts:0
-msgid "Unable to verify"
-msgstr "无法确认"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "UFW is currently disabled."
-msgstr "UFW 当前处于禁用状态。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "No UFW rules are actively filtering traffic until the firewall is enabled."
-msgstr "启用防火墙前，UFW 规则不会过滤任何网络流量。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Incoming traffic is allowed by default."
-msgstr "入站流量默认放行。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "The default incoming policy is set to allow."
-msgstr "当前默认入站策略为允许（allow）。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Comment"
-msgstr "备注"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "IP family"
-msgstr "IP 协议族"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "UFW rule #$0 ($1 $2)"
-msgstr "UFW 规则 #$0（$1 $2）"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Delete"
-msgstr "删除"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Active"
-msgstr "运行中"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "UFW is active with $0 rule."
-msgid_plural "UFW is active with $0 rules."
-msgstr[0] "UFW 正在运行，共 $0 条规则。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "UFW is disabled."
-msgstr "UFW 当前未启用。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Not available"
-msgstr "不可用"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Status"
-msgstr "状态"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Default policy"
-msgstr "默认策略"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Logging"
-msgstr "日志"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Rules"
-msgstr "规则"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Managed by UFW (/etc/ufw)"
-msgstr "由 UFW 管理 (/etc/ufw)"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "#"
-msgstr "编号"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "To"
-msgstr "目标"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Action"
-msgstr "动作"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Direction"
-msgstr "方向"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "From"
-msgstr "来源"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "All actions"
-msgstr "全部动作"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "No UFW rules configured."
-msgstr "当前没有配置 UFW 规则。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Enable UFW to view and manage active rules."
-msgstr "启用 UFW 后即可查看和管理活动规则。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Add rule"
-msgstr "添加规则"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Add UFW rule"
-msgstr "添加 UFW 规则"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Rules take effect immediately and are saved automatically by UFW."
-msgstr "规则会立即生效，并由 UFW 自动持久化保存。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "UFW $0 $1"
-msgstr "UFW $0 $1"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Delete UFW rule #$0"
-msgstr "删除 UFW 规则 #$0"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Enable UFW"
-msgstr "启用 UFW"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Enable UFW firewall?"
-msgstr "启用 UFW 防火墙？"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Enabling UFW immediately applies its rules. Make sure your SSH and Cockpit web console ports are allowed before enabling to avoid losing remote access."
-msgstr "启用 UFW 后将立即应用当前规则。请先确认 SSH 与 Cockpit Web 控制台端口已放行，以免断开远程连接。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Enable"
-msgstr "启用"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Disable UFW"
-msgstr "禁用 UFW"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Disable UFW firewall?"
-msgstr "禁用 UFW 防火墙？"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Disabling UFW stops all UFW packet filtering immediately. Inbound traffic will no longer be blocked by UFW."
-msgstr "禁用 UFW 后所有 UFW 过滤立即失效，主机将不再通过 UFW 拦截入站流量。"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Disable"
-msgstr "禁用"
-
-#: src/backend/firewall-ufw.ts:0
-msgid "Reload UFW"
-msgstr "重新加载 UFW"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Undefined"
-msgstr "未定义"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Rules are managed by $0."
-msgstr "当前主机规则由 $0 管理。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Direct changes in iptables may be overwritten when the firewall manager reloads."
-msgstr "直接修改 iptables 规则可能会在防火墙管理工具重新加载时被覆盖。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "No inbound filtering is configured on the INPUT chain."
-msgstr "INPUT 链未配置任何入站过滤。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "The INPUT policy is ACCEPT and no INPUT rules exist; all inbound traffic is accepted."
-msgstr "INPUT 默认策略为 ACCEPT 且没有任何 INPUT 规则，所有入站流量均会放行。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Saved rules file not found ($0)."
-msgstr "未找到持久化规则文件（$0）。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Runtime rules differ from the saved rules file ($0)."
-msgstr "运行时规则与已保存的规则文件不一致（$0）。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Unsaved runtime changes will be lost on reboot."
-msgstr "未保存的运行时更改会在系统重启后丢失。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Save rules"
-msgstr "保存规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Rules are not configured to reload automatically at boot."
-msgstr "未检测到开机自动加载规则的服务。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."
-msgstr "netfilter-persistent.service 与 iptables.service 均未启用，仅保存规则文件在重启后不会自动生效。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Docker chains detected ($0)."
-msgstr "检测到 Docker 链（$0）。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Docker-managed chains are shown read-only and are restored automatically by Docker."
-msgstr "Docker 管理的链以只读方式显示，重启后由 Docker 自动恢复。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Chain"
-msgstr "链"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Full rule specification"
-msgstr "完整规则定义"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Destination"
-msgstr "目标地址"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Management"
-msgstr "管理方式"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Managed by Docker"
-msgstr "由 Docker 管理"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "iptables rule in chain $0"
-msgstr "iptables $0 链规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Default policies"
-msgstr "默认策略"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Chains"
-msgstr "链"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "None"
-msgstr "无"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Implementation"
-msgstr "后端实现"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Docker chains"
-msgstr "Docker 链"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "No inbound filtering"
-msgstr "入站未过滤"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "INPUT $0"
-msgstr "INPUT $0"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "INPUT policy is $0 with $1 rule."
-msgid_plural "INPUT policy is $0 with $1 rules."
-msgstr[0] "INPUT 链策略为 $0，共 $1 条规则。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Target"
-msgstr "目标"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Protocol"
-msgstr "协议"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Source"
-msgstr "来源"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Port"
-msgstr "端口"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Rule"
-msgstr "规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "All chains"
-msgstr "全部链"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "No iptables rules configured."
-msgstr "当前没有 iptables 规则。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Save iptables rules"
-msgstr "保存 iptables 规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Save iptables rules to $0"
-msgstr "保存 iptables 规则到 $0"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Insert rule"
-msgstr "插入规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Insert iptables rule"
-msgstr "插入 iptables 规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "The rule is inserted at the top of the selected chain and takes effect immediately. Use Save rules to persist across reboots."
-msgstr "规则将插入到所选链的顶部并立即生效；如需重启后保留，请点击“保存规则”。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Insert iptables rule into $0"
-msgstr "插入 iptables 规则到 $0"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Delete iptables rule from $0"
-msgstr "删除 iptables $0 链规则"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Note: rules are currently managed by $0, and saving directly may conflict with it."
-msgstr "注意：当前规则由 $0 管理，直接保存可能与其产生冲突。"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Save iptables rules?"
-msgstr "保存 iptables 规则？"
-
-#: src/backend/firewall-iptables.ts:0
-msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
-msgstr "将当前运行时 iptables 规则集写入持久化文件，以便在重启后恢复。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "none"
-msgstr "无"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "No filter hook chains detected"
-msgstr "未检测到 filter 钩子链"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Input default drop"
-msgstr "input 默认拒绝"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Input default accept"
-msgstr "input 默认放行"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Input $0"
-msgstr "input $0"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "No input policy"
-msgstr "无 input 策略"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "nftables.service is not enabled."
-msgstr "nftables.service 未启用。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Rules are shown read-only because nftables.service does not manage the host firewall. Use the iptables backend or enable nftables.service first."
-msgstr "因本机防火墙未由 nftables.service 托管，当前规则以只读方式显示。请使用 iptables 后端，或先启用 nftables.service。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Tables managed by $0 detected ($1)."
-msgstr "检测到由 $0 管理的表（$1）。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Foreign tables are shown read-only and saving is disabled to prevent duplicating iptables or Docker rules into /etc/nftables.conf."
-msgstr "外部管理的表仅以只读方式显示，且已禁用保存功能，以防止将 iptables 或 Docker 规则重复写入 /etc/nftables.conf。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "$0 contains \"flush ruleset\"."
-msgstr "$0 包含 \"flush ruleset\"。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Starting or reloading nftables.service will clear all live rules, including tables created by iptables or Docker."
-msgstr "启动或重新加载 nftables.service 将清空所有实时规则（包括 iptables 或 Docker 创建的表）。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Tables not declared in $0 are read-only."
-msgstr "未在 $0 中声明的表为只读状态。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "No input hook chain detected in nftables."
-msgstr "nftables 中未检测到 input 钩子链。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "There is no nftables-level inbound filter policy active."
-msgstr "nftables 层面当前没有活动的入站过滤策略。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Input hook chain default policy is $0."
-msgstr "input 钩子链默认策略为 $0。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
-msgstr "除非被规则显式拦截，否则入站流量默认放行。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Docker-managed chains are read-only."
-msgstr "Docker 管理的链为只读状态。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Runtime rules differ from $0."
-msgstr "运行时规则与 $0 不一致。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Save rules to persist your changes across reboots."
-msgstr "请保存规则以使更改在重启后继续生效。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
-msgstr "$0 由外部工具管理；保存 nftables 会覆盖或重复写入外部规则。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Managed by $0"
-msgstr "由 $0 管理"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Read-only"
-msgstr "只读"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Table is not managed by nftables.service"
-msgstr "该表未由 nftables.service 管理"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Table"
-msgstr "表"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Handle"
-msgstr "句柄"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Expression"
-msgstr "表达式"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "nftables rule #$0 in $1"
-msgstr "$1 中的 nftables 规则 #$0"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "No input filter"
-msgstr "无 input 过滤"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "$0 rule detected (read-only)."
-msgid_plural "$0 rules detected (read-only)."
-msgstr[0] "检测到 $0 条规则（只读）。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "$0 nftables rule active."
-msgid_plural "$0 nftables rules active."
-msgstr[0] "共有 $0 条活动的 nftables 规则。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "External tables"
-msgstr "外部管理的表"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Table / Chain"
-msgstr "表 / 链"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Verdict"
-msgstr "动作"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "No nftables rules configured."
-msgstr "当前没有 nftables 规则。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Save nftables rules to $0"
-msgstr "保存 nftables 规则到 $0"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Add nftables rule"
-msgstr "添加 nftables 规则"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
-msgstr "规则会立即追加到所选链末尾；如需持久化到 /etc/nftables.conf，请点击“保存规则”。"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Add nftables rule to $0"
-msgstr "添加 nftables 规则到 $0"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Delete nftables rule #$0"
-msgstr "删除 nftables 规则 #$0"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Save nftables rules?"
-msgstr "保存 nftables 规则？"
-
-#: src/backend/firewall-nftables.ts:0
-msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
-msgstr "将当前运行时规则集写入 $0，并设置 nftables.service 开机自启。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Runtime + Permanent"
-msgstr "运行时 + 永久"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Runtime only"
-msgstr "仅运行时"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Permanent only"
-msgstr "仅永久"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Zone"
-msgstr "区域"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Rich rule"
-msgstr "富规则"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Configuration"
-msgstr "配置状态"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "firewalld $0 $1"
-msgstr "firewalld $0 $1"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Service"
-msgstr "服务"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Forward port"
-msgstr "端口转发"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Source port"
-msgstr "源端口"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "ICMP block"
-msgstr "ICMP 拦截"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "firewalld is not running."
-msgstr "firewalld 当前未运行。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Showing permanent configuration. Enable firewalld to activate packet filtering."
-msgstr "当前显示永久配置。启用 firewalld 后即可激活数据包过滤。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "$0 runtime-only entry has not been saved to permanent configuration."
-msgid_plural "$0 runtime-only entries have not been saved to permanent configuration."
-msgstr[0] "有 $0 个仅运行时条目尚未保存到永久配置。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Runtime-only entries will be lost on reload or reboot."
-msgstr "仅运行时条目会在重新加载或系统重启后丢失。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Save runtime to permanent"
-msgstr "将运行时保存到永久配置"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "$0 permanent entry is not active in the current runtime configuration."
-msgid_plural "$0 permanent entries are not active in the current runtime configuration."
-msgstr[0] "有 $0 个仅永久条目尚未在当前运行时配置中生效。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Reload firewalld to apply permanent-only changes."
-msgstr "重新加载 firewalld 以使仅永久更改生效。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "default"
-msgstr "默认"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "active"
-msgstr "活动"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Zone $0 has $1 entry."
-msgid_plural "Zone $0 has $1 entries."
-msgstr[0] "区域 $0 共有 $1 个条目。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "firewalld is stopped; showing permanent configuration for zone $0."
-msgstr "firewalld 已停止；当前显示区域 $0 的永久配置。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Zone $0 (target: $1)"
-msgstr "区域 $0（目标：$1）"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Zone $0"
-msgstr "区域 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Interfaces"
-msgstr "网络接口"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Sources"
-msgstr "来源地址"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Masquerade"
-msgstr "地址伪装"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Managed by firewalld (/etc/firewalld)"
-msgstr "由 firewalld 管理 (/etc/firewalld)"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Type"
-msgstr "类型"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Service / Rule"
-msgstr "服务 / 规则"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Other"
-msgstr "其他"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "All types"
-msgstr "全部类型"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "No services, ports, or rich rules configured in zone $0."
-msgstr "区域 $0 中未配置服务、端口或富规则。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Add firewalld entry"
-msgstr "添加 firewalld 条目"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Changes are written to both runtime and permanent configuration for the selected zone."
-msgstr "更改将同时写入所选区域的运行时与永久配置。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Add service $0"
-msgstr "添加服务 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Persist service $0"
-msgstr "持久化服务 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Add firewalld rich rule"
-msgstr "添加 firewalld 富规则"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Persist firewalld rich rule"
-msgstr "持久化 firewalld 富规则"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Allow port $0"
-msgstr "放行端口 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Persist port $0"
-msgstr "持久化端口 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Remove runtime entry $0"
-msgstr "移除运行时条目 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Remove permanent entry $0"
-msgstr "移除永久条目 $0"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Enable firewalld"
-msgstr "启用 firewalld"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Enable firewalld?"
-msgstr "启用 firewalld？"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Enabling firewalld starts and enables firewalld.service. Verify that SSH and Cockpit services are allowed in your active zone."
-msgstr "启用 firewalld 将启动并设置 firewalld.service 开机自启。请确认活动区域已放行 SSH 和 Cockpit 服务。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Disable firewalld"
-msgstr "禁用 firewalld"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Disable firewalld?"
-msgstr "禁用 firewalld？"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Disabling firewalld stops firewalld.service immediately. Inbound traffic will no longer be filtered by firewalld."
-msgstr "禁用 firewalld 将立即停止 firewalld.service，入站流量将不再受 firewalld 过滤。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Reload firewalld"
-msgstr "重新加载 firewalld"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Save runtime configuration to permanent"
-msgstr "保存运行时配置为永久配置"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Save runtime configuration to permanent?"
-msgstr "将运行时配置保存为永久配置？"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "This writes the current runtime firewalld configuration to disk so it persists across reloads and reboots."
-msgstr "此操作会将当前运行时 firewalld 配置写入磁盘，使其在重新加载或重启后保留。"
-
-#: src/backend/firewall-firewalld.ts:0
-msgid "Save"
-msgstr "保存"
-
-#: src/components/firewall-panel.tsx:0
-msgid "$0 currently manages host rules; direct edits may be overwritten on reload."
-msgstr "$0 正在管理主机规则；直接修改可能会在重新加载时被覆盖。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Delete $0?"
-msgstr "删除 $0？"
-
-#: src/components/firewall-panel.tsx:0
-msgid "This rule will be removed immediately and cannot be undone."
-msgstr "规则将立即被删除，且不可撤销。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Failed to delete rule."
-msgstr "删除规则失败。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Deleted $0."
-msgstr "已删除 $0。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "$0 manages firewall rules on this host; direct edits may be overwritten when it reloads."
-msgstr "$0 正在管理此主机的防火墙规则；直接修改可能会在其重新加载时被覆盖。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Reload rules"
-msgstr "重新加载规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "View service details"
-msgstr "查看服务详情"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Refresh"
-msgstr "刷新"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Disable firewall"
-msgstr "禁用防火墙"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Enable firewall"
-msgstr "启用防火墙"
-
-#: src/components/firewall-panel.tsx:0
-msgid "You are not authorized to modify the firewall."
-msgstr "您无权修改防火墙配置。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Not authorized to modify the firewall"
-msgstr "无权修改防火墙"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Loading..."
-msgstr "正在加载..."
-
-#: src/components/firewall-panel.tsx:0
-msgid "Firewall zone"
-msgstr "防火墙区域"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Zone: $0"
-msgstr "区域：$0"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Actions"
-msgstr "操作"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Managed externally"
-msgstr "由外部工具管理"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Filter rules"
-msgstr "筛选规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Filter category"
-msgstr "筛选分类"
-
-#: src/components/firewall-panel.tsx:0
-msgid "All"
-msgstr "全部"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Loading firewall status..."
-msgstr "正在加载防火墙状态..."
-
-#: src/components/firewall-panel.tsx:0
-msgid "Unable to load firewall status"
-msgstr "无法加载防火墙状态"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Services and rules"
-msgstr "服务与规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Loading rules..."
-msgstr "正在加载规则..."
-
-#: src/components/firewall-panel.tsx:0
-msgid "Administrative access required"
-msgstr "需要管理员权限"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Unable to load firewall rules"
-msgstr "无法加载防火墙规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Retry"
-msgstr "重试"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Firewall rules"
-msgstr "防火墙规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "No matching rules"
-msgstr "没有匹配的规则"
-
-#: src/components/firewall-panel.tsx:0
-msgid "No firewall rules match the current filter criteria."
-msgstr "没有符合当前筛选条件的防火墙规则。"
-
-#: src/components/firewall-panel.tsx:0
-msgid "Clear filter"
-msgstr "清除筛选"
-
-#: src/components/firewall-panel.tsx:0
-msgid "No firewall rules configured."
-msgstr "当前没有配置防火墙规则。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Select at least one service."
-msgstr "请至少选择一个服务。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Select a chain."
-msgstr "请选择一个链。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Source IP address or CIDR is required for a rich rule."
-msgstr "富规则需要填写来源 IP 地址或 CIDR 网段。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Unable to build firewall command for the provided inputs."
-msgstr "无法根据当前输入构造防火墙命令。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Rule added."
-msgstr "规则已添加。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Add entry to zone $0"
-msgstr "向区域 $0 添加条目"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Loading services..."
-msgstr "正在加载服务列表..."
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Filter services"
-msgstr "筛选服务"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Available firewalld services"
-msgstr "可用的 firewalld 服务"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "No matching services available."
-msgstr "没有匹配的可用服务。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Incoming"
-msgstr "入站"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Outgoing"
-msgstr "出站"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Optional, e.g. 22 or 8000-8080"
-msgstr "可选，例如 22 或 8000-8080"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "e.g. 22 or 8000-8080"
-msgstr "例如 22 或 8000-8080"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Single port (1–65535) or range."
-msgstr "单个端口（1–65535）或端口范围。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Any (TCP and UDP)"
-msgstr "任意（TCP 和 UDP）"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Source address"
-msgstr "来源地址"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "e.g. 192.0.2.0/24"
-msgstr "例如 192.0.2.0/24"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Leave empty for any source"
-msgstr "留空表示任意来源"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "IPv4 address or CIDR range."
-msgstr "IPv4 地址或 CIDR 网段。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "IPv6 address or CIDR range."
-msgstr "IPv6 地址或 CIDR 网段。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "IPv4/IPv6 address or CIDR range."
-msgstr "IPv4/IPv6 地址或 CIDR 网段。"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Optional description"
-msgstr "可选备注信息"
-
-#: src/components/firewall-rule-modal.tsx:0
-msgid "Add services"
-msgstr "添加服务"
-
-#: src/backend/fail2ban.ts:0
+#: src/backend/fail2ban.ts:100
 msgid "Permanent"
 msgstr "永久"
 
-#: src/backend/fail2ban.ts:0
-msgid "$0 day"
-msgid_plural "$0 days"
-msgstr[0] "$0 天"
-
-#: src/backend/fail2ban.ts:0
-msgid "$0 hour"
-msgid_plural "$0 hours"
-msgstr[0] "$0 小时"
-
-#: src/backend/fail2ban.ts:0
-msgid "$0 minute"
-msgid_plural "$0 minutes"
-msgstr[0] "$0 分钟"
-
-#: src/backend/fail2ban.ts:0
+#: src/backend/fail2ban.ts:102
+#: src/backend/fail2ban.ts:115
 msgid "$0 second"
 msgid_plural "$0 seconds"
 msgstr[0] "$0 秒"
 
-#: src/backend/fail2ban.ts:0
+#: src/backend/fail2ban.ts:105
+msgid "$0 day"
+msgid_plural "$0 days"
+msgstr[0] "$0 天"
+
+#: src/backend/fail2ban.ts:109
+msgid "$0 hour"
+msgid_plural "$0 hours"
+msgstr[0] "$0 小时"
+
+#: src/backend/fail2ban.ts:113
+msgid "$0 minute"
+msgid_plural "$0 minutes"
+msgstr[0] "$0 分钟"
+
+#: src/backend/fail2ban.ts:170
+#: src/backend/system.ts:156
+msgid "Administrative access is required to communicate with the Fail2Ban socket."
+msgstr "需要管理员权限才能访问 Fail2Ban 套接字。"
+
+#: src/backend/fail2ban.ts:181
 msgid "Fail2Ban daemon is not running."
 msgstr "Fail2Ban 守护进程未运行。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/backend/firewall-firewalld.ts:108
+msgid "Runtime + Permanent"
+msgstr "运行时 + 永久"
+
+#: src/backend/firewall-firewalld.ts:111
+msgid "Runtime only"
+msgstr "仅运行时"
+
+#: src/backend/firewall-firewalld.ts:115
+msgid "Permanent only"
+msgstr "仅永久"
+
+#: src/backend/firewall-firewalld.ts:131
+#: src/backend/firewall-firewalld.ts:244
+msgid "Zone"
+msgstr "区域"
+
+#: src/backend/firewall-firewalld.ts:132
+#: src/backend/firewall-firewalld.ts:152
+#: src/backend/firewall-firewalld.ts:261
+#: src/components/firewall-rule-modal.tsx:274
+msgid "Rich rule"
+msgstr "富规则"
+
+#: src/backend/firewall-firewalld.ts:133
+#: src/backend/firewall-firewalld.ts:255
+msgid "Configuration"
+msgstr "配置状态"
+
+#: src/backend/firewall-firewalld.ts:143
+msgid "firewalld $0 $1"
+msgstr "firewalld $0 $1"
+
+#: src/backend/firewall-firewalld.ts:144
+#: src/backend/firewall-iptables.ts:231
+#: src/backend/firewall-nftables.ts:326
+#: src/backend/firewall-ufw.ts:116
+#: src/components/firewall-panel.tsx:299
+#: src/components/firewall-panel.tsx:549
+msgid "Delete"
+msgstr "删除"
+
+#: src/backend/firewall-firewalld.ts:150
+#: src/backend/firewall-firewalld.ts:259
+#: src/components/firewall-rule-modal.tsx:266
+msgid "Service"
+msgstr "服务"
+
+#: src/backend/firewall-firewalld.ts:151
+#: src/backend/firewall-firewalld.ts:260
+#: src/backend/firewall-iptables.ts:275
+#: src/components/firewall-rule-modal.tsx:258
+#: src/components/firewall-rule-modal.tsx:398
+msgid "Port"
+msgstr "端口"
+
+#: src/backend/firewall-firewalld.ts:155
+msgid "Forward port"
+msgstr "端口转发"
+
+#: src/backend/firewall-firewalld.ts:156
+msgid "Source port"
+msgstr "源端口"
+
+#: src/backend/firewall-firewalld.ts:157
+#: src/backend/firewall-iptables.ts:273
+#: src/components/firewall-rule-modal.tsx:417
+msgid "Protocol"
+msgstr "协议"
+
+#: src/backend/firewall-firewalld.ts:158
+msgid "ICMP block"
+msgstr "ICMP 拦截"
+
+#: src/backend/firewall-firewalld.ts:180
+msgid "firewalld is not running."
+msgstr "firewalld 当前未运行。"
+
+#: src/backend/firewall-firewalld.ts:181
+msgid "Showing permanent configuration. Enable firewalld to activate packet filtering."
+msgstr "当前显示永久配置。启用 firewalld 后即可激活数据包过滤。"
+
+#: src/backend/firewall-firewalld.ts:189
+msgid "$0 runtime-only entry has not been saved to permanent configuration."
+msgid_plural "$0 runtime-only entries have not been saved to permanent configuration."
+msgstr[0] "有 $0 个仅运行时条目尚未保存到永久配置。"
+
+#: src/backend/firewall-firewalld.ts:196
+msgid "Runtime-only entries will be lost on reload or reboot."
+msgstr "仅运行时条目会在重新加载或系统重启后丢失。"
+
+#: src/backend/firewall-firewalld.ts:198
+#: src/backend/firewall-firewalld.ts:440
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+msgid "Save runtime to permanent"
+msgstr "将运行时保存到永久配置"
+
+#: src/backend/firewall-firewalld.ts:206
+msgid "$0 permanent entry is not active in the current runtime configuration."
+msgid_plural "$0 permanent entries are not active in the current runtime configuration."
+msgstr[0] "有 $0 个仅永久条目尚未在当前运行时配置中生效。"
+
+#: src/backend/firewall-firewalld.ts:213
+msgid "Reload firewalld to apply permanent-only changes."
+msgstr "重新加载 firewalld 以使仅永久更改生效。"
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "default"
+msgstr "默认"
+
+#: src/backend/firewall-firewalld.ts:219
+msgid "active"
+msgstr "活动"
+
+#: src/backend/firewall-firewalld.ts:226
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/system.ts:184
+#: src/components/fail2ban-panel.tsx:386
+msgid "Running"
+msgstr "正在运行"
+
+#: src/backend/firewall-firewalld.ts:230
+msgid "Zone $0 has $1 entry."
+msgid_plural "Zone $0 has $1 entries."
+msgstr[0] "区域 $0 共有 $1 个条目。"
+
+#: src/backend/firewall-firewalld.ts:238
+msgid "firewalld is stopped; showing permanent configuration for zone $0."
+msgstr "firewalld 已停止；当前显示区域 $0 的永久配置。"
+
+#: src/backend/firewall-firewalld.ts:240
+msgid "Zone $0 (target: $1)"
+msgstr "区域 $0（目标：$1）"
+
+#: src/backend/firewall-firewalld.ts:241
+msgid "Zone $0"
+msgstr "区域 $0"
+
+#: src/backend/firewall-firewalld.ts:243
+#: src/backend/firewall-ufw.ts:133
+#: src/components/fail2ban-panel.tsx:640
+#: src/components/firewall-panel.tsx:706
+#: src/components/firewall-panel.tsx:719
+msgid "Status"
+msgstr "状态"
+
+#: src/backend/firewall-firewalld.ts:245
+#: src/backend/firewall-iptables.ts:272
+msgid "Target"
+msgstr "目标"
+
+#: src/backend/firewall-firewalld.ts:246
+msgid "Interfaces"
+msgstr "网络接口"
+
+#: src/backend/firewall-firewalld.ts:247
+msgid "Sources"
+msgstr "来源地址"
+
+#: src/backend/firewall-firewalld.ts:248
+msgid "Masquerade"
+msgstr "地址伪装"
+
+#: src/backend/firewall-firewalld.ts:249
+#: src/backend/firewall-types.ts:214
+#: src/backend/firewall-types.ts:227
+#: src/backend/firewall-ufw.ts:137
+msgid "Persistence"
+msgstr "持久化"
+
+#: src/backend/firewall-firewalld.ts:249
+msgid "Managed by firewalld (/etc/firewalld)"
+msgstr "由 firewalld 管理 (/etc/firewalld)"
+
+#: src/backend/firewall-firewalld.ts:253
+#: src/components/firewall-rule-modal.tsx:254
+msgid "Type"
+msgstr "类型"
+
+#: src/backend/firewall-firewalld.ts:254
+msgid "Service / Rule"
+msgstr "服务 / 规则"
+
+#: src/backend/firewall-firewalld.ts:262
+msgid "Other"
+msgstr "其他"
+
+#: src/backend/firewall-firewalld.ts:264
+msgid "All types"
+msgstr "全部类型"
+
+#: src/backend/firewall-firewalld.ts:271
+msgid "No services, ports, or rich rules configured in zone $0."
+msgstr "区域 $0 中未配置服务、端口或富规则。"
+
+#: src/backend/firewall-firewalld.ts:289
+#: src/backend/firewall-nftables.ts:439
+#: src/backend/firewall-ufw.ts:164
+msgid "Add rule"
+msgstr "添加规则"
+
+#: src/backend/firewall-firewalld.ts:290
+msgid "Add firewalld entry"
+msgstr "添加 firewalld 条目"
+
+#: src/backend/firewall-firewalld.ts:291
+msgid "Changes are written to both runtime and permanent configuration for the selected zone."
+msgstr "更改将同时写入所选区域的运行时与永久配置。"
+
+#: src/backend/firewall-firewalld.ts:346
+msgid "Add service $0"
+msgstr "添加服务 $0"
+
+#: src/backend/firewall-firewalld.ts:350
+msgid "Persist service $0"
+msgstr "持久化服务 $0"
+
+#: src/backend/firewall-firewalld.ts:372
+msgid "Add firewalld rich rule"
+msgstr "添加 firewalld 富规则"
+
+#: src/backend/firewall-firewalld.ts:376
+msgid "Persist firewalld rich rule"
+msgstr "持久化 firewalld 富规则"
+
+#: src/backend/firewall-firewalld.ts:387
+msgid "Allow port $0"
+msgstr "放行端口 $0"
+
+#: src/backend/firewall-firewalld.ts:391
+msgid "Persist port $0"
+msgstr "持久化端口 $0"
+
+#: src/backend/firewall-firewalld.ts:405
+msgid "Remove runtime entry $0"
+msgstr "移除运行时条目 $0"
+
+#: src/backend/firewall-firewalld.ts:411
+msgid "Remove permanent entry $0"
+msgstr "移除永久条目 $0"
+
+#: src/backend/firewall-firewalld.ts:421
+#: src/backend/firewall-firewalld.ts:422
+msgid "Enable firewalld"
+msgstr "启用 firewalld"
+
+#: src/backend/firewall-firewalld.ts:423
+msgid "Enable firewalld?"
+msgstr "启用 firewalld？"
+
+#: src/backend/firewall-firewalld.ts:424
+msgid "Enabling firewalld starts and enables firewalld.service. Verify that SSH and Cockpit services are allowed in your active zone."
+msgstr "启用 firewalld 将启动并设置 firewalld.service 开机自启。请确认活动区域已放行 SSH 和 Cockpit 服务。"
+
+#: src/backend/firewall-firewalld.ts:425
+#: src/backend/firewall-ufw.ts:246
+msgid "Enable"
+msgstr "启用"
+
+#: src/backend/firewall-firewalld.ts:428
+#: src/backend/firewall-firewalld.ts:429
+msgid "Disable firewalld"
+msgstr "禁用 firewalld"
+
+#: src/backend/firewall-firewalld.ts:430
+msgid "Disable firewalld?"
+msgstr "禁用 firewalld？"
+
+#: src/backend/firewall-firewalld.ts:431
+msgid "Disabling firewalld stops firewalld.service immediately. Inbound traffic will no longer be filtered by firewalld."
+msgstr "禁用 firewalld 将立即停止 firewalld.service，入站流量将不再受 firewalld 过滤。"
+
+#: src/backend/firewall-firewalld.ts:432
+#: src/backend/firewall-ufw.ts:253
+msgid "Disable"
+msgstr "禁用"
+
+#: src/backend/firewall-firewalld.ts:436
+#: src/backend/firewall-firewalld.ts:437
+msgid "Reload firewalld"
+msgstr "重新加载 firewalld"
+
+#: src/backend/firewall-firewalld.ts:441
+msgid "Save runtime configuration to permanent"
+msgstr "保存运行时配置为永久配置"
+
+#: src/backend/firewall-firewalld.ts:442
+msgid "Save runtime configuration to permanent?"
+msgstr "将运行时配置保存为永久配置？"
+
+#: src/backend/firewall-firewalld.ts:443
+msgid "This writes the current runtime firewalld configuration to disk so it persists across reloads and reboots."
+msgstr "此操作会将当前运行时 firewalld 配置写入磁盘，使其在重新加载或重启后保留。"
+
+#: src/backend/firewall-firewalld.ts:444
+msgid "Save"
+msgstr "保存"
+
+#: src/backend/firewall-iptables.ts:143
+msgid "Undefined"
+msgstr "未定义"
+
+#: src/backend/firewall-iptables.ts:146
+#: src/backend/firewall-ufw.ts:131
+msgid "Not available"
+msgstr "不可用"
+
+#: src/backend/firewall-iptables.ts:158
+msgid "Rules are managed by $0."
+msgstr "当前主机规则由 $0 管理。"
+
+#: src/backend/firewall-iptables.ts:159
+msgid "Direct changes in iptables may be overwritten when the firewall manager reloads."
+msgstr "直接修改 iptables 规则可能会在防火墙管理工具重新加载时被覆盖。"
+
+#: src/backend/firewall-iptables.ts:166
+msgid "No inbound filtering is configured on the INPUT chain."
+msgstr "INPUT 链未配置任何入站过滤。"
+
+#: src/backend/firewall-iptables.ts:167
+msgid "The INPUT policy is ACCEPT and no INPUT rules exist; all inbound traffic is accepted."
+msgstr "INPUT 默认策略为 ACCEPT 且没有任何 INPUT 规则，所有入站流量均会放行。"
+
+#: src/backend/firewall-iptables.ts:176
+msgid "Saved rules file not found ($0)."
+msgstr "未找到持久化规则文件（$0）。"
+
+#: src/backend/firewall-iptables.ts:177
+msgid "Runtime rules differ from the saved rules file ($0)."
+msgstr "运行时规则与已保存的规则文件不一致（$0）。"
+
+#: src/backend/firewall-iptables.ts:178
+msgid "Unsaved runtime changes will be lost on reboot."
+msgstr "未保存的运行时更改会在系统重启后丢失。"
+
+#: src/backend/firewall-iptables.ts:180
+#: src/backend/firewall-iptables.ts:431
+#: src/backend/firewall-iptables.ts:435
+#: src/backend/firewall-nftables.ts:266
+#: src/backend/firewall-nftables.ts:512
+#: src/backend/firewall-nftables.ts:519
+#: src/components/firewall-panel.tsx:439
+#: src/components/firewall-panel.tsx:506
+#: src/components/firewall-panel.tsx:672
+msgid "Save rules"
+msgstr "保存规则"
+
+#: src/backend/firewall-iptables.ts:186
+msgid "Rules are not configured to reload automatically at boot."
+msgstr "未检测到开机自动加载规则的服务。"
+
+#: src/backend/firewall-iptables.ts:187
+msgid "Neither netfilter-persistent.service nor iptables.service is enabled. Saving a rules file alone will not survive a reboot."
+msgstr "netfilter-persistent.service 与 iptables.service 均未启用，仅保存规则文件在重启后不会自动生效。"
+
+#: src/backend/firewall-iptables.ts:200
+#: src/backend/firewall-iptables.ts:201
+msgid "any"
+msgstr "任意"
+
+#: src/backend/firewall-iptables.ts:220
+#: src/backend/firewall-iptables.ts:271
+#: src/backend/firewall-nftables.ts:313
+#: src/components/firewall-rule-modal.tsx:349
+msgid "Chain"
+msgstr "链"
+
+#: src/backend/firewall-iptables.ts:221
+msgid "Full rule specification"
+msgstr "完整规则定义"
+
+#: src/backend/firewall-iptables.ts:222
+msgid "Destination"
+msgstr "目标地址"
+
+#: src/backend/firewall-iptables.ts:223
+msgid "Management"
+msgstr "管理方式"
+
+#: src/backend/firewall-iptables.ts:223
+#: src/backend/firewall-iptables.ts:233
+#: src/backend/firewall-nftables.ts:295
+msgid "Managed by Docker"
+msgstr "由 Docker 管理"
+
+#: src/backend/firewall-iptables.ts:230
+msgid "iptables rule in chain $0"
+msgstr "iptables $0 链规则"
+
+#: src/backend/firewall-iptables.ts:239
+#: src/backend/firewall-nftables.ts:359
+msgid "Default policies"
+msgstr "默认策略"
+
+#: src/backend/firewall-iptables.ts:240
+#: src/backend/firewall-nftables.ts:358
+#: src/backend/firewall-ufw.ts:136
+#: src/components/firewall-panel.tsx:754
+msgid "Rules"
+msgstr "规则"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:361
+msgid "Chains"
+msgstr "链"
+
+#: src/backend/firewall-iptables.ts:241
+#: src/backend/firewall-nftables.ts:364
+msgid "None"
+msgstr "无"
+
+#: src/backend/firewall-iptables.ts:242
+msgid "Implementation"
+msgstr "后端实现"
+
+#: src/backend/firewall-iptables.ts:243
+msgid "Docker chains"
+msgstr "Docker 链"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "No inbound filtering"
+msgstr "入站未过滤"
+
+#: src/backend/firewall-iptables.ts:256
+msgid "INPUT $0"
+msgstr "INPUT $0"
+
+#: src/backend/firewall-iptables.ts:259
+msgid "INPUT policy is $0 with $1 rule."
+msgid_plural "INPUT policy is $0 with $1 rules."
+msgstr[0] "INPUT 链策略为 $0，共 $1 条规则。"
+
+#: src/backend/firewall-iptables.ts:274
+msgid "Source"
+msgstr "来源"
+
+#: src/backend/firewall-iptables.ts:276
+#: src/backend/firewall-nftables.ts:373
+msgid "Rule"
+msgstr "规则"
+
+#: src/backend/firewall-iptables.ts:280
+#: src/backend/firewall-nftables.ts:378
+msgid "All chains"
+msgstr "全部链"
+
+#: src/backend/firewall-iptables.ts:289
+msgid "No iptables rules configured."
+msgstr "当前没有 iptables 规则。"
+
+#: src/backend/firewall-iptables.ts:341
+msgid "Save iptables rules"
+msgstr "保存 iptables 规则"
+
+#: src/backend/firewall-iptables.ts:346
+msgid "Save iptables rules to $0"
+msgstr "保存 iptables 规则到 $0"
+
+#: src/backend/firewall-iptables.ts:355
+msgid "Insert rule"
+msgstr "插入规则"
+
+#: src/backend/firewall-iptables.ts:356
+msgid "Insert iptables rule"
+msgstr "插入 iptables 规则"
+
+#: src/backend/firewall-iptables.ts:357
+msgid "The rule is inserted at the top of the selected chain and takes effect immediately. Use Save rules to persist across reboots."
+msgstr "规则将插入到所选链的顶部并立即生效；如需重启后保留，请点击“保存规则”。"
+
+#: src/backend/firewall-iptables.ts:407
+msgid "Insert iptables rule into $0"
+msgstr "插入 iptables 规则到 $0"
+
+#: src/backend/firewall-iptables.ts:418
+msgid "Delete iptables rule from $0"
+msgstr "删除 iptables $0 链规则"
+
+#: src/backend/firewall-iptables.ts:426
+msgid "Note: rules are currently managed by $0, and saving directly may conflict with it."
+msgstr "注意：当前规则由 $0 管理，直接保存可能与其产生冲突。"
+
+#: src/backend/firewall-iptables.ts:433
+msgid "Save iptables rules?"
+msgstr "保存 iptables 规则？"
+
+#: src/backend/firewall-iptables.ts:434
+msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
+msgstr "将当前运行时 iptables 规则集写入持久化文件，以便在重启后恢复。"
+
+#: src/backend/firewall-nftables.ts:246
+#: src/backend/firewall-nftables.ts:67
+msgid "none"
+msgstr "无"
+
+#: src/backend/firewall-nftables.ts:71
+msgid "No filter hook chains detected"
+msgstr "未检测到 filter 钩子链"
+
+#: src/backend/firewall-nftables.ts:78
+msgid "Input default drop"
+msgstr "input 默认拒绝"
+
+#: src/backend/firewall-nftables.ts:80
+msgid "Input default accept"
+msgstr "input 默认放行"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "Input $0"
+msgstr "input $0"
+
+#: src/backend/firewall-nftables.ts:81
+msgid "No input policy"
+msgstr "无 input 策略"
+
+#: src/backend/firewall-nftables.ts:204
+msgid "nftables.service is not enabled."
+msgstr "nftables.service 未启用。"
+
+#: src/backend/firewall-nftables.ts:205
+msgid "Rules are shown read-only because nftables.service does not manage the host firewall. Use the iptables backend or enable nftables.service first."
+msgstr "因本机防火墙未由 nftables.service 托管，当前规则以只读方式显示。请使用 iptables 后端，或先启用 nftables.service。"
+
+#: src/backend/firewall-nftables.ts:213
+msgid "Tables managed by $0 detected ($1)."
+msgstr "检测到由 $0 管理的表（$1）。"
+
+#: src/backend/firewall-nftables.ts:214
+msgid "Foreign tables are shown read-only and saving is disabled to prevent duplicating iptables or Docker rules into /etc/nftables.conf."
+msgstr "外部管理的表仅以只读方式显示，且已禁用保存功能，以防止将 iptables 或 Docker 规则重复写入 /etc/nftables.conf。"
+
+#: src/backend/firewall-nftables.ts:221
+msgid "$0 contains \"flush ruleset\"."
+msgstr "$0 包含 \"flush ruleset\"。"
+
+#: src/backend/firewall-nftables.ts:222
+msgid "Starting or reloading nftables.service will clear all live rules, including tables created by iptables or Docker."
+msgstr "启动或重新加载 nftables.service 将清空所有实时规则（包括 iptables 或 Docker 创建的表）。"
+
+#: src/backend/firewall-nftables.ts:229
+msgid "Tables not declared in $0 are read-only."
+msgstr "未在 $0 中声明的表为只读状态。"
+
+#: src/backend/firewall-nftables.ts:237
+msgid "No input hook chain detected in nftables."
+msgstr "nftables 中未检测到 input 钩子链。"
+
+#: src/backend/firewall-nftables.ts:238
+msgid "There is no nftables-level inbound filter policy active."
+msgstr "nftables 层面当前没有活动的入站过滤策略。"
+
+#: src/backend/firewall-nftables.ts:245
+msgid "Input hook chain default policy is $0."
+msgstr "input 钩子链默认策略为 $0。"
+
+#: src/backend/firewall-nftables.ts:248
+msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
+msgstr "除非被规则显式拦截，否则入站流量默认放行。"
+
+#: src/backend/firewall-nftables.ts:255
+msgid "Docker chains detected ($0)."
+msgstr "检测到 Docker 链（$0）。"
+
+#: src/backend/firewall-nftables.ts:256
+msgid "Docker-managed chains are read-only."
+msgstr "Docker 管理的链为只读状态。"
+
+#: src/backend/firewall-nftables.ts:263
+msgid "Runtime rules differ from $0."
+msgstr "运行时规则与 $0 不一致。"
+
+#: src/backend/firewall-nftables.ts:264
+msgid "Save rules to persist your changes across reboots."
+msgstr "请保存规则以使更改在重启后继续生效。"
+
+#: src/backend/firewall-nftables.ts:275
+msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
+msgstr "$0 由外部工具管理；保存 nftables 会覆盖或重复写入外部规则。"
+
+#: src/backend/firewall-nftables.ts:292
+msgid "Managed by $0"
+msgstr "由 $0 管理"
+
+#: src/backend/firewall-nftables.ts:297
+#: src/components/firewall-panel.tsx:691
+msgid "Read-only"
+msgstr "只读"
+
+#: src/backend/firewall-nftables.ts:298
+msgid "Table is not managed by nftables.service"
+msgstr "该表未由 nftables.service 管理"
+
+#: src/backend/firewall-nftables.ts:312
+msgid "Table"
+msgstr "表"
+
+#: src/backend/firewall-nftables.ts:314
+#: src/backend/firewall-nftables.ts:374
+msgid "Handle"
+msgstr "句柄"
+
+#: src/backend/firewall-nftables.ts:315
+msgid "Expression"
+msgstr "表达式"
+
+#: src/backend/firewall-nftables.ts:316
+#: src/backend/firewall-types.ts:189
+msgid "Access"
+msgstr "权限"
+
+#: src/backend/firewall-nftables.ts:325
+msgid "nftables rule #$0 in $1"
+msgstr "$1 中的 nftables 规则 #$0"
+
+#: src/backend/firewall-nftables.ts:341
+msgid "No input filter"
+msgstr "无 input 过滤"
+
+#: src/backend/firewall-nftables.ts:345
+msgid "$0 rule detected (read-only)."
+msgid_plural "$0 rules detected (read-only)."
+msgstr[0] "检测到 $0 条规则（只读）。"
+
+#: src/backend/firewall-nftables.ts:353
+msgid "$0 nftables rule active."
+msgid_plural "$0 nftables rules active."
+msgstr[0] "共有 $0 条活动的 nftables 规则。"
+
+#: src/backend/firewall-nftables.ts:366
+msgid "External tables"
+msgstr "外部管理的表"
+
+#: src/backend/firewall-nftables.ts:371
+msgid "Table / Chain"
+msgstr "表 / 链"
+
+#: src/backend/firewall-nftables.ts:372
+msgid "Verdict"
+msgstr "动作"
+
+#: src/backend/firewall-nftables.ts:383
+msgid "$0 (hook $1)"
+msgstr "$0（$1 钩子）"
+
+#: src/backend/firewall-nftables.ts:390
+msgid "No nftables rules configured."
+msgstr "当前没有 nftables 规则。"
+
+#: src/backend/firewall-nftables.ts:430
+msgid "Save nftables rules to $0"
+msgstr "保存 nftables 规则到 $0"
+
+#: src/backend/firewall-nftables.ts:440
+msgid "Add nftables rule"
+msgstr "添加 nftables 规则"
+
+#: src/backend/firewall-nftables.ts:441
+msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
+msgstr "规则会立即追加到所选链末尾；如需持久化到 /etc/nftables.conf，请点击“保存规则”。"
+
+#: src/backend/firewall-nftables.ts:483
+msgid "Add nftables rule to $0"
+msgstr "添加 nftables 规则到 $0"
+
+#: src/backend/firewall-nftables.ts:503
+msgid "Delete nftables rule #$0"
+msgstr "删除 nftables 规则 #$0"
+
+#: src/backend/firewall-nftables.ts:514
+msgid "Save nftables rules?"
+msgstr "保存 nftables 规则？"
+
+#: src/backend/firewall-nftables.ts:516
+msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
+msgstr "将当前运行时规则集写入 $0，并设置 nftables.service 开机自启。"
+
+#: src/backend/firewall-types.ts:189
+msgid "Administrative access is required to read rules."
+msgstr "需要管理员权限才能读取规则。"
+
+#: src/backend/firewall-types.ts:205
+msgid "Administrative access is required to read $0 rules."
+msgstr "需要管理员权限才能读取 $0 规则。"
+
+#: src/backend/firewall-types.ts:214
+#: src/backend/system.ts:211
+#: src/backend/system.ts:213
+msgid "Unknown"
+msgstr "未知"
+
+#: src/backend/firewall-types.ts:217
+msgid "Persisted"
+msgstr "已持久化"
+
+#: src/backend/firewall-types.ts:218
+msgid "Managed by service"
+msgstr "由服务管理"
+
+#: src/backend/firewall-types.ts:219
+msgid "Unsaved runtime changes"
+msgstr "运行时规则未保存"
+
+#: src/backend/firewall-types.ts:220
+msgid "No saved rules file"
+msgstr "未找到持久化规则文件"
+
+#: src/backend/firewall-types.ts:221
+msgid "Unreadable (administrative access required)"
+msgstr "无法读取（需要管理员权限）"
+
+#: src/backend/firewall-types.ts:222
+msgid "No persistence mechanism detected"
+msgstr "未检测到持久化机制"
+
+#: src/backend/firewall-types.ts:223
+msgid "Unable to verify"
+msgstr "无法确认"
+
+#: src/backend/firewall-ufw.ts:82
+msgid "UFW is currently disabled."
+msgstr "UFW 当前处于禁用状态。"
+
+#: src/backend/firewall-ufw.ts:83
+msgid "No UFW rules are actively filtering traffic until the firewall is enabled."
+msgstr "启用防火墙前，UFW 规则不会过滤任何网络流量。"
+
+#: src/backend/firewall-ufw.ts:89
+msgid "Incoming traffic is allowed by default."
+msgstr "入站流量默认放行。"
+
+#: src/backend/firewall-ufw.ts:90
+msgid "The default incoming policy is set to allow."
+msgstr "当前默认入站策略为允许（allow）。"
+
+#: src/backend/firewall-ufw.ts:108
+#: src/components/firewall-rule-modal.tsx:459
+msgid "Comment"
+msgstr "备注"
+
+#: src/backend/firewall-ufw.ts:109
+msgid "IP family"
+msgstr "IP 协议族"
+
+#: src/backend/firewall-ufw.ts:115
+msgid "UFW rule #$0 ($1 $2)"
+msgstr "UFW 规则 #$0（$1 $2）"
+
+#: src/backend/firewall-ufw.ts:123
+#: src/backend/firewall-ufw.ts:133
+msgid "Active"
+msgstr "运行中"
+
+#: src/backend/firewall-ufw.ts:127
+msgid "UFW is active with $0 rule."
+msgid_plural "UFW is active with $0 rules."
+msgstr[0] "UFW 正在运行，共 $0 条规则。"
+
+#: src/backend/firewall-ufw.ts:130
+msgid "UFW is disabled."
+msgstr "UFW 当前未启用。"
+
+#: src/backend/firewall-ufw.ts:134
+msgid "Default policy"
+msgstr "默认策略"
+
+#: src/backend/firewall-ufw.ts:135
+msgid "Logging"
+msgstr "日志"
+
+#: src/backend/firewall-ufw.ts:137
+msgid "Managed by UFW (/etc/ufw)"
+msgstr "由 UFW 管理 (/etc/ufw)"
+
+#: src/backend/firewall-ufw.ts:141
+msgid "#"
+msgstr "编号"
+
+#: src/backend/firewall-ufw.ts:142
+msgid "To"
+msgstr "目标"
+
+#: src/backend/firewall-ufw.ts:143
+#: src/components/firewall-rule-modal.tsx:367
+msgid "Action"
+msgstr "动作"
+
+#: src/backend/firewall-ufw.ts:144
+#: src/components/firewall-rule-modal.tsx:382
+msgid "Direction"
+msgstr "方向"
+
+#: src/backend/firewall-ufw.ts:145
+msgid "From"
+msgstr "来源"
+
+#: src/backend/firewall-ufw.ts:149
+msgid "All actions"
+msgstr "全部动作"
+
+#: src/backend/firewall-ufw.ts:154
+msgid "No UFW rules configured."
+msgstr "当前没有配置 UFW 规则。"
+
+#: src/backend/firewall-ufw.ts:154
+msgid "Enable UFW to view and manage active rules."
+msgstr "启用 UFW 后即可查看和管理活动规则。"
+
+#: src/backend/firewall-ufw.ts:165
+msgid "Add UFW rule"
+msgstr "添加 UFW 规则"
+
+#: src/backend/firewall-ufw.ts:166
+msgid "Rules take effect immediately and are saved automatically by UFW."
+msgstr "规则会立即生效，并由 UFW 自动持久化保存。"
+
+#: src/backend/firewall-ufw.ts:225
+msgid "UFW $0 $1"
+msgstr "UFW $0 $1"
+
+#: src/backend/firewall-ufw.ts:233
+msgid "Delete UFW rule #$0"
+msgstr "删除 UFW 规则 #$0"
+
+#: src/backend/firewall-ufw.ts:242
+#: src/backend/firewall-ufw.ts:243
+msgid "Enable UFW"
+msgstr "启用 UFW"
+
+#: src/backend/firewall-ufw.ts:244
+msgid "Enable UFW firewall?"
+msgstr "启用 UFW 防火墙？"
+
+#: src/backend/firewall-ufw.ts:245
+msgid "Enabling UFW immediately applies its rules. Make sure your SSH and Cockpit web console ports are allowed before enabling to avoid losing remote access."
+msgstr "启用 UFW 后将立即应用当前规则。请先确认 SSH 与 Cockpit Web 控制台端口已放行，以免断开远程连接。"
+
+#: src/backend/firewall-ufw.ts:249
+#: src/backend/firewall-ufw.ts:250
+msgid "Disable UFW"
+msgstr "禁用 UFW"
+
+#: src/backend/firewall-ufw.ts:251
+msgid "Disable UFW firewall?"
+msgstr "禁用 UFW 防火墙？"
+
+#: src/backend/firewall-ufw.ts:252
+msgid "Disabling UFW stops all UFW packet filtering immediately. Inbound traffic will no longer be blocked by UFW."
+msgstr "禁用 UFW 后所有 UFW 过滤立即失效，主机将不再通过 UFW 拦截入站流量。"
+
+#: src/backend/firewall-ufw.ts:257
+#: src/backend/firewall-ufw.ts:258
+msgid "Reload UFW"
+msgstr "重新加载 UFW"
+
+#: src/backend/logs.ts:22
+msgid "All services"
+msgstr "全部服务"
+
+#: src/backend/logs.ts:60
+msgid "Only emergency"
+msgstr "仅紧急"
+
+#: src/backend/logs.ts:61
+msgid "Alert and above"
+msgstr "警报及以上"
+
+#: src/backend/logs.ts:62
+msgid "Critical and above"
+msgstr "严重及以上"
+
+#: src/backend/logs.ts:63
+msgid "Error and above"
+msgstr "错误及以上"
+
+#: src/backend/logs.ts:64
+msgid "Warning and above"
+msgstr "警告及以上"
+
+#: src/backend/logs.ts:65
+msgid "Notice and above"
+msgstr "注意及以上"
+
+#: src/backend/logs.ts:66
+msgid "Info and above"
+msgstr "信息及以上"
+
+#: src/backend/logs.ts:67
+msgid "Debug and above"
+msgstr "调试及以上"
+
+#: src/backend/system.ts:33
+msgid "Install UFW to view and manage Uncomplicated Firewall rules."
+msgstr "安装 UFW 以查看和管理 UFW 防火墙规则。"
+
+#: src/backend/system.ts:50
+msgid "Install iptables to inspect and manage netfilter chains and rules."
+msgstr "安装 iptables 以查看和管理 netfilter 链与规则。"
+
+#: src/backend/system.ts:61
+msgid "Install nftables to view and manage nftables tables, chains, and rules."
+msgstr "安装 nftables 以查看和管理 nftables 表、链与规则。"
+
+#: src/backend/system.ts:72
+msgid "Install firewalld to manage zones, services, ports, and rich rules."
+msgstr "安装 firewalld 以管理区域、服务、端口与富规则。"
+
+#: src/backend/system.ts:83
+msgid "Install Fail2Ban to monitor jails and manage banned IP addresses."
+msgstr "安装 Fail2Ban 以监控 jail 状态并管理封禁 IP 地址。"
+
+#: src/backend/system.ts:133
+msgid "$0 (exit $1)"
+msgstr "$0（退出码 $1）"
+
+#: src/backend/system.ts:141
+#: src/backend/system.ts:152
+msgid "Command execution failed."
+msgstr "命令执行失败。"
+
+#: src/backend/system.ts:152
+msgid "Command completed."
+msgstr "命令执行完成。"
+
+#: src/backend/system.ts:158
+msgid "Administrative access is required for this operation."
+msgstr "此操作需要管理员权限。"
+
+#: src/backend/system.ts:160
+msgid "The required command or component was not found on this host."
+msgstr "当前主机未找到所需的命令或组件。"
+
+#: src/backend/system.ts:186
+msgid "Reloading"
+msgstr "重新加载中"
+
+#: src/backend/system.ts:189
+msgid "Starting"
+msgstr "正在启动"
+
+#: src/backend/system.ts:192
+msgid "Stopping"
+msgstr "正在停止"
+
+#: src/backend/system.ts:195
+#: src/components/fail2ban-panel.tsx:399
+msgid "Not running"
+msgstr "未运行"
+
+#: src/backend/system.ts:197
+msgid "Failed"
+msgstr "失败"
+
+#: src/backend/system.ts:200
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Enabled"
+msgstr "已启用"
+
+#: src/backend/system.ts:202
+#: src/components/fail2ban-panel.tsx:410
+#: src/components/fail2ban-panel.tsx:420
+#: src/components/fail2ban-panel.tsx:654
+#: src/components/firewall-panel.tsx:468
+#: src/components/firewall-panel.tsx:478
+msgid "Disabled"
+msgstr "已禁用"
+
+#: src/backend/system.ts:204
+msgid "Static"
+msgstr "静态"
+
+#: src/backend/system.ts:207
+msgid "Masked"
+msgstr "已屏蔽"
+
+#: src/backend/system.ts:209
+msgid "Loaded"
+msgstr "已加载"
+
+#: src/backend/system.ts:256
+#: src/components/firewall-panel.tsx:245
+msgid "$0 failed."
+msgstr "$0 失败。"
+
+#: src/backend/system.ts:312
+msgid "Port is required."
+msgstr "请输入端口。"
+
+#: src/backend/system.ts:323
+msgid "Enter a port number (e.g. 22) or range (e.g. 8000-8080 or 8000:8080)."
+msgstr "请输入端口号（如 22）或端口范围（如 8000-8080 或 8000:8080）。"
+
+#: src/backend/system.ts:337
+msgid "Port numbers must be between 1 and 65535."
+msgstr "端口号必须在 1 到 65535 之间。"
+
+#: src/backend/system.ts:347
+msgid "Range start port must be smaller than end port."
+msgstr "范围起始端口必须小于结束端口。"
+
+#: src/backend/system.ts:408
+msgid "Enter a single IPv4 or IPv6 address without a CIDR prefix."
+msgstr "请输入单个 IPv4 或 IPv6 地址（不含 CIDR 前缀）。"
+
+#: src/backend/system.ts:423
+msgid "Enter a valid IP address or CIDR range (e.g. 192.0.2.10 or 192.0.2.0/24)."
+msgstr "请输入有效的 IP 地址或 CIDR 网段（如 192.0.2.10 或 192.0.2.0/24）。"
+
+#: src/backend/system.ts:424
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "请输入有效的 IPv4 或 IPv6 地址。"
+
+#: src/backend/system.ts:434
+msgid "This chain requires an IPv4 address or CIDR range."
+msgstr "该链仅支持 IPv4 地址或 CIDR 网段。"
+
+#: src/backend/system.ts:435
+msgid "This chain requires an IPv6 address or CIDR range."
+msgstr "该链仅支持 IPv6 地址或 CIDR 网段。"
+
+#: src/backend/system.ts:446
+msgid "CIDR prefix must be between 0 and $0."
+msgstr "CIDR 前缀长度必须在 0 到 $0 之间。"
+
+#: pkg/lib/superuser-dialogs.tsx:213
+#: pkg/lib/superuser-dialogs.tsx:250
+#: pkg/lib/superuser-dialogs.tsx:306
+#: src/components/confirm-dialog.tsx:96
+#: src/components/fail2ban-modals.tsx:147
+#: src/components/firewall-rule-modal.tsx:485
+#: src/components/install-dialog.tsx:252
+msgid "Cancel"
+msgstr "取消"
+
+#: src/components/fail2ban-modals.tsx:50
 msgid "IP address is required."
 msgstr "请输入 IP 地址。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:52
 msgid "Select a jail."
 msgstr "请选择一个 jail。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:79
 msgid "Banned $0 in jail $1."
 msgstr "已在 jail $1 中封禁 $0。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:80
+#: src/components/fail2ban-panel.tsx:213
 msgid "Unbanned $0 from jail $1."
 msgstr "已从 jail $1 中解封 $0。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:462
 msgid "Ban IP address"
 msgstr "封禁 IP 地址"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:94
+#: src/components/fail2ban-panel.tsx:465
 msgid "Unban IP address"
 msgstr "解封 IP 地址"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:106
+#: src/components/fail2ban-panel.tsx:428
 msgid "Jail"
 msgstr "Jail"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:119
 msgid "IP address"
 msgstr "IP 地址"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:130
 msgid "Enter an IPv4 or IPv6 address."
 msgstr "请输入 IPv4 或 IPv6 地址。"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:144
+#: src/components/fail2ban-panel.tsx:592
 msgid "Ban IP"
 msgstr "封禁 IP"
 
-#: src/components/fail2ban-modals.tsx:0
+#: src/components/fail2ban-modals.tsx:144
 msgid "Unban IP"
 msgstr "解封 IP"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:156
 msgid "Fail2Ban enabled and started."
 msgstr "已启用并启动 Fail2Ban。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:165
 msgid "Stop and disable Fail2Ban?"
 msgstr "停止并禁用 Fail2Ban？"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:166
 msgid "Stopping Fail2Ban disables intrusion-prevention monitoring and lifts active bans managed by Fail2Ban."
 msgstr "停止 Fail2Ban 将停用入侵防御监控，并解除当前由 Fail2Ban 管理的封禁。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:167
 msgid "Stop and disable"
 msgstr "停止并禁用"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:173
 msgid "Fail2Ban stopped and disabled."
 msgstr "已停止并禁用 Fail2Ban。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:182
 msgid "Fail2Ban configuration reloaded."
 msgstr "已重新加载 Fail2Ban 配置。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:190
 msgid "Reloaded jail $0."
 msgstr "已重新加载 jail $0。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:203
 msgid "Unban $0 from $1?"
 msgstr "从 $1 中解封 $0？"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:204
 msgid "Traffic from $0 will be allowed again according to your firewall rules."
 msgstr "来自 $0 的流量将按照防火墙规则重新被允许。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:205
 msgid "Unban"
 msgstr "解封"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:210
 msgid "Failed to unban IP address."
 msgstr "解封 IP 地址失败。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:227
 msgid "Unban all IP addresses in $0?"
 msgstr "解封 $0 中的所有 IP 地址？"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:229
 msgid "$0 banned IP address will be unbanned immediately."
 msgid_plural "$0 banned IP addresses will be unbanned immediately."
 msgstr[0] "将立即解封 $0 个已封禁的 IP 地址。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:236
 msgid "Unban all"
 msgstr "全部解封"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:241
 msgid "Failed to unban IP addresses."
 msgstr "批量解封 IP 地址失败。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:244
 msgid "Unbanned all IP addresses in jail $0."
 msgstr "已解封 jail $0 中的所有 IP 地址。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:269
 msgid "Checking Fail2Ban status..."
 msgstr "正在检查 Fail2Ban 状态..."
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:278
 msgid "Fail2Ban is not installed"
 msgstr "未安装 Fail2Ban"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:289
 msgid "Install Fail2Ban"
 msgstr "安装 Fail2Ban"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:305
 msgid "Reload configuration"
 msgstr "重新加载配置"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:310
 msgid "Fail2Ban service restarted."
 msgstr "已重启 Fail2Ban 服务。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:312
 msgid "Restart"
 msgstr "重启"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:317
 msgid "Fail2Ban service stopped."
 msgstr "已停止 Fail2Ban 服务。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:319
 msgid "Stop"
 msgstr "停止"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:327
+#: src/components/fail2ban-panel.tsx:370
+#: src/components/fail2ban-panel.tsx:731
 msgid "Fail2Ban service started."
 msgstr "已启动 Fail2Ban 服务。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:329
 msgid "Start"
 msgstr "启动"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:340
+#: src/components/firewall-panel.tsx:452
+msgid "View service details"
+msgstr "查看服务详情"
+
+#: src/components/fail2ban-panel.tsx:343
+#: src/components/firewall-panel.tsx:458
+msgid "Refresh"
+msgstr "刷新"
+
+#: src/components/fail2ban-panel.tsx:356
 msgid "Updating status..."
 msgstr "正在更新状态..."
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:364
 msgid "Failed to start"
 msgstr "启动失败"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:372
+#: src/components/fail2ban-panel.tsx:733
 msgid "Start service"
 msgstr "启动服务"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:390
 msgid "Active since $0"
 msgstr "运行始于 $0"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:411
 msgid "Stop and disable Fail2Ban"
 msgstr "停止并禁用 Fail2Ban"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:411
 msgid "Start and enable Fail2Ban"
 msgstr "启动并启用 Fail2Ban"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:415
 msgid "You are not authorized to manage services."
 msgstr "您无权管理系统服务。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:421
 msgid "Not authorized to manage Fail2Ban"
 msgstr "无权管理 Fail2Ban"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:429
 msgid "Currently failed"
 msgstr "当前失败"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:430
 msgid "Total failed"
 msgstr "累计失败"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:431
+#: src/components/fail2ban-panel.tsx:682
 msgid "Currently banned"
 msgstr "当前封禁"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:432
 msgid "Total banned"
 msgstr "累计封禁"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:433
+#: src/components/firewall-panel.tsx:527
+msgid "Actions"
+msgstr "操作"
+
+#: src/components/fail2ban-panel.tsx:468
 msgid "Reload jail"
 msgstr "重新加载 jail"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:478
 msgid "Unban all IP addresses"
 msgstr "解封所有 IP 地址"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:500
 msgid "Ban time"
 msgstr "封禁时长"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:506
 msgid "Find time"
 msgstr "检测窗口"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:512
 msgid "Max retry"
 msgstr "最大重试次数"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:518
 msgid "Monitored logs"
 msgstr "监控日志"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:530
+#: src/components/fail2ban-panel.tsx:536
 msgid "Banned IP addresses"
 msgstr "已封禁 IP 地址"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:532
 msgid "No IP addresses are currently banned in this jail."
 msgstr "此 jail 当前没有已封禁的 IP 地址。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:537
+msgid "Show less"
+msgstr "收起"
+
+#: src/components/fail2ban-panel.tsx:538
+msgid "$0 more"
+msgstr "还有 $0 项"
+
+#: src/components/fail2ban-panel.tsx:547
 msgid "Unban $0"
 msgstr "解封 $0"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:576
+#: src/components/fail2ban-panel.tsx:577
 msgid "Filter jails or banned IPs"
 msgstr "筛选 jail 或已封禁 IP"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:578
+#: src/components/firewall-panel.tsx:603
+#: src/components/firewall-rule-modal.tsx:292
+#: src/components/logs-panel.tsx:246
+msgid "Clear"
+msgstr "清除"
+
+#: src/components/fail2ban-panel.tsx:619
+#: src/components/firewall-panel.tsx:487
+msgid "Loading..."
+msgstr "正在加载..."
+
+#: src/components/fail2ban-panel.tsx:644
 msgid "Automatic startup"
 msgstr "开机自启"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:649
 msgid "Automatically starts"
 msgstr "自动启动"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:660
 msgid "Service unit"
 msgstr "服务单元"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:672
 msgid "Active jails"
 msgstr "活动 Jail"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:677
+#: src/components/fail2ban-panel.tsx:716
+#: src/components/firewall-panel.tsx:771
+#: src/components/logs-panel.tsx:301
+msgid "Administrative access required"
+msgstr "需要管理员权限"
+
+#: src/components/fail2ban-panel.tsx:700
 msgid "Jails"
 msgstr "Jail 列表"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:712
 msgid "Loading jails..."
 msgstr "正在加载 jail 列表..."
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:717
 msgid "Administrative access is required to inspect Fail2Ban jails and manage banned IP addresses."
 msgstr "需要管理员权限才能查看 Fail2Ban jail 状态和管理封禁 IP 地址。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:723
 msgid "Fail2Ban is not running"
 msgstr "Fail2Ban 未运行"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:724
 msgid "Start the Fail2Ban service to monitor jails and manage banned IP addresses."
 msgstr "启动 Fail2Ban 服务即可监控 jail 状态并管理封禁 IP 地址。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:742
 msgid "Unable to load Fail2Ban jails"
 msgstr "无法加载 Fail2Ban jail 列表"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:744
+#: src/components/firewall-panel.tsx:780
+msgid "Retry"
+msgstr "重试"
+
+#: src/components/fail2ban-panel.tsx:751
 msgid "Fail2Ban jails"
 msgstr "Fail2Ban jail 列表"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:761
 msgid "No matching jails"
 msgstr "没有匹配的 jail"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:762
 msgid "No jails or banned IP addresses match your search."
 msgstr "没有符合当前搜索条件的 jail 或封禁 IP。"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:763
+#: src/components/firewall-panel.tsx:800
+#: src/components/logs-panel.tsx:317
+msgid "Clear filter"
+msgstr "清除筛选"
+
+#: src/components/fail2ban-panel.tsx:769
 msgid "No active jails"
 msgstr "没有活动的 jail"
 
-#: src/components/fail2ban-panel.tsx:0
+#: src/components/fail2ban-panel.tsx:770
 msgid "No Fail2Ban jails are currently enabled in your configuration."
 msgstr "当前配置中没有启用的 Fail2Ban jail。"
 
-#: src/backend/logs.ts:0
-msgid "All services"
-msgstr "全部服务"
+#: src/components/firewall-panel.tsx:263
+msgid "Continue"
+msgstr "继续"
 
-#: src/backend/logs.ts:0
-msgid "Only emergency"
-msgstr "仅紧急"
+#: src/components/firewall-panel.tsx:291
+msgid "$0 currently manages host rules; direct edits may be overwritten on reload."
+msgstr "$0 正在管理主机规则；直接修改可能会在重新加载时被覆盖。"
 
-#: src/backend/logs.ts:0
-msgid "Alert and above"
-msgstr "警报及以上"
+#: src/components/firewall-panel.tsx:297
+msgid "Delete $0?"
+msgstr "删除 $0？"
 
-#: src/backend/logs.ts:0
-msgid "Critical and above"
-msgstr "严重及以上"
+#: src/components/firewall-panel.tsx:298
+msgid "This rule will be removed immediately and cannot be undone."
+msgstr "规则将立即被删除，且不可撤销。"
 
-#: src/backend/logs.ts:0
-msgid "Error and above"
-msgstr "错误及以上"
+#: src/components/firewall-panel.tsx:304
+msgid "Failed to delete rule."
+msgstr "删除规则失败。"
 
-#: src/backend/logs.ts:0
-msgid "Warning and above"
-msgstr "警告及以上"
+#: src/components/firewall-panel.tsx:307
+msgid "Deleted $0."
+msgstr "已删除 $0。"
 
-#: src/backend/logs.ts:0
-msgid "Notice and above"
-msgstr "注意及以上"
+#: src/components/firewall-panel.tsx:323
+msgid "$0 manages firewall rules on this host; direct edits may be overwritten when it reloads."
+msgstr "$0 正在管理此主机的防火墙规则；直接修改可能会在其重新加载时被覆盖。"
 
-#: src/backend/logs.ts:0
-msgid "Info and above"
-msgstr "信息及以上"
+#: src/components/firewall-panel.tsx:354
+msgid "Detecting firewall backends..."
+msgstr "正在检测防火墙后端..."
 
-#: src/backend/logs.ts:0
-msgid "Debug and above"
-msgstr "调试及以上"
+#: src/components/firewall-panel.tsx:366
+msgid "No firewall backend is installed"
+msgstr "未安装防火墙后端"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/firewall-panel.tsx:367
+msgid "Install a firewall manager such as UFW, firewalld, nftables, or iptables to configure firewall rules."
+msgstr "请安装防火墙管理工具（如 UFW、firewalld、nftables 或 iptables）以配置防火墙规则。"
+
+#: src/components/firewall-panel.tsx:372
+#: src/components/firewall-panel.tsx:381
+#: src/components/firewall-panel.tsx:406
+msgid "Install $0"
+msgstr "安装 $0"
+
+#: src/components/firewall-panel.tsx:400
+msgid "$0 is not installed"
+msgstr "未安装 $0"
+
+#: src/components/firewall-panel.tsx:432
+msgid "Reload rules"
+msgstr "重新加载规则"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Disable firewall"
+msgstr "禁用防火墙"
+
+#: src/components/firewall-panel.tsx:469
+msgid "Enable firewall"
+msgstr "启用防火墙"
+
+#: src/components/firewall-panel.tsx:473
+msgid "You are not authorized to modify the firewall."
+msgstr "您无权修改防火墙配置。"
+
+#: src/components/firewall-panel.tsx:479
+msgid "Not authorized to modify the firewall"
+msgstr "无权修改防火墙"
+
+#: src/components/firewall-panel.tsx:490
+msgid "Firewall zone"
+msgstr "防火墙区域"
+
+#: src/components/firewall-panel.tsx:496
+msgid "Zone: $0"
+msgstr "区域：$0"
+
+#: src/components/firewall-panel.tsx:557
+msgid "Managed externally"
+msgstr "由外部工具管理"
+
+#: src/components/firewall-panel.tsx:601
+#: src/components/firewall-panel.tsx:602
+msgid "Filter rules"
+msgstr "筛选规则"
+
+#: src/components/firewall-panel.tsx:619
+msgid "Filter category"
+msgstr "筛选分类"
+
+#: src/components/firewall-panel.tsx:627
+msgid "All"
+msgstr "全部"
+
+#: src/components/firewall-panel.tsx:698
+msgid "Loading firewall status..."
+msgstr "正在加载防火墙状态..."
+
+#: src/components/firewall-panel.tsx:740
+msgid "Unable to load firewall status"
+msgstr "无法加载防火墙状态"
+
+#: src/components/firewall-panel.tsx:754
+msgid "Services and rules"
+msgstr "服务与规则"
+
+#: src/components/firewall-panel.tsx:767
+msgid "Loading rules..."
+msgstr "正在加载规则..."
+
+#: src/components/firewall-panel.tsx:778
+msgid "Unable to load firewall rules"
+msgstr "无法加载防火墙规则"
+
+#: src/components/firewall-panel.tsx:788
+msgid "Firewall rules"
+msgstr "防火墙规则"
+
+#: src/components/firewall-panel.tsx:798
+msgid "No matching rules"
+msgstr "没有匹配的规则"
+
+#: src/components/firewall-panel.tsx:799
+msgid "No firewall rules match the current filter criteria."
+msgstr "没有符合当前筛选条件的防火墙规则。"
+
+#: src/components/firewall-panel.tsx:806
+msgid "No firewall rules configured."
+msgstr "当前没有配置防火墙规则。"
+
+#: src/components/firewall-panel.tsx:830
+#: src/components/firewall-panel.tsx:833
+msgid "Items per page"
+msgstr "每页条目数"
+
+#: src/components/firewall-panel.tsx:831
+msgid "per page"
+msgstr "条/页"
+
+#: src/components/firewall-panel.tsx:832
+msgid "of"
+msgstr "/"
+
+#: src/components/firewall-panel.tsx:834
+msgid "Current page"
+msgstr "当前页"
+
+#: src/components/firewall-panel.tsx:835
+msgid "Pagination"
+msgstr "分页"
+
+#: src/components/firewall-panel.tsx:836
+msgid "Go to first page"
+msgstr "第一页"
+
+#: src/components/firewall-panel.tsx:837
+msgid "Go to previous page"
+msgstr "上一页"
+
+#: src/components/firewall-panel.tsx:838
+msgid "Go to next page"
+msgstr "下一页"
+
+#: src/components/firewall-panel.tsx:839
+msgid "Go to last page"
+msgstr "最后一页"
+
+#: src/components/firewall-panel.tsx:843
+msgid "$0 of $1"
+msgstr "第 $0 项，共 $1 项"
+
+#: src/components/firewall-rule-modal.tsx:129
+msgid "Select at least one service."
+msgstr "请至少选择一个服务。"
+
+#: src/components/firewall-rule-modal.tsx:134
+msgid "Select a chain."
+msgstr "请选择一个链。"
+
+#: src/components/firewall-rule-modal.tsx:144
+msgid "Source IP address or CIDR is required for a rich rule."
+msgstr "富规则需要填写来源 IP 地址或 CIDR 网段。"
+
+#: src/components/firewall-rule-modal.tsx:199
+msgid "Unable to build firewall command for the provided inputs."
+msgstr "无法根据当前输入构造防火墙命令。"
+
+#: src/components/firewall-rule-modal.tsx:213
+msgid "Rule added."
+msgstr "规则已添加。"
+
+#: src/components/firewall-rule-modal.tsx:222
+msgid "Add entry to zone $0"
+msgstr "向区域 $0 添加条目"
+
+#: src/components/firewall-rule-modal.tsx:285
+msgid "Loading services..."
+msgstr "正在加载服务列表..."
+
+#: src/components/firewall-rule-modal.tsx:290
+#: src/components/firewall-rule-modal.tsx:291
+msgid "Filter services"
+msgstr "筛选服务"
+
+#: src/components/firewall-rule-modal.tsx:299
+msgid "Available firewalld services"
+msgstr "可用的 firewalld 服务"
+
+#: src/components/firewall-rule-modal.tsx:309
+msgid "No matching services available."
+msgstr "没有匹配的可用服务。"
+
+#: src/components/firewall-rule-modal.tsx:389
+msgid "Incoming"
+msgstr "入站"
+
+#: src/components/firewall-rule-modal.tsx:390
+msgid "Outgoing"
+msgstr "出站"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "Optional, e.g. 22 or 8000-8080"
+msgstr "可选，例如 22 或 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:405
+msgid "e.g. 22 or 8000-8080"
+msgstr "例如 22 或 8000-8080"
+
+#: src/components/firewall-rule-modal.tsx:411
+msgid "Single port (1–65535) or range."
+msgstr "单个端口（1–65535）或端口范围。"
+
+#: src/components/firewall-rule-modal.tsx:426
+msgid "Any (TCP and UDP)"
+msgstr "任意（TCP 和 UDP）"
+
+#: src/components/firewall-rule-modal.tsx:434
+msgid "Source address"
+msgstr "来源地址"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "e.g. 192.0.2.0/24"
+msgstr "例如 192.0.2.0/24"
+
+#: src/components/firewall-rule-modal.tsx:441
+msgid "Leave empty for any source"
+msgstr "留空表示任意来源"
+
+#: src/components/firewall-rule-modal.tsx:449
+msgid "IPv4 address or CIDR range."
+msgstr "IPv4 地址或 CIDR 网段。"
+
+#: src/components/firewall-rule-modal.tsx:451
+msgid "IPv6 address or CIDR range."
+msgstr "IPv6 地址或 CIDR 网段。"
+
+#: src/components/firewall-rule-modal.tsx:452
+msgid "IPv4/IPv6 address or CIDR range."
+msgstr "IPv4/IPv6 地址或 CIDR 网段。"
+
+#: src/components/firewall-rule-modal.tsx:464
+msgid "Optional description"
+msgstr "可选备注信息"
+
+#: src/components/firewall-rule-modal.tsx:481
+msgid "Add services"
+msgstr "添加服务"
+
+#: src/components/install-dialog.tsx:31
+msgid "No supported package manager service (PackageKit or dnf5daemon) is available on this host."
+msgstr "当前主机没有可用的软件管理服务（PackageKit 或 dnf5daemon）。"
+
+#: src/components/install-dialog.tsx:33
+msgid "Cockpit does not support installing additional packages on immutable operating systems."
+msgstr "Cockpit 不支持在不可变操作系统上安装附加软件包。"
+
+#: src/components/install-dialog.tsx:52
+#: src/components/install-dialog.tsx:78
+msgid "Checking installed software"
+msgstr "正在检查已安装的软件"
+
+#: src/components/install-dialog.tsx:147
+#: src/components/install-dialog.tsx:77
+msgid "Waiting for other software management operations to finish"
+msgstr "正在等待其他软件管理操作完成"
+
+#: src/components/install-dialog.tsx:97
+msgid "$0 is not available from any repository."
+msgstr "没有提供 $0 软件包的可用仓库。"
+
+#: src/components/install-dialog.tsx:139
+msgid "Installing software"
+msgstr "正在安装软件"
+
+#: src/components/install-dialog.tsx:149
+msgid "Installing $0"
+msgstr "正在安装 $0"
+
+#: src/components/install-dialog.tsx:151
+msgid "Downloading $0"
+msgstr "正在下载 $0"
+
+#: src/components/install-dialog.tsx:153
+msgid "Removing $0"
+msgstr "正在移除 $0"
+
+#: src/components/install-dialog.tsx:192
+msgid "Total size: $0"
+msgstr "总大小：$0"
+
+#: src/components/install-dialog.tsx:205
+msgid "Install software"
+msgstr "安装软件"
+
+#: src/components/install-dialog.tsx:210
+msgid "$0 will be installed."
+msgstr "即将安装 $0。"
+
+#: src/components/install-dialog.tsx:217
+msgid "Removals:"
+msgstr "将被移除："
+
+#: src/components/install-dialog.tsx:228
+msgid "Additional packages:"
+msgstr "附加软件包："
+
+#: src/components/install-dialog.tsx:244
+msgid "Install"
+msgstr "安装"
+
+#: src/components/logs-panel.tsx:103
 msgid "Occurrences"
 msgstr "出现次数"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:120
 msgid "Reboot"
 msgstr "重启"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:244
+#: src/components/logs-panel.tsx:245
 msgid "Filter logs"
 msgstr "筛选日志"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:254
 msgid "Log source"
 msgstr "日志来源"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:266
 msgid "Log priority"
 msgstr "日志级别"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:282
 msgid "View all logs"
 msgstr "查看所有日志"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:292
+#: src/components/logs-panel.tsx:325
 msgid "Security logs"
 msgstr "安全日志"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:296
 msgid "Loading security logs..."
 msgstr "正在加载安全日志..."
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:302
 msgid "Administrative access is required to read system journal logs."
 msgstr "需要管理员权限才能读取系统日志。"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:307
 msgid "Unable to load security logs"
 msgstr "无法加载安全日志"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:315
 msgid "No matching log entries"
 msgstr "没有匹配的日志条目"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:316
 msgid "No security log entries match the current search filter."
 msgstr "没有符合当前筛选条件的安全日志。"
 
-#: src/components/logs-panel.tsx:0
+#: src/components/logs-panel.tsx:322
 msgid "No security log entries found."
 msgstr "没有找到安全日志条目。"
+
+#: src/components/superuser-alert.tsx:30
+msgid "Web console is running in limited access mode."
+msgstr "Web 控制台正在以受限访问模式运行。"
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show less"
+msgstr "收起详情"
+
+#: pkg/lib/cockpit-components-inline-notification.tsx:33
+msgid "show more"
+msgstr "显示更多"
+
+#: pkg/lib/cockpit-components-table.tsx:358
+msgid "Row expansion"
+msgstr "行展开"
+
+#: pkg/lib/cockpit-components-table.tsx:359
+#: pkg/lib/cockpit-components-table.tsx:360
+msgid "Row select"
+msgstr "行选择"
+
+#: pkg/lib/journal.js:198
+msgid "[no data]"
+msgstr "[无数据]"
+
+#: pkg/lib/journal.js:204
+msgid "[binary data]"
+msgstr "[二进制数据]"
+
+#: pkg/lib/packagekit.js:122
+msgid "PackageKit crashed"
+msgstr "PackageKit 已崩溃"
+
+#: pkg/lib/superuser-dialogs.tsx:130
+msgid "You now have administrative access."
+msgstr "您现在拥有管理员权限。"
+
+#: pkg/lib/superuser-dialogs.tsx:150
+msgid "No methods to gain administrative access are available (sudo -A, pkexec)."
+msgstr "没有可用的管理员权限获取方式（sudo -A、pkexec）。"
+
+#: pkg/lib/superuser-dialogs.tsx:175
+msgid "Please authenticate to gain administrative access"
+msgstr "请验证身份以获取管理员权限"
+
+#: pkg/lib/superuser-dialogs.tsx:176
+msgid "Password"
+msgstr "密码"
+
+#: pkg/lib/superuser-dialogs.tsx:185
+#: pkg/lib/superuser-dialogs.tsx:232
+msgid "Switch to administrative access"
+msgstr "切换到管理员权限"
+
+#: pkg/lib/superuser-dialogs.tsx:210
+#: pkg/lib/superuser-dialogs.tsx:247
+msgid "Authenticate"
+msgstr "认证"
+
+#: pkg/lib/superuser-dialogs.tsx:217
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Administrative access"
+msgstr "管理员权限"
+
+#: pkg/lib/superuser-dialogs.tsx:221
+#: pkg/lib/superuser-dialogs.tsx:229
+msgid "Close"
+msgstr "关闭"
+
+#: pkg/lib/superuser-dialogs.tsx:225
+msgid "Problem becoming administrator"
+msgstr "成为管理员时出现问题"
+
+#: pkg/lib/superuser-dialogs.tsx:236
+msgid "Method"
+msgstr "模式"
+
+#: pkg/lib/superuser-dialogs.tsx:303
+msgid "Limit access"
+msgstr "限制访问"
+
+#: pkg/lib/superuser-dialogs.tsx:315
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Switch to limited access"
+msgstr "切换到受限访问"
+
+#: pkg/lib/superuser-dialogs.tsx:320
+msgid "Limited access mode restricts administrative privileges. Some parts of the web console will have reduced functionality."
+msgstr "受限访问模式会限制管理员权限，Web 控制台部分功能将会减少。"
+
+#: pkg/lib/superuser-dialogs.tsx:321
+msgid "Your browser will remember your access level across sessions."
+msgstr "您的浏览器将会在不同会话之间记住您的访问级别。"
+
+#: pkg/lib/superuser-dialogs.tsx:386
+msgid "Limited access"
+msgstr "受限访问"
+
+#: pkg/lib/superuser-dialogs.tsx:405
+msgid "Turn on administrative access"
+msgstr "开启管理员权限"
+
+#: pkg/lib/timeformat.ts:59
+msgid "less than a minute ago"
+msgstr "不到 1 分钟前"
+
+#: pkg/lib/timeformat.ts:61
+msgid "in less than a minute"
+msgstr "不到 1 分钟内"
