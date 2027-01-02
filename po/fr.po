@@ -150,7 +150,7 @@ msgstr "firewalld $0 $1"
 
 #: src/backend/firewall-firewalld.ts:144
 #: src/backend/firewall-iptables.ts:231
-#: src/backend/firewall-nftables.ts:326
+#: src/backend/firewall-nftables.ts:332
 #: src/backend/firewall-ufw.ts:116
 #: src/components/firewall-panel.tsx:299
 #: src/components/firewall-panel.tsx:549
@@ -315,7 +315,7 @@ msgid "No services, ports, or rich rules configured in zone $0."
 msgstr "Aucun service, port ou règle enrichie n’est configuré dans la zone $0."
 
 #: src/backend/firewall-firewalld.ts:289
-#: src/backend/firewall-nftables.ts:439
+#: src/backend/firewall-nftables.ts:451
 #: src/backend/firewall-ufw.ts:164
 msgid "Add rule"
 msgstr "Ajouter une règle"
@@ -458,8 +458,8 @@ msgstr "Les modifications actives non enregistrées seront perdues au redémarra
 #: src/backend/firewall-iptables.ts:431
 #: src/backend/firewall-iptables.ts:435
 #: src/backend/firewall-nftables.ts:266
-#: src/backend/firewall-nftables.ts:512
-#: src/backend/firewall-nftables.ts:519
+#: src/backend/firewall-nftables.ts:524
+#: src/backend/firewall-nftables.ts:531
 #: src/components/firewall-panel.tsx:439
 #: src/components/firewall-panel.tsx:506
 #: src/components/firewall-panel.tsx:672
@@ -481,7 +481,7 @@ msgstr "tous"
 
 #: src/backend/firewall-iptables.ts:220
 #: src/backend/firewall-iptables.ts:271
-#: src/backend/firewall-nftables.ts:313
+#: src/backend/firewall-nftables.ts:319
 #: src/components/firewall-rule-modal.tsx:349
 msgid "Chain"
 msgstr "Chaîne"
@@ -500,7 +500,7 @@ msgstr "Gestion"
 
 #: src/backend/firewall-iptables.ts:223
 #: src/backend/firewall-iptables.ts:233
-#: src/backend/firewall-nftables.ts:295
+#: src/backend/firewall-nftables.ts:296
 msgid "Managed by Docker"
 msgstr "Géré par Docker"
 
@@ -509,24 +509,24 @@ msgid "iptables rule in chain $0"
 msgstr "Règle iptables de la chaîne $0"
 
 #: src/backend/firewall-iptables.ts:239
-#: src/backend/firewall-nftables.ts:359
+#: src/backend/firewall-nftables.ts:358
 msgid "Default policies"
 msgstr "Politiques par défaut"
 
 #: src/backend/firewall-iptables.ts:240
-#: src/backend/firewall-nftables.ts:358
+#: src/backend/firewall-nftables.ts:357
 #: src/backend/firewall-ufw.ts:136
 #: src/components/firewall-panel.tsx:754
 msgid "Rules"
 msgstr "Règles"
 
 #: src/backend/firewall-iptables.ts:241
-#: src/backend/firewall-nftables.ts:361
+#: src/backend/firewall-nftables.ts:360
 msgid "Chains"
 msgstr "Chaînes"
 
 #: src/backend/firewall-iptables.ts:241
-#: src/backend/firewall-nftables.ts:364
+#: src/backend/firewall-nftables.ts:363
 msgid "None"
 msgstr "Aucun"
 
@@ -610,7 +610,6 @@ msgstr "Enregistrer les règles iptables ?"
 msgid "Write the current runtime iptables ruleset to the persistence file so it can be restored after reboot."
 msgstr "Les règles iptables actives seront enregistrées dans un fichier pour pouvoir les restaurer après un redémarrage."
 
-#: src/backend/firewall-nftables.ts:246
 #: src/backend/firewall-nftables.ts:67
 msgid "none"
 msgstr "aucun"
@@ -618,22 +617,6 @@ msgstr "aucun"
 #: src/backend/firewall-nftables.ts:71
 msgid "No filter hook chains detected"
 msgstr "Aucune chaîne avec point d’accroche de filtrage détectée"
-
-#: src/backend/firewall-nftables.ts:78
-msgid "Input default drop"
-msgstr "Rejeter les paquets entrants par défaut"
-
-#: src/backend/firewall-nftables.ts:80
-msgid "Input default accept"
-msgstr "Accepter les paquets entrants par défaut"
-
-#: src/backend/firewall-nftables.ts:81
-msgid "Input $0"
-msgstr "Entrée : $0"
-
-#: src/backend/firewall-nftables.ts:81
-msgid "No input policy"
-msgstr "Aucune politique d’entrée"
 
 #: src/backend/firewall-nftables.ts:204
 msgid "nftables.service is not enabled."
@@ -663,21 +646,25 @@ msgstr "Le démarrage ou le rechargement de nftables.service effacera toutes les
 msgid "Tables not declared in $0 are read-only."
 msgstr "Les tables non déclarées dans $0 sont en lecture seule."
 
-#: src/backend/firewall-nftables.ts:237
-msgid "No input hook chain detected in nftables."
-msgstr "Aucune chaîne avec point d’accroche input détectée dans nftables."
+#: src/backend/firewall-nftables.ts:234
+msgid "Input defaults: IPv4 $0, IPv6 $1"
+msgstr "Politiques d’entrée par défaut : IPv4 $0, IPv6 $1"
 
-#: src/backend/firewall-nftables.ts:238
-msgid "There is no nftables-level inbound filter policy active."
-msgstr "Aucune politique de filtrage entrant n’est active dans nftables."
+#: src/backend/firewall-nftables.ts:234
+msgid "unknown"
+msgstr "inconnue"
 
-#: src/backend/firewall-nftables.ts:245
-msgid "Input hook chain default policy is $0."
-msgstr "Politique par défaut de la chaîne avec point d’accroche input : $0."
+#: src/backend/firewall-nftables.ts:240
+msgid "No active IPv4 or IPv6 nftables input filter chain was detected."
+msgstr "Aucune chaîne de filtrage d’entrée nftables active n’a été détectée pour IPv4 ou IPv6."
+
+#: src/backend/firewall-nftables.ts:241
+msgid "Verify that incoming traffic is protected by another firewall mechanism."
+msgstr "Vérifiez qu’un autre mécanisme de pare-feu protège le trafic entrant."
 
 #: src/backend/firewall-nftables.ts:248
-msgid "Inbound traffic is accepted by default unless explicitly dropped by rules."
-msgstr "Le trafic entrant est accepté par défaut sauf si une règle le rejette explicitement."
+msgid "These are base-chain defaults. Individual rules may still filter incoming traffic."
+msgstr "Il s’agit des politiques par défaut des chaînes de base. Des règles individuelles peuvent toujours filtrer le trafic entrant."
 
 #: src/backend/firewall-nftables.ts:255
 msgid "Docker chains detected ($0)."
@@ -699,60 +686,60 @@ msgstr "Enregistrez les règles pour conserver les modifications après un redé
 msgid "$0 is managed externally; saving nftables would overwrite or duplicate external rules."
 msgstr "$0 est géré en externe. Enregistrer nftables écraserait ou dupliquerait les règles externes."
 
-#: src/backend/firewall-nftables.ts:292
+#: src/backend/firewall-nftables.ts:293
 msgid "Managed by $0"
 msgstr "Géré par $0"
 
-#: src/backend/firewall-nftables.ts:297
+#: src/backend/firewall-nftables.ts:298
 #: src/components/firewall-panel.tsx:691
 msgid "Read-only"
 msgstr "Lecture seule"
 
-#: src/backend/firewall-nftables.ts:298
+#: src/backend/firewall-nftables.ts:299
 msgid "Table is not managed by nftables.service"
 msgstr "Table non gérée par nftables.service"
 
-#: src/backend/firewall-nftables.ts:312
+#: src/backend/firewall-nftables.ts:304
+msgid "Dormant"
+msgstr "En veille"
+
+#: src/backend/firewall-nftables.ts:318
 msgid "Table"
 msgstr "Table"
 
-#: src/backend/firewall-nftables.ts:314
+#: src/backend/firewall-nftables.ts:320
 #: src/backend/firewall-nftables.ts:374
 msgid "Handle"
 msgstr "Identifiant"
 
-#: src/backend/firewall-nftables.ts:315
+#: src/backend/firewall-nftables.ts:321
 msgid "Expression"
 msgstr "Expression"
 
-#: src/backend/firewall-nftables.ts:316
+#: src/backend/firewall-nftables.ts:322
 #: src/backend/firewall-types.ts:189
 msgid "Access"
 msgstr "Accès"
 
-#: src/backend/firewall-nftables.ts:325
+#: src/backend/firewall-nftables.ts:331
 msgid "nftables rule #$0 in $1"
 msgstr "Règle nftables n° $0 dans $1"
 
-#: src/backend/firewall-nftables.ts:341
-msgid "No input filter"
-msgstr "Aucun filtre d’entrée"
+#: src/backend/firewall-nftables.ts:351
+msgid "Rules (read-only): $0 total · $1 in active tables · $2 in dormant tables"
+msgstr "Règles (lecture seule) : $0 au total · $1 dans les tables actives · $2 dans les tables en veille"
 
-#: src/backend/firewall-nftables.ts:345
-msgid "$0 rule detected (read-only)."
-msgid_plural "$0 rules detected (read-only)."
-msgstr[0] "$0 règle détectée (lecture seule)."
-msgstr[1] "$0 règles détectées (lecture seule)."
+#: src/backend/firewall-nftables.ts:352
+msgid "Rules: $0 total · $1 in active tables · $2 in dormant tables"
+msgstr "Règles : $0 au total · $1 dans les tables actives · $2 dans les tables en veille"
 
-#: src/backend/firewall-nftables.ts:353
-msgid "$0 nftables rule active."
-msgid_plural "$0 nftables rules active."
-msgstr[0] "$0 règle nftables active."
-msgstr[1] "$0 règles nftables actives."
-
-#: src/backend/firewall-nftables.ts:366
+#: src/backend/firewall-nftables.ts:365
 msgid "External tables"
 msgstr "Tables externes"
+
+#: src/backend/firewall-nftables.ts:366
+msgid "Dormant tables"
+msgstr "Tables en veille"
 
 #: src/backend/firewall-nftables.ts:371
 msgid "Table / Chain"
@@ -762,39 +749,43 @@ msgstr "Table / Chaîne"
 msgid "Verdict"
 msgstr "Verdict"
 
-#: src/backend/firewall-nftables.ts:383
+#: src/backend/firewall-nftables.ts:381
 msgid "$0 (hook $1)"
 msgstr "$0 (point d’accroche $1)"
 
-#: src/backend/firewall-nftables.ts:390
+#: src/backend/firewall-nftables.ts:384
+msgid "$0 (dormant)"
+msgstr "$0 (en veille)"
+
+#: src/backend/firewall-nftables.ts:391
 msgid "No nftables rules configured."
 msgstr "Aucune règle nftables configurée."
 
-#: src/backend/firewall-nftables.ts:430
+#: src/backend/firewall-nftables.ts:442
 msgid "Save nftables rules to $0"
 msgstr "Enregistrer les règles nftables dans $0"
 
-#: src/backend/firewall-nftables.ts:440
+#: src/backend/firewall-nftables.ts:452
 msgid "Add nftables rule"
 msgstr "Ajouter une règle nftables"
 
-#: src/backend/firewall-nftables.ts:441
+#: src/backend/firewall-nftables.ts:453
 msgid "The rule is appended to the selected chain immediately. Use Save rules to persist into /etc/nftables.conf."
 msgstr "La règle est immédiatement ajoutée à la fin de la chaîne sélectionnée. Cliquez sur « Enregistrer les règles » pour la conserver dans /etc/nftables.conf."
 
-#: src/backend/firewall-nftables.ts:483
+#: src/backend/firewall-nftables.ts:495
 msgid "Add nftables rule to $0"
 msgstr "Ajouter une règle nftables à $0"
 
-#: src/backend/firewall-nftables.ts:503
+#: src/backend/firewall-nftables.ts:515
 msgid "Delete nftables rule #$0"
 msgstr "Supprimer la règle nftables n° $0"
 
-#: src/backend/firewall-nftables.ts:514
+#: src/backend/firewall-nftables.ts:526
 msgid "Save nftables rules?"
 msgstr "Enregistrer les règles nftables ?"
 
-#: src/backend/firewall-nftables.ts:516
+#: src/backend/firewall-nftables.ts:528
 msgid "Write the current runtime ruleset to $0 and enable nftables.service at boot."
 msgstr "Écrire les règles actives dans $0 et activer nftables.service au démarrage."
 
